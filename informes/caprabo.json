@@ -96,8 +96,8 @@
         "product_id": "19230572",
         "name": "Pechugas enteras pollo formato ahorro XXL EROSKI, bandeja aprox. 950 g",
         "packaging": null,
-        "price": 5.6,
-        "ref_price": 5.89,
+        "price": 5.89,
+        "ref_price": 6.2,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/19230572-p/",
         "image_url": "https://www.capraboacasa.com/images/19230572.jpg"
@@ -390,19 +390,8 @@
     ]
   },
   "queso-brie": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "6818090",
-        "name": "Queso Brie EROSKI, cuña 200 g",
-        "packaging": null,
-        "price": 1.65,
-        "ref_price": 8.25,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/6818090-p/",
-        "image_url": "https://www.capraboacasa.com/images/6818090.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "leche-evaporada": {
     "modo": "fijado",
@@ -929,14 +918,14 @@
         "image_url": "https://www.capraboacasa.com/images/20065355.jpg"
       },
       {
-        "product_id": "18503847",
-        "name": "Alubia pinta LUENGO, paquete 500 g",
+        "product_id": "26016709",
+        "name": "Alubia pinta EROSKI, paquete 500 g",
         "packaging": null,
-        "price": 1.99,
-        "ref_price": 3.98,
+        "price": 1.15,
+        "ref_price": 2.3,
         "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/18503847-p/",
-        "image_url": "https://www.capraboacasa.com/images/18503847.jpg"
+        "url": "https://www.capraboacasa.com/es/productdetail/26016709-p/",
+        "image_url": "https://www.capraboacasa.com/images/26016709.jpg"
       }
     ],
     "elegido": null,
@@ -1075,8 +1064,8 @@
         "product_id": "536250",
         "name": "Lechuga Trocadero de Galicia, unidad, aprox. 200 g",
         "packaging": null,
-        "price": 1.75,
-        "ref_price": 8.75,
+        "price": 1.95,
+        "ref_price": 9.75,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/536250-p/",
         "image_url": "https://www.capraboacasa.com/images/536250.jpg"
@@ -1085,7 +1074,7 @@
         "product_id": "22894984",
         "name": "Lechuga hoja roure, 1u",
         "packaging": null,
-        "price": 1.75,
+        "price": 1.55,
         "ref_price": null,
         "ref_unit": null,
         "url": "https://www.capraboacasa.com/es/productdetail/22894984-p/",
@@ -1102,8 +1091,8 @@
         "product_id": "26794016",
         "name": "Calabacín verde, al peso, compra mínima 500 g",
         "packaging": null,
-        "price": 0.85,
-        "ref_price": 1.7,
+        "price": 0.94,
+        "ref_price": 1.88,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/26794016-p/",
         "image_url": "https://www.capraboacasa.com/images/26794016.jpg"
@@ -1408,14 +1397,14 @@
         "image_url": "https://www.capraboacasa.com/images/16963001.jpg"
       },
       {
-        "product_id": "27197656",
-        "name": "Bolsas de congelacion c/ cierre zip pequeñas EROSKI, caja 20 uds",
+        "product_id": "6832117",
+        "name": "Bolsa para bocadillo ALBAL, caja 50 uds",
         "packaging": null,
-        "price": 1.24,
-        "ref_price": 0.062,
+        "price": 2.35,
+        "ref_price": 0.047,
         "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/27197656-p/",
-        "image_url": "https://www.capraboacasa.com/images/27197656.jpg"
+        "url": "https://www.capraboacasa.com/es/productdetail/6832117-p/",
+        "image_url": "https://www.capraboacasa.com/images/6832117.jpg"
       }
     ],
     "elegido": null,
@@ -1713,11 +1702,180 @@
         "product_id": "4810149",
         "name": "Yogur natural EROSKI BASIC, pack 8x125 g",
         "packaging": null,
-        "price": 1.33,
+        "price": 1.37,
         "ref_price": 1.36,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/4810149-p/",
         "image_url": "https://www.capraboacasa.com/images/4810149.jpg"
+      }
+    ]
+  },
+  "pimiento-rojo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "26794008",
+        "name": "Pimiento lamuyo rojo, al peso, compra mínima 500 g",
+        "packaging": null,
+        "price": 1.8,
+        "ref_price": 3.6,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/26794008-p/",
+        "image_url": "https://www.capraboacasa.com/images/26794008.jpg"
+      }
+    ]
+  },
+  "pimientos-tricolor": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "13118591",
+        "name": "Pimiento dulce mezcla, bolsa 500 g",
+        "packaging": null,
+        "price": 2.15,
+        "ref_price": 4.3,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/13118591-p/",
+        "image_url": "https://www.capraboacasa.com/images/13118591.jpg"
+      }
+    ]
+  },
+  "vinagre-blanco": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "318410",
+        "name": "Vinagre de vino blanco EROSKI basic, botella 1 litro",
+        "packaging": null,
+        "price": 0.65,
+        "ref_price": 0.65,
+        "ref_unit": "L",
+        "url": "https://www.capraboacasa.com/es/productdetail/318410-p/",
+        "image_url": "https://www.capraboacasa.com/images/318410.jpg"
+      }
+    ]
+  },
+  "queso-untar": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "27617760",
+        "name": "Queso para untar natural EROSKI, tarrina 300 g",
+        "packaging": null,
+        "price": 1.4,
+        "ref_price": 4.67,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/27617760-p/",
+        "image_url": "https://www.capraboacasa.com/images/27617760.jpg"
+      }
+    ]
+  },
+  "perejil": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "25579160",
+        "name": "Perejil CONCA, bolsa 150g",
+        "packaging": null,
+        "price": 1.09,
+        "ref_price": 7.27,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/25579160-p/",
+        "image_url": "https://www.capraboacasa.com/images/25579160.jpg"
+      }
+    ]
+  },
+  "cebolla-crujiente": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "25980467",
+        "name": "Cebolla frita crujiente CHIQUILÍN, tarrina 130 g",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 8.85,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/25980467-p/",
+        "image_url": "https://www.capraboacasa.com/images/25980467.jpg"
+      }
+    ]
+  },
+  "chili-con-carne": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "122903",
+        "name": "Chili con carne OLD EL PASO, lata 418 g",
+        "packaging": null,
+        "price": 4.79,
+        "ref_price": 11.46,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/122903-p/",
+        "image_url": "https://www.capraboacasa.com/images/122903.jpg"
+      }
+    ]
+  },
+  "sazonador-pollo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "23541477",
+        "name": "Sazonador de pollo DUCROS, frasco 50 g",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 59.8,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/23541477-p/",
+        "image_url": "https://www.capraboacasa.com/images/23541477.jpg"
+      }
+    ]
+  },
+  "panecillos": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "compresas-noche": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "688622",
+        "name": "Compresas de noche con alas EROSKI, paquete 10 uds",
+        "packaging": null,
+        "price": 1.3,
+        "ref_price": 0.13,
+        "ref_unit": "ud",
+        "url": "https://www.capraboacasa.com/es/productdetail/688622-p/",
+        "image_url": "https://www.capraboacasa.com/images/688622.jpg"
+      }
+    ]
+  },
+  "compresas-normal": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "15049745",
+        "name": "Compresa ultra alas normal EROSKI basic, paquete 14 uds.",
+        "packaging": null,
+        "price": 1.0,
+        "ref_price": 0.071,
+        "ref_unit": "ud",
+        "url": "https://www.capraboacasa.com/es/productdetail/15049745-p/",
+        "image_url": "https://www.capraboacasa.com/images/15049745.jpg"
+      }
+    ]
+  },
+  "apio": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "15712136",
+        "name": "Apio verde manojo",
+        "packaging": null,
+        "price": 1.99,
+        "ref_price": 1.33,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/15712136-p/",
+        "image_url": "https://www.capraboacasa.com/images/15712136.jpg"
       }
     ]
   }

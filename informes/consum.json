@@ -377,8 +377,8 @@
         "product_id": "6915",
         "name": "Leche Evaporada Brik 525 Gr",
         "packaging": null,
-        "price": 2.25,
-        "ref_price": 4.29,
+        "price": 2.55,
+        "ref_price": 4.86,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/leche-evaporada-brik/7184497"
       }
@@ -647,8 +647,8 @@
         "product_id": "31832",
         "name": "Aceite de Sésamo Botella 200 ml",
         "packaging": null,
-        "price": 3.39,
-        "ref_price": 16.95,
+        "price": 3.99,
+        "ref_price": 19.95,
         "ref_unit": "L",
         "url": "https://tienda.consum.es/es/p/aceite-de-sesamo-botella/7420610"
       }
@@ -871,8 +871,8 @@
         "product_id": "30970",
         "name": "Alubias Rojas Paquete 500 Gr",
         "packaging": null,
-        "price": 1.75,
-        "ref_price": 3.5,
+        "price": 2.05,
+        "ref_price": 4.1,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/alubias-rojas-paquete/7412914"
       }
@@ -993,8 +993,8 @@
         "product_id": "5355",
         "name": "Calabacín Verde",
         "packaging": null,
-        "price": 0.64,
-        "ref_price": 1.4,
+        "price": 0.87,
+        "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/calabacin-verde/5526694"
       }
@@ -1121,29 +1121,20 @@
   },
   "mayonesa-light": {
     "modo": "busqueda",
-    "query": "mayonesa light",
+    "query": "salsa ligera",
     "candidatos": [
       {
-        "product_id": "18715",
-        "name": "Salsa Light Tarro 450 ml",
+        "product_id": "9235",
+        "name": "Salsa Ligera Bocabajo 430 ml",
         "packaging": null,
-        "price": 1.2,
-        "ref_price": 2.67,
+        "price": 2.65,
+        "ref_price": 6.16,
         "ref_unit": "L",
-        "url": "https://tienda.consum.es/es/p/salsa-light-tarro/7309367"
-      },
-      {
-        "product_id": "43673",
-        "name": "Salsa Light 300 ml",
-        "packaging": null,
-        "price": 0.89,
-        "ref_price": 2.97,
-        "ref_unit": "L",
-        "url": "https://tienda.consum.es/es/p/salsa-light/7456515"
+        "url": "https://tienda.consum.es/es/p/salsa-ligera-bocabajo/7043214"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "9235",
+    "nuevo_pin": "9235"
   },
   "mostaza": {
     "modo": "fijado",
@@ -1338,40 +1329,40 @@
         "url": "https://tienda.consum.es/es/p/higienico-doble-capa-compacto/7216666"
       },
       {
-        "product_id": "29709",
-        "name": "Higiénico Doble Capa Original 12 U",
+        "product_id": "34071",
+        "name": "Higiénico Doble Capa Original 24 U",
+        "packaging": null,
+        "price": 5.99,
+        "ref_price": 0.25,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa-original/7436553"
+      },
+      {
+        "product_id": "29894",
+        "name": "Higiénico Megarollo 6 Rollos 6 U",
         "packaging": null,
         "price": 2.99,
-        "ref_price": 0.249,
+        "ref_price": 0.498,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-doble-capa-original/7400856"
+        "url": "https://tienda.consum.es/es/p/higienico-megarollo-6-rollos/7403921"
       },
       {
-        "product_id": "6805",
-        "name": "Higiénico Triple Capa Perfumado 12 U",
+        "product_id": "46913",
+        "name": "Higiénico Seda Acolchado 6 U",
         "packaging": null,
-        "price": 4.99,
-        "ref_price": 0.416,
+        "price": 2.79,
+        "ref_price": 0.465,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-triple-capa-perfumado/7177736"
+        "url": "https://tienda.consum.es/es/p/higienico-seda-acolchado/7485910"
       },
       {
-        "product_id": "31484",
-        "name": "Higiénico Acolchado 8 U",
+        "product_id": "6373",
+        "name": "Higiénico Mega3 4 U",
         "packaging": null,
-        "price": 2.99,
-        "ref_price": 0.374,
+        "price": 3.19,
+        "ref_price": 0.797,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-acolchado/7415714"
-      },
-      {
-        "product_id": "6217",
-        "name": "Higiénico Triple Capa Seda 4 Rollos más 2 Gratis 6 U",
-        "packaging": null,
-        "price": 3.29,
-        "ref_price": 0.823,
-        "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-triple-capa-seda-4-rollos-mas-2-gratis/7110232"
+        "url": "https://tienda.consum.es/es/p/higienico-mega3/7141471"
       }
     ],
     "elegido": null,
@@ -1588,6 +1579,174 @@
         "ref_price": 1.43,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/yogur-natural-pack-de-12-unidades/7199636"
+      }
+    ]
+  },
+  "pimiento-rojo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4708",
+        "name": "Pimiento Rojo",
+        "packaging": null,
+        "price": 1.12,
+        "ref_price": 3.49,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pimiento-rojo/66290"
+      }
+    ]
+  },
+  "pimientos-tricolor": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "12407",
+        "name": "Pimiento Tricolor 500 Gr",
+        "packaging": null,
+        "price": 2.35,
+        "ref_price": 4.7,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pimiento-tricolor/7043370"
+      }
+    ]
+  },
+  "vinagre-blanco": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5676",
+        "name": "Vinagre de Vino Blanco 1000 ml",
+        "packaging": null,
+        "price": 0.65,
+        "ref_price": 0.65,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/vinagre-de-vino-blanco/7049690"
+      }
+    ]
+  },
+  "queso-untar": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "9666",
+        "name": "Queso Untar Natural Tarrina 250 Gr",
+        "packaging": null,
+        "price": 1.28,
+        "ref_price": 5.12,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/queso-untar-natural-tarrina/7258390"
+      }
+    ]
+  },
+  "perejil": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5919",
+        "name": "Perejil Bolsa 150 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 7.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/perejil-bolsa/7078707"
+      }
+    ]
+  },
+  "cebolla-crujiente": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7105",
+        "name": "Cebolla Crujiente Bote 100 Gr",
+        "packaging": null,
+        "price": 1.59,
+        "ref_price": 15.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/cebolla-crujiente-bote/7196520"
+      }
+    ]
+  },
+  "chili-con-carne": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10282",
+        "name": "Chili con Carne Lata 418 Gr",
+        "packaging": null,
+        "price": 4.79,
+        "ref_price": 11.46,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/chili-con-carne-lata/122903"
+      }
+    ]
+  },
+  "sazonador-pollo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10764",
+        "name": "Sazonador Pollo Tarro 75 Gr",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 39.87,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/sazonador-pollo-tarro/7199297"
+      }
+    ]
+  },
+  "panecillos": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "22687",
+        "name": "Panecillo 10 Unidades 450 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 0.115,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/panecillo-10-unidades/7342780"
+      }
+    ]
+  },
+  "compresas-noche": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "30942",
+        "name": "Compresas Ultra Noche Con Alas 10 U",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 0.129,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/compresas-ultra-noche-con-alas/7388036"
+      }
+    ]
+  },
+  "compresas-normal": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "31068",
+        "name": "Compresa Normal Alas  Dry 16 U",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 0.081,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/compresa-normal-alas-dry/7388028"
+      }
+    ]
+  },
+  "apio": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5319",
+        "name": "Apio Verde Manojo Peso Aproximado 600 gr 0,6 Kg",
+        "packaging": null,
+        "price": 1.4,
+        "ref_price": 2.33,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/apio-verde-manojo-peso-aproximado-600-gr/4461810"
       }
     ]
   }

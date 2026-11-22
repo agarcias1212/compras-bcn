@@ -370,8 +370,8 @@
         "product_id": "50619",
         "name": "Queso brie marcillat de vaca Plaisir de Roy",
         "packaging": "Pieza",
-        "price": 1.65,
-        "ref_price": 8.25,
+        "price": 1.75,
+        "ref_price": 8.75,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/50619/queso-brie-marcillat-vaca-plaisir-roy-pieza"
       }
@@ -765,8 +765,8 @@
         "name": "Infusión Manzanilla Hacendado",
         "packaging": "Caja",
         "price": 0.65,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.033,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11168/infusion-manzanilla-hacendado-caja"
       },
       {
@@ -774,8 +774,8 @@
         "name": "Infusión Manzanilla con anís Hacendado",
         "packaging": "Caja",
         "price": 0.85,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.042,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11430/infusion-manzanilla-con-anis-hacendado-caja"
       },
       {
@@ -783,13 +783,13 @@
         "name": "Infusión Manzanilla sabor a miel Hacendado",
         "packaging": "Caja",
         "price": 1.15,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.057,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11454/infusion-manzanilla-sabor-miel-hacendado-con-edulcorante-caja"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "11168",
+    "nuevo_pin": "11168"
   },
   "infusion-manzana-canela": {
     "modo": "busqueda",
@@ -800,49 +800,13 @@
         "name": "Infusión manzana y canela Hacendado",
         "packaging": "Caja",
         "price": 1.4,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.07,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/52607/infusion-manzana-canela-hacendado-caja"
-      },
-      {
-        "product_id": "4957",
-        "name": "Vinagre de manzana Hacendado",
-        "packaging": "Botella",
-        "price": 0.9,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/4957/vinagre-manzana-hacendado-botella"
-      },
-      {
-        "product_id": "16486",
-        "name": "Vinagre de manzana Hacendado sin filtrar",
-        "packaging": "Botella",
-        "price": 2.5,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/16486/vinagre-manzana-hacendado-sin-filtrar-botella"
-      },
-      {
-        "product_id": "34177",
-        "name": "Canela molida Hacendado",
-        "packaging": "Bote",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/34177/canela-molida-hacendado-bote"
-      },
-      {
-        "product_id": "52880",
-        "name": "Canela Ceylan en rama Hacendado",
-        "packaging": "Bote",
-        "price": 1.5,
-        "ref_price": null,
-        "ref_unit": "100 g",
-        "url": "https://tienda.mercadona.es/product/52880/canela-rama-hacendado-bote"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "52607",
+    "nuevo_pin": "52607"
   },
   "poleo-menta": {
     "modo": "busqueda",
@@ -853,49 +817,13 @@
         "name": "Infusión Menta Poleo Hacendado",
         "packaging": "Caja",
         "price": 0.75,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.037,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/60671/infusion-menta-poleo-hacendado-caja"
-      },
-      {
-        "product_id": "65235",
-        "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
-        "packaging": "Paquete",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "100 g",
-        "url": "https://tienda.mercadona.es/product/65235/chicles-menta-fuerte-gragea-hacendado-paquete"
-      },
-      {
-        "product_id": "65067",
-        "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
-        "packaging": "Bote",
-        "price": 1.95,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/65067/chicles-menta-fuerte-gragea-hacendado-bote"
-      },
-      {
-        "product_id": "65147",
-        "name": "Chicles gragea menta suave sin azúcar Hacendado",
-        "packaging": "Paquete",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "100 g",
-        "url": "https://tienda.mercadona.es/product/65147/chicles-menta-suave-gragea-hacendado-paquete"
-      },
-      {
-        "product_id": "12431",
-        "name": "Chocolatinas de chocolate negro Royal Mints 49% rellenas de crema sabor a menta",
-        "packaging": "Caja",
-        "price": 2.4,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/12431/chocolatinas-chocolate-negro-royal-mints-49-rellenas-crema-sabor-menta-caja"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "60671",
+    "nuevo_pin": "60671"
   },
   "tila": {
     "modo": "busqueda",
@@ -906,66 +834,48 @@
         "name": "Infusión Tila Hacendado",
         "packaging": "Caja",
         "price": 0.85,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.042,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11431/infusion-tila-hacendado-caja"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "11431",
+    "nuevo_pin": "11431"
   },
   "te-verde": {
     "modo": "busqueda",
     "query": "te verde -matcha -bebida",
     "candidatos": [
       {
-        "product_id": "27832",
-        "name": "Refresco té verde Hacendado",
-        "packaging": "Botella",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/27832/refresco-te-verde-hacendado-botella"
+        "product_id": "13651",
+        "name": "Té verde Hacendado",
+        "packaging": "Caja",
+        "price": 0.75,
+        "ref_price": 0.037,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/13651/te-verde-hacendado-caja"
       },
       {
-        "product_id": "21710",
-        "name": "Refresco té verde Zero Hacendado sabor maracuyá y mango",
-        "packaging": "Botella",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/21710/refresco-te-verde-sabor-maracuya-mango-hacendado-zero-botella"
+        "product_id": "11175",
+        "name": "Té verde con hierbabuena Hacendado",
+        "packaging": "Caja",
+        "price": 1.35,
+        "ref_price": 0.068,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/11175/te-verde-con-hierbabuena-hacendado-caja"
       },
       {
         "product_id": "21827",
         "name": "Refresco té verde Zero Hacendado sabor maracuyá y mango",
         "packaging": null,
         "price": 3.0,
-        "ref_price": null,
-        "ref_unit": "L",
+        "ref_price": 0.5,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/21827/refresco-te-verde-sabor-maracuya-mango-hacendado-zero"
-      },
-      {
-        "product_id": "21828",
-        "name": "Refresco té verde Zero Hacendado sabor maracuyá y mango",
-        "packaging": "Lata",
-        "price": 0.5,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/21828/refresco-te-verde-sabor-maracuya-mango-hacendado-lata"
-      },
-      {
-        "product_id": "13651",
-        "name": "Té verde Hacendado",
-        "packaging": "Caja",
-        "price": 0.75,
-        "ref_price": null,
-        "ref_unit": "100 g",
-        "url": "https://tienda.mercadona.es/product/13651/te-verde-hacendado-caja"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "13651",
+    "nuevo_pin": "13651"
   },
   "rooibos": {
     "modo": "busqueda",
@@ -976,13 +886,13 @@
         "name": "Infusión Rooibos cítricos Hacendado",
         "packaging": "Caja",
         "price": 1.15,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.057,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/13652/infusion-rooibos-citricos-hacendado-caja"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "13652",
+    "nuevo_pin": "13652"
   },
   "infusion-frutos-rojos": {
     "modo": "busqueda",
@@ -993,49 +903,13 @@
         "name": "Infusión frutos rojos Hacendado",
         "packaging": "Caja",
         "price": 1.4,
-        "ref_price": null,
-        "ref_unit": "100 g",
+        "ref_price": 0.07,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/8805/infusion-frutos-rojos-hacendado-caja"
-      },
-      {
-        "product_id": "21653",
-        "name": "Refresco té rojo Zero Hacendado sabor frutos rojos, hibisco y granada",
-        "packaging": "Botella",
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/21653/refresco-te-rojo-sabor-frutos-rojos-hibisco-granada-hacendado-zero-botella"
-      },
-      {
-        "product_id": "17676",
-        "name": "Barritas de galleta y frutos rojos Hacendado",
-        "packaging": "Caja",
-        "price": 1.55,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/17676/barritas-galleta-frutos-rojos-hacendado-caja"
-      },
-      {
-        "product_id": "61089",
-        "name": "Mix frutos rojos Hacendado ultracongeladas",
-        "packaging": "Paquete",
-        "price": 2.0,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/61089/mix-frutos-rojos-hacendado-ultracongeladas-paquete"
-      },
-      {
-        "product_id": "12893",
-        "name": "Preparado en polvo gelatina frutos rojos Hacendado 0% azúcares",
-        "packaging": "Paquete",
-        "price": 2.0,
-        "ref_price": null,
-        "ref_unit": "100 g",
-        "url": "https://tienda.mercadona.es/product/12893/preparado-polvo-gelatina-frutos-rojos-hacendado-0-azucares-paquete"
       }
     ],
-    "elegido": null,
-    "nuevo_pin": null
+    "elegido": "8805",
+    "nuevo_pin": "8805"
   },
   "maiz-palomitas": {
     "modo": "fijado",
@@ -1154,6 +1028,24 @@
     "query": "ketchup sin azucar",
     "candidatos": [
       {
+        "product_id": "35343",
+        "name": "Salsa de tomate Zero sin azúcares añadidos Hacendado",
+        "packaging": "Bote",
+        "price": 1.6,
+        "ref_price": 2.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/35343/ketchup-zero-azucares-anadidos-hacendado-bote"
+      },
+      {
+        "product_id": "17330",
+        "name": "Tomate frito sin azúcares añadidos Hacendado",
+        "packaging": "Tarro",
+        "price": 1.1,
+        "ref_price": 1.97,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/17330/tomate-frito-sin-azucares-anadidos-hacendado-tarro"
+      },
+      {
         "product_id": "65235",
         "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
         "packaging": "Paquete",
@@ -1179,24 +1071,6 @@
         "ref_price": 22.23,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/65161/chicles-hierbabuena-gragea-hacendado-paquete"
-      },
-      {
-        "product_id": "65172",
-        "name": "Chicles gragea hierbabuena sin azúcar Hacendado",
-        "packaging": "Bote",
-        "price": 1.95,
-        "ref_price": 19.5,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/65172/chicles-hierbabuena-gragea-hacendado-bote"
-      },
-      {
-        "product_id": "65147",
-        "name": "Chicles gragea menta suave sin azúcar Hacendado",
-        "packaging": "Paquete",
-        "price": 1.0,
-        "ref_price": 22.23,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/65147/chicles-menta-suave-gragea-hacendado-paquete"
       }
     ],
     "elegido": null,
@@ -1209,7 +1083,7 @@
         "product_id": "69937",
         "name": "Tomate ensalada",
         "packaging": "Pieza",
-        "price": 0.58,
+        "price": 0.6,
         "ref_price": 2.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -1251,8 +1125,8 @@
         "product_id": "69338",
         "name": "Calabacín verde",
         "packaging": "Pieza",
-        "price": 0.55,
-        "ref_price": 1.4,
+        "price": 0.74,
+        "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
       }
@@ -1273,30 +1147,18 @@
     ]
   },
   "mandarina": {
-    "modo": "busqueda",
-    "query": "mandarina -zumo -gajos -yogur",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "3238",
         "name": "Mandarina",
         "packaging": "Pieza",
-        "price": 0.22,
+        "price": 0.24,
         "ref_price": 2.15,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3238/mandarina-pieza"
-      },
-      {
-        "product_id": "30501",
-        "name": "Mandarinas",
-        "packaging": null,
-        "price": 3.53,
-        "ref_price": 2.35,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/30501/mandarinas-bandeja"
       }
-    ],
-    "elegido": "3238",
-    "nuevo_pin": "3238"
+    ]
   },
   "lima": {
     "modo": "fijado",
@@ -1305,7 +1167,7 @@
         "product_id": "3897",
         "name": "Lima",
         "packaging": "Pieza",
-        "price": 0.34,
+        "price": 0.38,
         "ref_price": 4.8,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3897/lima-pieza"
@@ -1347,7 +1209,7 @@
         "product_id": "3819",
         "name": "Plátano de Canarias IGP",
         "packaging": "Pieza",
-        "price": 0.48,
+        "price": 0.51,
         "ref_price": 3.2,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
@@ -1436,57 +1298,18 @@
     "nuevo_pin": null
   },
   "mayonesa-light": {
-    "modo": "busqueda",
-    "query": "mayonesa ligera",
+    "modo": "fijado",
     "candidatos": [
       {
-        "product_id": "13406",
-        "name": "Mayonesa Hacendado",
+        "product_id": "15793",
+        "name": "Salsa Light Hacendado",
         "packaging": "Tarro",
         "price": 1.2,
         "ref_price": 2.4,
         "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/13406/mayonesa-hacendado-tarro"
-      },
-      {
-        "product_id": "52728",
-        "name": "Mayonesa Hacendado",
-        "packaging": "Tarro",
-        "price": 1.05,
-        "ref_price": 4.38,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/52728/mayonesa-hacendado-tarro"
-      },
-      {
-        "product_id": "11550",
-        "name": "Mayonesa Hacendado",
-        "packaging": "Bote",
-        "price": 1.45,
-        "ref_price": 2.96,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/11550/mayonesa-hacendado-bote"
-      },
-      {
-        "product_id": "23816",
-        "name": "Mayonesa en sobres individuales Hacendado",
-        "packaging": "Caja",
-        "price": 1.5,
-        "ref_price": 6.25,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/23816/mayonesa-sobres-individuales-pack-12"
-      },
-      {
-        "product_id": "35840",
-        "name": "Mayonesa Hellmann's",
-        "packaging": "Tarro",
-        "price": 2.95,
-        "ref_price": 6.56,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/35840/mayonesa-hellmanns-tarro"
+        "url": "https://tienda.mercadona.es/product/15793/salsa-ligera-hacendado-60-menos-materia-grasa-tarro"
       }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    ]
   },
   "mostaza": {
     "modo": "fijado",
@@ -1538,7 +1361,7 @@
         "name": "Bolsas de basura envases 30L Bosque Verde",
         "packaging": "Paquete",
         "price": 2.3,
-        "ref_price": 0.058,
+        "ref_price": 0.057,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/14466/bolsa-basura-envases-bosque-verde-30l-cubo-mediano-paquete"
       }
@@ -1553,8 +1376,8 @@
         "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
         "packaging": "Caja",
         "price": 5.0,
-        "ref_price": null,
-        "ref_unit": "100 ml",
+        "ref_price": 1.0,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
       },
       {
@@ -1606,8 +1429,8 @@
         "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
         "packaging": "Caja",
         "price": 5.0,
-        "ref_price": null,
-        "ref_unit": "100 ml",
+        "ref_price": 1.0,
+        "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
       },
       {
@@ -1615,7 +1438,7 @@
         "name": "Bolsas congelación medianas Bosque Verde reutilizables",
         "packaging": "Caja",
         "price": 0.85,
-        "ref_price": 0.022,
+        "ref_price": 0.021,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/49224/bolsas-congelacion-medianas-bosque-verde-22-x-35-cm-caja"
       },
@@ -1633,7 +1456,7 @@
         "name": "Bolsas congelación grandes Bosque Verde reutilizables",
         "packaging": "Caja",
         "price": 1.3,
-        "ref_price": 0.038,
+        "ref_price": 0.037,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/14456/bolsas-congelacion-grandes-bosque-verde-30-x-45-cm-caja"
       },
@@ -1642,7 +1465,7 @@
         "name": "Bolsas zip congelación grandes Bosque Verde reutilizables",
         "packaging": "Caja",
         "price": 1.25,
-        "ref_price": 0.084,
+        "ref_price": 0.083,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/49074/bolsas-zip-congelacion-grandes-bosque-verde-27-x-308-cm-caja"
       }
@@ -1686,7 +1509,7 @@
         "name": "Bayeta suave multiusos Bosque Verde",
         "packaging": "Paquete",
         "price": 1.2,
-        "ref_price": 0.134,
+        "ref_price": 0.133,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/71044/bayeta-suave-multiusos-bosque-verde-paquete"
       }
@@ -1701,7 +1524,7 @@
         "name": "Bayeta suave multiusos Bosque Verde",
         "packaging": "Paquete",
         "price": 1.2,
-        "ref_price": 0.134,
+        "ref_price": 0.133,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/71044/bayeta-suave-multiusos-bosque-verde-paquete"
       },
@@ -1763,7 +1586,7 @@
         "name": "Papel higiénico húmedo WC Bosque Verde",
         "packaging": "Paquete",
         "price": 0.8,
-        "ref_price": 0.054,
+        "ref_price": 0.053,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/47293/papel-higienico-humedo-wc-bosque-verde-con-aloe-vera-camomila-paquete"
       },
@@ -2030,6 +1853,174 @@
         "ref_price": 1.33,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/22313/yogur-natural-hacendado-pack-6"
+      }
+    ]
+  },
+  "pimiento-rojo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "69310",
+        "name": "Pimiento rojo",
+        "packaging": "Pieza",
+        "price": 0.9,
+        "ref_price": 2.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
+      }
+    ]
+  },
+  "pimientos-tricolor": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "69495",
+        "name": "Pimientos tricolor",
+        "packaging": null,
+        "price": 2.48,
+        "ref_price": 3.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/69495/pimientos-tricolor-rojo-amarillo-verde-bandeja"
+      }
+    ]
+  },
+  "vinagre-blanco": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4940",
+        "name": "Vinagre de vino blanco Hacendado",
+        "packaging": "Botella",
+        "price": 0.65,
+        "ref_price": 0.65,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/4940/vinagre-vino-blanco-hacendado-botella"
+      }
+    ]
+  },
+  "queso-untar": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "51203",
+        "name": "Queso untar suave de vaca Hacendado",
+        "packaging": "Tarrina",
+        "price": 1.4,
+        "ref_price": 4.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/51203/queso-untar-suave-vaca-hacendado-tarrina"
+      }
+    ]
+  },
+  "perejil": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "69701",
+        "name": "Perejil troceado lavado",
+        "packaging": "Paquete",
+        "price": 0.95,
+        "ref_price": 23.75,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/69701/perejil-troceado-paquete"
+      }
+    ]
+  },
+  "cebolla-crujiente": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "34208",
+        "name": "Cebolla frita crujiente Hacendado",
+        "packaging": "Bote",
+        "price": 1.15,
+        "ref_price": 7.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/34208/cebolla-frita-crujiente-hacendado-bote"
+      }
+    ]
+  },
+  "chili-con-carne": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "23137",
+        "name": "Chili con carne Hacendado",
+        "packaging": "Bote",
+        "price": 2.8,
+        "ref_price": 6.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/23137/chili-con-carne-hacendado-bote"
+      }
+    ]
+  },
+  "sazonador-pollo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "86808",
+        "name": "Sazonador pollo y carne Hacendado",
+        "packaging": "Bote",
+        "price": 1.4,
+        "ref_price": 18.42,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/86808/sazonador-pollo-carne-hacendado-bote"
+      }
+    ]
+  },
+  "panecillos": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "40339",
+        "name": "11 Panecillos",
+        "packaging": "Bolsa",
+        "price": 1.14,
+        "ref_price": 0.104,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/40339/11-panecillos"
+      }
+    ]
+  },
+  "compresas-noche": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "14321",
+        "name": "Compresa noche Deliplus con alas",
+        "packaging": "Paquete",
+        "price": 1.3,
+        "ref_price": 0.13,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/14321/compresa-con-alas-noche-deliplus-paquete"
+      }
+    ]
+  },
+  "compresas-normal": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "14316",
+        "name": "Compresa normal Deliplus con alas",
+        "packaging": "Paquete",
+        "price": 2.35,
+        "ref_price": 0.073,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/14316/compresa-con-alas-normal-deliplus-paquete"
+      }
+    ]
+  },
+  "apio": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "69275",
+        "name": "Apio verde",
+        "packaging": "Manojo",
+        "price": 1.45,
+        "ref_price": 2.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/69275/apio-verde-paquete"
       }
     ]
   }

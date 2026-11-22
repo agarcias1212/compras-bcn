@@ -122,7 +122,8 @@
         "bonpreu": "37398",
         "dia": "261240",
         "consum": "5165",
-        "caprabo": "26536045"
+        "caprabo": "26536045",
+        "aldi": "carne/hamburguesas-y-carne-picada/601452700"
       }
     },
     {
@@ -139,7 +140,7 @@
       },
       "pinned": {
         "mercadona": "30006",
-        "aldi": "carne/pollo-y-pavo/746800",
+        "aldi": "carne/pollo-y-pavo/600273000",
         "bonpreu": "81579",
         "dia": "261371",
         "consum": "4729",
@@ -475,7 +476,8 @@
         "mercadona": "15660",
         "dia": "306611",
         "consum": "29541",
-        "caprabo": "21812557"
+        "caprabo": "21812557",
+        "aldi": "lacteos-y-huevos/yogures-y-postres-lacteos/10702"
       }
     },
     {
@@ -1023,7 +1025,8 @@
         "dia": "1527",
         "aldi": "cafe-cacao-e-infusiones/tes-e-infusiones/420000",
         "consum": "25419",
-        "caprabo": "19729466"
+        "caprabo": "19729466",
+        "mercadona": "11168"
       }
     },
     {
@@ -1039,7 +1042,8 @@
         "caprabo": "2060118-dulces-y-desayuno/4000095-infusiones/2060128-infusiones-saludables | 2060118-dulces-y-desayuno/4000095-infusiones/2060125-te: infusion manzana canela"
       },
       "pinned": {
-        "caprabo": "11026531"
+        "caprabo": "11026531",
+        "mercadona": "52607"
       }
     },
     {
@@ -1057,7 +1061,8 @@
       "pinned": {
         "dia": "295421",
         "consum": "25420",
-        "caprabo": "19729490"
+        "caprabo": "19729490",
+        "mercadona": "60671"
       }
     },
     {
@@ -1075,7 +1080,8 @@
       "pinned": {
         "dia": "295467",
         "consum": "25243",
-        "caprabo": "19729474"
+        "caprabo": "19729474",
+        "mercadona": "11431"
       }
     },
     {
@@ -1094,7 +1100,8 @@
         "dia": "295425",
         "aldi": "cafe-cacao-e-infusiones/tes-e-infusiones/421903",
         "consum": "25127",
-        "caprabo": "5954227"
+        "caprabo": "5954227",
+        "mercadona": "13651"
       }
     },
     {
@@ -1111,7 +1118,8 @@
       },
       "pinned": {
         "consum": "35475",
-        "caprabo": "25951252"
+        "caprabo": "25951252",
+        "mercadona": "13652"
       }
     },
     {
@@ -1127,7 +1135,8 @@
         "caprabo": "2060118-dulces-y-desayuno/4000095-infusiones/2060128-infusiones-saludables | 2060118-dulces-y-desayuno/4000095-infusiones/2060125-te: frutos rojos"
       },
       "pinned": {
-        "caprabo": "26220699"
+        "caprabo": "26220699",
+        "mercadona": "8805"
       }
     },
     {
@@ -1357,7 +1366,8 @@
         "dia": "272828",
         "mercadona": "69670",
         "consum": "4710",
-        "bonpreu": "12891"
+        "bonpreu": "12891",
+        "aldi": "fruta-y-verdura/lechuga-y-ensaladas/981500"
       }
     },
     {
@@ -1457,7 +1467,7 @@
       "pinned": {
         "dia": "159310",
         "mercadona": "14470",
-        "aldi": "fruta-y-verdura/fruta/984700",
+        "aldi": "fruta-y-verdura/fruta/984500",
         "consum": "4683",
         "bonpreu": "90670",
         "caprabo": "17533"
@@ -1478,7 +1488,7 @@
       "pinned": {
         "dia": "171233",
         "mercadona": "8280",
-        "aldi": "fruta-y-verdura/fruta/43000",
+        "aldi": "fruta-y-verdura/fruta/988500",
         "consum": "47145",
         "bonpreu": "49235",
         "caprabo": "24918351"
@@ -1578,7 +1588,8 @@
         "caprabo": "26144147",
         "mercadona": "15793",
         "bonpreu": "85917",
-        "dia": "148579"
+        "dia": "148579",
+        "consum": "9235"
       }
     },
     {
@@ -2108,7 +2119,8 @@
         "bonpreu": "01786",
         "dia": "102283",
         "consum": "12407",
-        "caprabo": "13118591"
+        "caprabo": "13118591",
+        "aldi": "fruta-y-verdura/verduras-y-hortalizas/980200"
       }
     },
     {
