@@ -842,6 +842,24 @@
       "precio_unidad": null,
       "unidad": "ud",
       "fecha": null
+    },
+    "salmon-entero": {
+      "nombre": "Salmón entero (pescadería, ticket 27/11)",
+      "precio": 11.94,
+      "precio_unidad": 10.95,
+      "fecha": "2026-11-27"
+    },
+    "boqueron": {
+      "nombre": "Boquerón 90/130 piezas (pescadería, ticket 27/11)",
+      "precio": 1.04,
+      "precio_unidad": 2.98,
+      "fecha": "2026-11-27"
+    },
+    "cebolla-figueres": {
+      "nombre": "Cebolla de Figueres (ticket 27/11)",
+      "precio": 2.0,
+      "precio_unidad": 2.0,
+      "fecha": "2026-11-27"
     }
   },
   "aldi": {

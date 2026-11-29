@@ -271,29 +271,31 @@
       }
     },
     "sal": {
-      "name": "Sal fina",
+      "name": "Sal yodada",
       "unit": "kg",
       "stores": {
         "mercadona": {
-          "product_id": "19731",
-          "name": "Sal fina Hacendado",
+          "product_id": "19732",
+          "name": "Sal yodada fina Hacendado 1 kg",
           "packaging": "Paquete",
-          "price": 0.45,
-          "ref_price": 0.45,
+          "price": 0.5,
+          "ref_price": 0.5,
           "ref_unit": "kg",
-          "url": "https://tienda.mercadona.es/product/19731/sal-fina-hacendado-paquete",
-          "fetched": "2026-11-29T09:30:16+01:00",
-          "image": "img/mercadona/19731.webp"
+          "url": "https://tienda.mercadona.es/product/19732/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/19732.webp"
         },
         "bonpreu": {
-          "product_id": "00079",
-          "name": "BONPREU Sal fina marina",
-          "packaging": "1kg",
-          "price": 0.4,
-          "ref_price": 0.4,
+          "product_id": "00723",
+          "name": "SAL COSTA Sal amb iode i fluor 1 kg",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 0.85,
           "ref_unit": "kg",
-          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/00079",
-          "fetched": "2026-11-13T08:42:51+01:00"
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/00723",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/775a603a-014c-4df0-8c3b-262301fc3adc/150x150.webp",
+          "image": "img/bonpreu/00723.webp"
         },
         "aldi": {
           "product_id": "250600",
@@ -307,38 +309,37 @@
           "image": "img/aldi/250600.webp"
         },
         "dia": {
-          "product_id": "419",
-          "name": "Sal fina Dia 1 Kg",
+          "product_id": "19518",
+          "name": "Sal yodada Dia 1 kg",
           "packaging": null,
-          "price": 0.4,
-          "ref_price": 0.4,
+          "price": 0.5,
+          "ref_price": 0.5,
           "ref_unit": "kg",
-          "url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/419",
-          "fetched": "2026-11-13T00:17:38+00:00",
-          "image": "img/dia/419.webp"
+          "url": "https://www.dia.es/p/19518",
+          "fetched": "2026-11-29T14:30:00+01:00"
         },
         "consum": {
-          "product_id": "5937",
-          "name": "Sal Fina Bolsa 1000 Gr",
+          "product_id": "5936",
+          "name": "Sal Yodada Consum 1 kg",
           "packaging": null,
-          "price": 0.45,
-          "ref_price": 0.45,
+          "price": 0.5,
+          "ref_price": 0.5,
           "ref_unit": "kg",
-          "url": "https://tienda.consum.es/es/p/sal-fina-bolsa/7080745",
-          "fetched": "2026-11-29T09:30:16+01:00",
-          "image": "img/consum/5937.jpg"
+          "url": "https://tienda.consum.es/es/s/sal",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/5936.jpg"
         },
         "caprabo": {
-          "product_id": "917372",
-          "name": "Sal marina fina EROSKI BASIC, paquete 1 kg",
+          "product_id": "379198",
+          "name": "Sal marina yodada EROSKI, paquete 1 kg",
           "packaging": null,
-          "price": 0.45,
-          "ref_price": 0.45,
+          "price": 0.5,
+          "ref_price": 0.5,
           "ref_unit": "kg",
-          "url": "https://www.capraboacasa.com/es/productdetail/917372-p/",
-          "image_url": "https://www.capraboacasa.com/images/917372.jpg",
-          "fetched": "2026-11-29T09:30:16+01:00",
-          "image": "img/caprabo/917372.jpg"
+          "url": "https://www.capraboacasa.com/es/productdetail/379198-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/379198.jpg",
+          "image": "img/caprabo/379198.jpg"
         }
       }
     },
@@ -3072,8 +3073,28 @@
       "name": "Espaguetis (fideo largo)",
       "unit": "kg",
       "stores": {
-        "mercadona": null,
-        "aldi": null,
+        "mercadona": {
+          "product_id": "6245",
+          "name": "Spaghetti Hacendado 1 kg",
+          "packaging": "Paquete",
+          "price": 1.2,
+          "ref_price": 1.2,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/6245/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/6245.webp"
+        },
+        "aldi": {
+          "product_id": "793700",
+          "name": "Spaghetti 1 kg",
+          "packaging": "1 kg unidad",
+          "price": 1.15,
+          "ref_price": 1.15,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/producto/spaghetti-793700.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/793700.webp"
+        },
         "dia": {
           "product_id": "52208",
           "name": "Espagueti Dia Al Diante 1 Kg",
@@ -7227,6 +7248,1405 @@
           "image_url": "https://www.capraboacasa.com/images/15712136.jpg",
           "fetched": "2026-11-29T09:30:16+01:00",
           "image": "img/caprabo/15712136.jpg"
+        }
+      }
+    },
+    "galets": {
+      "name": "Pasta galets",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "6343",
+          "name": "Pasta galets Hacendado 500 g",
+          "packaging": null,
+          "price": 1.5,
+          "ref_price": 3.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/6343/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/6343.webp"
+        },
+        "bonpreu": {
+          "product_id": "02773",
+          "name": "BONPREU Galets mitjans 500 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 1.7,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/02773",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/31df309f-9aa1-4fab-9010-e790dbae44ae/150x150.webp",
+          "image": "img/bonpreu/02773.webp"
+        },
+        "aldi": null,
+        "dia": null,
+        "consum": null,
+        "caprabo": null
+      }
+    },
+    "cacao-soluble": {
+      "name": "Cacao soluble",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "20919",
+          "name": "Cacao soluble instantáneo Hacendado, caja 800 g",
+          "packaging": null,
+          "price": 3.75,
+          "ref_price": 4.69,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/20919/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/20919.webp"
+        },
+        "bonpreu": {
+          "product_id": "32365",
+          "name": "BONPREU Cacau soluble instantani 1 kg",
+          "packaging": null,
+          "price": 4.69,
+          "ref_price": 4.69,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/32365",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/89cf619e-2309-427c-8b64-cf7d1d093388/150x150.webp",
+          "image": "img/bonpreu/32365.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "57965",
+          "name": "Cacao soluble Dia Temptation 1,5 kg",
+          "packaging": null,
+          "price": 6.59,
+          "ref_price": 4.39,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/57965",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "13564",
+          "name": "Cacao Instantáneo Consum 1 kg",
+          "packaging": null,
+          "price": 4.69,
+          "ref_price": 4.69,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/cacao",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/13564.jpg"
+        },
+        "caprabo": {
+          "product_id": "16441818",
+          "name": "Instantáneo al cacao EROSKI BASIC, bolsa 800 g",
+          "packaging": null,
+          "price": 3.75,
+          "ref_price": 4.69,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/16441818-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/16441818.jpg",
+          "image": "img/caprabo/16441818.jpg"
+        }
+      }
+    },
+    "azucar-moreno": {
+      "name": "Azúcar moreno",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "22349",
+          "name": "Azúcar moreno de caña Hacendado 1 kg",
+          "packaging": null,
+          "price": 1.9,
+          "ref_price": 1.9,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/22349/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/22349.webp"
+        },
+        "bonpreu": {
+          "product_id": "49771",
+          "name": "SUCREBÓ Sucre morè 1 kg",
+          "packaging": null,
+          "price": 1.9,
+          "ref_price": 1.9,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/49771",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/e23e3270-2004-4be0-aef4-4c6d1bc0ed1e/150x150.webp",
+          "image": "img/bonpreu/49771.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "304818",
+          "name": "Azúcar moreno de caña integral Dia 1 kg",
+          "packaging": null,
+          "price": 1.89,
+          "ref_price": 1.89,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/304818",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "27576",
+          "name": "Azúcar Moreno Azucarera 1 kg",
+          "packaging": null,
+          "price": 1.9,
+          "ref_price": 1.9,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/azucar",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/27576.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "laurel": {
+      "name": "Laurel en hoja",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "47994",
+          "name": "Hoja de laurel Hacendado 12 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 70.83,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/47994/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/47994.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "310991",
+          "name": "Laurel Dia Vegecampo 10 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 85.0,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/310991",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "39335",
+          "name": "Laurel en Hojas Consum 12 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 70.83,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/laurel",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/39335.jpg"
+        },
+        "caprabo": {
+          "product_id": "18563437",
+          "name": "Laurel PETRAS, bolsa 7 g",
+          "packaging": null,
+          "price": 2.35,
+          "ref_price": 335.71,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/18563437-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/18563437.jpg",
+          "image": "img/caprabo/18563437.jpg"
+        }
+      }
+    },
+    "maizena": {
+      "name": "Harina fina de maíz (tipo Maizena)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "9588",
+          "name": "Harina fina de maíz Hacendado 400 g",
+          "packaging": null,
+          "price": 1.2,
+          "ref_price": 3.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/9588/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/9588.webp"
+        },
+        "bonpreu": {
+          "product_id": "37768",
+          "name": "MAIZENA Farina de blat de moro 400 g",
+          "packaging": null,
+          "price": 2.99,
+          "ref_price": 7.48,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/37768",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/b19ca89e-c21b-40ae-bb88-3beb058309a3/150x150.webp",
+          "image": "img/bonpreu/37768.webp"
+        },
+        "aldi": {
+          "product_id": "941800",
+          "name": "Harina de maíz 400 g",
+          "packaging": null,
+          "price": 1.45,
+          "ref_price": 3.63,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/productos/despensa/harinas-levadura-y-pan-rallado.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/941800.webp"
+        },
+        "dia": null,
+        "consum": {
+          "product_id": "7759",
+          "name": "Harina de Maíz Maizena 400 g",
+          "packaging": null,
+          "price": 2.99,
+          "ref_price": 7.48,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/maizena",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/7759.jpg"
+        },
+        "caprabo": {
+          "product_id": "17694985",
+          "name": "Harina de maíz MAIZENA, caja 400 g",
+          "packaging": null,
+          "price": 2.99,
+          "ref_price": 7.48,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/17694985-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/17694985.jpg",
+          "image": "img/caprabo/17694985.jpg"
+        }
+      }
+    },
+    "sardinillas-tomate": {
+      "name": "Sardinillas en tomate",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "18209",
+          "name": "Sardinillas en tomate Hacendado (180 g)",
+          "packaging": null,
+          "price": 1.75,
+          "ref_price": 9.72,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/18209/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/18209.webp"
+        },
+        "bonpreu": {
+          "product_id": "27404",
+          "name": "BONPREU Sardines petites amb tomàquet",
+          "packaging": null,
+          "price": 1.15,
+          "ref_price": 18.55,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/27404",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/20b3525a-97f7-4af9-940d-20e25f712d1e/150x150.webp",
+          "image": "img/bonpreu/27404.webp"
+        },
+        "aldi": {
+          "product_id": "887900",
+          "name": "Sardinillas en tomate, pack 2 x 62 g",
+          "packaging": null,
+          "price": 1.75,
+          "ref_price": 14.11,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/productos/despensa/conservas-de-pescado.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/887900.webp"
+        },
+        "dia": {
+          "product_id": "5832",
+          "name": "Sardinillas en tomate Dia Mari Marinera 62 g",
+          "packaging": null,
+          "price": 1.15,
+          "ref_price": 18.55,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/5832",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "33482",
+          "name": "Sardinillas en Tomate Albo 82 g",
+          "packaging": null,
+          "price": 2.5,
+          "ref_price": 30.48,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/sardinillas",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/33482.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "pan-leche": {
+      "name": "Pan de leche",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "82933",
+          "name": "Pan de leche Hacendado 480 g",
+          "packaging": null,
+          "price": 1.85,
+          "ref_price": 3.85,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/82933/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/82933.webp"
+        },
+        "bonpreu": {
+          "product_id": "80889",
+          "name": "BONPREU Pa de llet (12 u.)",
+          "packaging": null,
+          "price": 1.85,
+          "ref_price": 3.85,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/80889",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/a814912f-f25a-4641-bffa-5e648f71f59c/150x150.webp",
+          "image": "img/bonpreu/80889.webp"
+        },
+        "aldi": {
+          "product_id": "601649400",
+          "name": "Pan de leche 400 g",
+          "packaging": null,
+          "price": 1.45,
+          "ref_price": 3.63,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/productos/panaderia-y-bolleria/bolleria-envasada.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/601649400.webp"
+        },
+        "dia": {
+          "product_id": "288023",
+          "name": "Pan de leche El Molino de Dia 350 g",
+          "packaging": null,
+          "price": 1.35,
+          "ref_price": 3.86,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/288023",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "5888",
+          "name": "Pan de Leche Consum 8 uds, 320 g",
+          "packaging": null,
+          "price": 1.25,
+          "ref_price": 3.91,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/pan%20de%20leche",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/5888.jpg"
+        },
+        "caprabo": {
+          "product_id": "15637804",
+          "name": "Pan de leche EROSKI, 12 uds, 480 g",
+          "packaging": null,
+          "price": 1.85,
+          "ref_price": 3.85,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/15637804-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/15637804.jpg",
+          "image": "img/caprabo/15637804.jpg"
+        }
+      }
+    },
+    "cebolla-figueres": {
+      "name": "Cebolla de Figueres",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": null,
+          "name": "Cebolla de Figueres (ticket 27/11)",
+          "packaging": null,
+          "price": 2.0,
+          "ref_price": 2.0,
+          "ref_unit": "kg",
+          "url": null,
+          "fetched": "2026-11-27",
+          "manual": true
+        },
+        "bonpreu": {
+          "product_id": "05470",
+          "name": "Ceba Figueres en malla d'1 kg",
+          "packaging": null,
+          "price": 1.99,
+          "ref_price": 1.99,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/05470",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/0857f4ba-4344-40c7-b2dd-dd56c430d06d/150x150.webp",
+          "image": "img/bonpreu/05470.webp"
+        },
+        "aldi": null,
+        "dia": null,
+        "consum": null,
+        "caprabo": null
+      }
+    },
+    "naranja-zumo": {
+      "name": "Naranja de zumo (malla)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "3485",
+          "name": "Naranjas, malla 5 kg",
+          "packaging": null,
+          "price": 5.0,
+          "ref_price": 1.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/3485/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/3485.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "13627",
+          "name": "Naranja malla 4 kg",
+          "packaging": null,
+          "price": 4.49,
+          "ref_price": 1.12,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/13627",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "47355",
+          "name": "Naranja Malla 5 Kg",
+          "packaging": null,
+          "price": 5.75,
+          "ref_price": 1.15,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/naranja",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/47355.jpg"
+        },
+        "caprabo": {
+          "product_id": "24554503",
+          "name": "Naranja, malla 5 kg",
+          "packaging": null,
+          "price": 5.75,
+          "ref_price": 1.15,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/24554503-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/24554503.jpg",
+          "image": "img/caprabo/24554503.jpg"
+        }
+      }
+    },
+    "pepino": {
+      "name": "Pepino",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "69584",
+          "name": "Pepino (pieza)",
+          "packaging": null,
+          "price": 0.35,
+          "ref_price": 1.85,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/69584/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/69584.webp"
+        },
+        "bonpreu": {
+          "product_id": "07318",
+          "name": "Cogombre 1 u.",
+          "packaging": null,
+          "price": 0.56,
+          "ref_price": 1.85,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/07318",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/72320769-a70c-4ae1-ba4d-eb98bff5f43d/150x150.webp",
+          "image": "img/bonpreu/07318.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "272355",
+          "name": "Pepino granel",
+          "packaging": null,
+          "price": 1.99,
+          "ref_price": 1.99,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/272355",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "4698",
+          "name": "Pepino",
+          "packaging": null,
+          "price": 0.33,
+          "ref_price": 1.85,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/pepino",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/4698.jpg"
+        },
+        "caprabo": {
+          "product_id": "90514",
+          "name": "Pepino negro, al peso, compra mínima 500 g",
+          "packaging": null,
+          "price": 1.25,
+          "ref_price": 2.5,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/90514-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/90514.jpg",
+          "image": "img/caprabo/90514.jpg"
+        }
+      }
+    },
+    "secreto-iberico": {
+      "name": "Secreto ibérico",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "4919",
+          "name": "Secreto de cerdo ibérico (bandeja aprox. 250 g)",
+          "packaging": null,
+          "price": 6.5,
+          "ref_price": 26.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/4919/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/4919.webp"
+        },
+        "bonpreu": {
+          "product_id": "53943",
+          "name": "FINURA DE IBÉRICO Secret de papada de porc ibèric",
+          "packaging": null,
+          "price": 4.64,
+          "ref_price": 25.75,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/53943",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/86f7ce41-1ec4-4621-9da7-d33168e8ad8e/150x150.webp",
+          "image": "img/bonpreu/53943.webp"
+        },
+        "aldi": {
+          "product_id": "555000",
+          "name": "Secreto de cerdo ibérico (aprox. 300 g)",
+          "packaging": null,
+          "price": 7.79,
+          "ref_price": 25.95,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/productos/carne/cerdo.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/555000.webp"
+        },
+        "dia": null,
+        "consum": {
+          "product_id": "44259",
+          "name": "Secreto Ibérico Papada",
+          "packaging": null,
+          "price": 2.09,
+          "ref_price": 18.99,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/secreto",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/44259.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "cachopo": {
+      "name": "Cachopo de ternera",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "52810",
+          "name": "Cachopo de vacuno con jamón y queso sin gluten (aprox. 250 g)",
+          "packaging": null,
+          "price": 4.43,
+          "ref_price": 17.7,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/52810/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/52810.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "306545",
+          "name": "Cachopo con jamón curado y queso Aldelis (aprox. 350 g)",
+          "packaging": null,
+          "price": 6.23,
+          "ref_price": 17.79,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/306545",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": null,
+        "caprabo": null
+      }
+    },
+    "chorizo-criollo": {
+      "name": "Chorizo criollo",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "6045",
+          "name": "Longaniza fresca estilo criollo (bandeja aprox. 380 g)",
+          "packaging": null,
+          "price": 3.34,
+          "ref_price": 8.8,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/6045/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/6045.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": null,
+        "consum": {
+          "product_id": "34070",
+          "name": "Longaniza Criolla Consum",
+          "packaging": null,
+          "price": 4.05,
+          "ref_price": 8.99,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/criolla",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/34070.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "gamba-pelada": {
+      "name": "Gamba pelada cruda (congelada)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "24181",
+          "name": "Gamba pelada cruda mediana Hacendado ultracongelada",
+          "packaging": null,
+          "price": 4.9,
+          "ref_price": 13.61,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/24181/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/24181.webp"
+        },
+        "bonpreu": {
+          "product_id": "27125",
+          "name": "IFA Gamba pelada crua mitjana",
+          "packaging": null,
+          "price": 4.99,
+          "ref_price": 13.86,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/27125",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/7f0262fb-9f82-4043-a74c-51e8dcf621d1/150x150.webp",
+          "image": "img/bonpreu/27125.webp"
+        },
+        "aldi": {
+          "product_id": "600698000",
+          "name": "Gamba pelada 350 g",
+          "packaging": null,
+          "price": 5.59,
+          "ref_price": 15.97,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/productos/congelados/pescado-y-marisco-congelado.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/600698000.webp"
+        },
+        "dia": {
+          "product_id": "269059",
+          "name": "Gambas peladas y crudas medianas Dia 350 g",
+          "packaging": null,
+          "price": 4.76,
+          "ref_price": 13.6,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/269059",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": null,
+        "caprabo": {
+          "product_id": "17816141",
+          "name": "Gamba pelada mediana EROSKI BASIC, bolsa 320 g",
+          "packaging": null,
+          "price": 4.36,
+          "ref_price": 13.63,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/17816141-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/17816141.jpg",
+          "image": "img/caprabo/17816141.jpg"
+        }
+      }
+    },
+    "salmon-entero": {
+      "name": "Salmón entero",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": null,
+          "name": "Salmón entero (pescadería, ticket 27/11)",
+          "packaging": null,
+          "price": 11.94,
+          "ref_price": 10.95,
+          "ref_unit": "kg",
+          "url": null,
+          "fetched": "2026-11-27",
+          "manual": true
+        },
+        "bonpreu": {
+          "product_id": "06207",
+          "name": "Salmó superior sencer",
+          "packaging": null,
+          "price": 27.48,
+          "ref_price": 10.99,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/06207",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/f8f9a463-2082-4225-98e7-ae956d27eef1/150x150.webp",
+          "image": "img/bonpreu/06207.webp"
+        },
+        "aldi": null,
+        "dia": null,
+        "consum": {
+          "product_id": "13469",
+          "name": "Salmón Entero o Mitades",
+          "packaging": null,
+          "price": 31.29,
+          "ref_price": 10.95,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/salmon",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/13469.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "boqueron": {
+      "name": "Boquerón fresco",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": null,
+          "name": "Boquerón 90/130 piezas (pescadería, ticket 27/11)",
+          "packaging": null,
+          "price": 1.04,
+          "ref_price": 2.98,
+          "ref_unit": "kg",
+          "url": null,
+          "fetched": "2026-11-27",
+          "manual": true
+        },
+        "bonpreu": {
+          "product_id": "07835",
+          "name": "Seitó (costa)",
+          "packaging": null,
+          "price": 1.4,
+          "ref_price": 6.99,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/07835",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/5493f2df-fee9-4a57-b318-37bb7cb3a9b6/150x150.webp",
+          "image": "img/bonpreu/07835.webp"
+        },
+        "aldi": null,
+        "dia": null,
+        "consum": {
+          "product_id": "15522",
+          "name": "Boquerón",
+          "packaging": null,
+          "price": 7.95,
+          "ref_price": 7.95,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/boqueron",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/15522.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "ajo-troceado": {
+      "name": "Ajo troceado",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "61251",
+          "name": "Ajo troceado Hacendado ultracongelado 150 g",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 6.33,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/61251/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/61251.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "253954",
+          "name": "Ajo troceado Dia Vegecampo 150 g",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 6.33,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/253954",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "24030",
+          "name": "Ajo Picado Verleal 125 g",
+          "packaging": null,
+          "price": 1.68,
+          "ref_price": 13.44,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/ajo",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/24030.jpg"
+        },
+        "caprabo": {
+          "product_id": "26160960",
+          "name": "Ajo picado VERLEAL, bolsa 125 g",
+          "packaging": null,
+          "price": 1.79,
+          "ref_price": 14.32,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/26160960-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/26160960.jpg",
+          "image": "img/caprabo/26160960.jpg"
+        }
+      }
+    },
+    "vinagre-limpieza": {
+      "name": "Vinagre de limpieza",
+      "unit": "L",
+      "stores": {
+        "mercadona": {
+          "product_id": "49402",
+          "name": "Vinagre de limpieza Bosque Verde concentrado 1 L",
+          "packaging": null,
+          "price": 0.9,
+          "ref_price": 0.9,
+          "ref_unit": "L",
+          "url": "https://tienda.mercadona.es/product/49402/x",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/mercadona/49402.webp"
+        },
+        "bonpreu": {
+          "product_id": "26349",
+          "name": "BONPREU Vinagre de neteja concentrat",
+          "packaging": null,
+          "price": 0.89,
+          "ref_price": 0.89,
+          "ref_unit": "L",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/26349",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/a78483c4-5e92-41cd-bb36-11d86f9caac2/150x150.webp",
+          "image": "img/bonpreu/26349.webp"
+        },
+        "aldi": {
+          "product_id": "601495400",
+          "name": "Vinagre de limpieza 1 L",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 0.85,
+          "ref_unit": "L",
+          "url": "https://www.aldi.es/productos/limpieza-y-hogar/productos-de-limpieza.html",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/aldi/601495400.webp"
+        },
+        "dia": {
+          "product_id": "301698",
+          "name": "Vinagre de limpieza Dia Super Paco 1 L",
+          "packaging": null,
+          "price": 0.9,
+          "ref_price": 0.9,
+          "ref_unit": "L",
+          "url": "https://www.dia.es/p/301698",
+          "fetched": "2026-11-29T14:30:00+01:00"
+        },
+        "consum": {
+          "product_id": "7021",
+          "name": "Limpiador Concentrado de Vinagre Josmi 1 L",
+          "packaging": null,
+          "price": 0.9,
+          "ref_price": 0.9,
+          "ref_unit": "L",
+          "url": "https://tienda.consum.es/es/s/vinagre",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image": "img/consum/7021.jpg"
+        },
+        "caprabo": {
+          "product_id": "15728470",
+          "name": "Vinagre multiusos para hogar DISICLIN, 1 L",
+          "packaging": null,
+          "price": 0.88,
+          "ref_price": 0.88,
+          "ref_unit": "L",
+          "url": "https://www.capraboacasa.com/es/productdetail/15728470-p/",
+          "fetched": "2026-11-29T14:30:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/15728470.jpg",
+          "image": "img/caprabo/15728470.jpg"
+        }
+      }
+    },
+    "esponja-bano": {
+      "name": "Esponja de baño (flor)",
+      "unit": "ud",
+      "stores": {
+        "mercadona": {
+          "product_id": "13654",
+          "name": "Esponja de baño flor Deliplus",
+          "packaging": null,
+          "price": 0.8,
+          "ref_price": 0.8,
+          "ref_unit": "ud",
+          "url": "https://tienda.mercadona.es/product/13654/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/13654.webp"
+        },
+        "bonpreu": {
+          "product_id": "04708",
+          "name": "BONPREU Esponja de bany flor",
+          "packaging": null,
+          "price": 0.79,
+          "ref_price": 0.79,
+          "ref_unit": "ud",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/04708",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/c2b70269-b239-400c-bd1a-fcb1b6a1131b/150x150.webp",
+          "image": "img/bonpreu/04708.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "293505",
+          "name": "Esponja exfoliante Imaqe 1 unidad",
+          "packaging": null,
+          "price": 0.8,
+          "ref_price": 0.8,
+          "ref_unit": "ud",
+          "url": "https://www.dia.es/p/293505",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "31202",
+          "name": "Esponja de Baño Flor Kyrey 1 U",
+          "packaging": null,
+          "price": 0.8,
+          "ref_price": 0.8,
+          "ref_unit": "ud",
+          "url": "https://tienda.consum.es/es/s/esponja",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/31202.jpg"
+        },
+        "caprabo": {
+          "product_id": "16662835",
+          "name": "Esponja flor BELLE, 1 ud",
+          "packaging": null,
+          "price": 0.8,
+          "ref_price": 0.8,
+          "ref_unit": "ud",
+          "url": "https://www.capraboacasa.com/es/productdetail/16662835-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/16662835.jpg",
+          "image": "img/caprabo/16662835.jpg"
+        }
+      }
+    },
+    "macarrones": {
+      "name": "Macarrones",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "6250",
+          "name": "Macarrón Hacendado 1 kg",
+          "packaging": null,
+          "price": 1.2,
+          "ref_price": 1.2,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/6250/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/6250.webp"
+        },
+        "bonpreu": {
+          "product_id": "79534",
+          "name": "BONPREU Macarrons gruixuts 1 kg",
+          "packaging": null,
+          "price": 1.19,
+          "ref_price": 1.19,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/79534",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/bc7f3004-04bd-4755-bd89-4c1b9e762d9b/150x150.webp",
+          "image": "img/bonpreu/79534.webp"
+        },
+        "aldi": {
+          "product_id": "793500",
+          "name": "Macarrones 1 kg",
+          "packaging": null,
+          "price": 1.15,
+          "ref_price": 1.15,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/producto/macarrones-793500.html",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/aldi/793500.webp"
+        },
+        "dia": {
+          "product_id": "50973",
+          "name": "Macarrones Dia Al Diante 1 kg",
+          "packaging": null,
+          "price": 1.2,
+          "ref_price": 1.2,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/50973",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "8504",
+          "name": "Macarrones Consum 1 kg",
+          "packaging": null,
+          "price": 1.2,
+          "ref_price": 1.2,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/macarrones",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/8504.jpg"
+        },
+        "caprabo": {
+          "product_id": "349183",
+          "name": "Macarrones EROSKI basic, paquete 1 kg",
+          "packaging": null,
+          "price": 1.2,
+          "ref_price": 1.2,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/349183-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/349183.jpg",
+          "image": "img/caprabo/349183.jpg"
+        }
+      }
+    },
+    "gelatina-fresa": {
+      "name": "Gelatina de fresa en polvo",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "12888",
+          "name": "Preparado en polvo gelatina fresa Hacendado 178 g",
+          "packaging": null,
+          "price": 1.8,
+          "ref_price": 10.11,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/12888/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/12888.webp"
+        },
+        "bonpreu": {
+          "product_id": "24064",
+          "name": "ROYAL Gelatina de maduixa 114 g",
+          "packaging": null,
+          "price": 2.89,
+          "ref_price": 25.35,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/24064",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ce7e086e-ce79-4f77-8dc9-b7ec2173fa86/150x150.webp",
+          "image": "img/bonpreu/24064.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "44619",
+          "name": "Gelatina de fresa Dia Delimagic 170 g",
+          "packaging": null,
+          "price": 1.49,
+          "ref_price": 8.76,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/44619",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "12120",
+          "name": "Gelatina de Fresa Consum 170 g",
+          "packaging": null,
+          "price": 1.69,
+          "ref_price": 9.94,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/gelatina",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/12120.jpg"
+        },
+        "caprabo": {
+          "product_id": "23636731",
+          "name": "Gelatina de fresa ROYAL, caja 112 g",
+          "packaging": null,
+          "price": 3.09,
+          "ref_price": 27.11,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/23636731-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/23636731.jpg",
+          "image": "img/caprabo/23636731.jpg"
+        }
+      }
+    },
+    "pasta-estrellas": {
+      "name": "Pasta estrellas",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "6363",
+          "name": "Pasta estrellas Hacendado 500 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 1.7,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/6363/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/6363.webp"
+        },
+        "bonpreu": {
+          "product_id": "58455",
+          "name": "BONPREU Pasta d'estrelles 500 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 1.7,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/58455",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/a0d13deb-73ad-4308-93f4-ad99df044617/150x150.webp",
+          "image": "img/bonpreu/58455.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "187463",
+          "name": "Pasta de estrellas Gallo 450 g",
+          "packaging": null,
+          "price": 1.3,
+          "ref_price": 2.89,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/187463",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "5751",
+          "name": "Pasta Estrellas Consum 500 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 1.7,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/estrellas",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/5751.jpg"
+        },
+        "caprabo": {
+          "product_id": "9519059",
+          "name": "Estrellitas EROSKI, paquete 500 g",
+          "packaging": null,
+          "price": 0.85,
+          "ref_price": 1.7,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/9519059-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/9519059.jpg",
+          "image": "img/caprabo/9519059.jpg"
+        }
+      }
+    },
+    "mermelada-melocoton": {
+      "name": "Mermelada de melocotón",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "86684",
+          "name": "Mermelada de melocotón Hacendado 440 g",
+          "packaging": null,
+          "price": 1.35,
+          "ref_price": 3.07,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/86684/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/86684.webp"
+        },
+        "bonpreu": {
+          "product_id": "80311",
+          "name": "BONPREU Melmelada de préssec (650 g)",
+          "packaging": null,
+          "price": 1.89,
+          "ref_price": 2.91,
+          "ref_unit": "kg",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/80311",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/9e7aa9ef-5793-491b-8499-1857fdffb720/150x150.webp",
+          "image": "img/bonpreu/80311.webp"
+        },
+        "aldi": null,
+        "dia": {
+          "product_id": "20586",
+          "name": "Mermelada de melocotón extra Dia Fruticampo 650 g",
+          "packaging": null,
+          "price": 2.39,
+          "ref_price": 3.68,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/20586",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "5712",
+          "name": "Mermelada Melocotón Consum 410 g",
+          "packaging": null,
+          "price": 1.29,
+          "ref_price": 3.15,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/mermelada",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/5712.jpg"
+        },
+        "caprabo": {
+          "product_id": "23415300",
+          "name": "Mermelada de melocotón EROSKI basic, 340 g",
+          "packaging": null,
+          "price": 1.05,
+          "ref_price": 3.09,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/23415300-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/23415300.jpg",
+          "image": "img/caprabo/23415300.jpg"
+        }
+      }
+    },
+    "anis-grano": {
+      "name": "Anís en grano",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "34123",
+          "name": "Anís en grano Hacendado 50 g",
+          "packaging": null,
+          "price": 2.0,
+          "ref_price": 40.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/34123/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/34123.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": null,
+        "consum": null,
+        "caprabo": {
+          "product_id": "695726",
+          "name": "Anís verde para sazonar DUCROS, frasco 37 g",
+          "packaging": null,
+          "price": 2.75,
+          "ref_price": 74.32,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/695726-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/695726.jpg",
+          "image": "img/caprabo/695726.jpg"
+        }
+      }
+    },
+    "sazonador-paella": {
+      "name": "Condimento para paella",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "34702",
+          "name": "Sazonador para paella Hacendado 20 g",
+          "packaging": null,
+          "price": 1.4,
+          "ref_price": 70.0,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/34702/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/34702.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "311783",
+          "name": "Sazonador para paella con azafrán Dia 12 g",
+          "packaging": null,
+          "price": 1.95,
+          "ref_price": 162.5,
+          "ref_unit": "kg",
+          "url": "https://www.dia.es/p/311783",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "10959",
+          "name": "Preparado para Paella Sabater 53 g",
+          "packaging": null,
+          "price": 3.09,
+          "ref_price": 58.3,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/s/paella",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/10959.jpg"
+        },
+        "caprabo": {
+          "product_id": "24067050",
+          "name": "Sazonador paella carne POTE, 12,5 g",
+          "packaging": null,
+          "price": 1.99,
+          "ref_price": 159.2,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/24067050-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/24067050.jpg",
+          "image": "img/caprabo/24067050.jpg"
+        }
+      }
+    },
+    "refresco-limon": {
+      "name": "Refresco de limón 2 L",
+      "unit": "L",
+      "stores": {
+        "mercadona": {
+          "product_id": "29077",
+          "name": "Refresco de limón Hacendado 2 L",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 0.48,
+          "ref_unit": "L",
+          "url": "https://tienda.mercadona.es/product/29077/x",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/mercadona/29077.webp"
+        },
+        "bonpreu": null,
+        "aldi": null,
+        "dia": {
+          "product_id": "82954",
+          "name": "Refresco de limón Dia Upss 2 L",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 0.48,
+          "ref_unit": "L",
+          "url": "https://www.dia.es/p/82954",
+          "fetched": "2026-11-29T15:00:00+01:00"
+        },
+        "consum": {
+          "product_id": "19926",
+          "name": "Refresco Limón Consum 2 L",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 0.48,
+          "ref_unit": "L",
+          "url": "https://tienda.consum.es/es/s/refresco",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image": "img/consum/19926.jpg"
+        },
+        "caprabo": {
+          "product_id": "17771320",
+          "name": "Refresco de limón Zero EROSKI, 2 L",
+          "packaging": null,
+          "price": 0.95,
+          "ref_price": 0.48,
+          "ref_unit": "L",
+          "url": "https://www.capraboacasa.com/es/productdetail/17771320-p/",
+          "fetched": "2026-11-29T15:00:00+01:00",
+          "image_url": "https://www.capraboacasa.com/images/17771320.jpg",
+          "image": "img/caprabo/17771320.jpg"
         }
       }
     }

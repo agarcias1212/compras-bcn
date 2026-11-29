@@ -86,23 +86,23 @@
     },
     {
       "id": "sal",
-      "name": "Sal fina",
+      "name": "Sal yodada",
       "unit": "kg",
       "queries": {
-        "mercadona": "sal fina",
-        "bonpreu": "sal fina",
-        "aldi": "despensa/especias-y-condimentos: sal fina",
-        "dia": "sal fina",
-        "consum": "sal fina",
-        "caprabo": "2059806-alimentacion/2059988-aceite-vinagre-sal-harina-y-pan-rallado/2059996-sal: sal fina"
+        "mercadona": "sal yodada fina",
+        "bonpreu": "sal iode",
+        "aldi": "despensa/especias-y-condimentos: sal yodada",
+        "dia": "sal yodada",
+        "consum": "sal yodada",
+        "caprabo": "2059806-alimentacion/2059988-aceite-vinagre-sal-harina-y-pan-rallado/2059996-sal: sal yodada -gruesa"
       },
       "pinned": {
-        "mercadona": "19731",
+        "mercadona": "19732",
         "aldi": "despensa/especias-y-condimentos/250600",
-        "bonpreu": "00079",
-        "dia": "419",
-        "consum": "5937",
-        "caprabo": "917372"
+        "bonpreu": "00723",
+        "dia": "19518",
+        "consum": "5936",
+        "caprabo": "379198"
       }
     },
     {
@@ -934,9 +934,9 @@
       "name": "Espaguetis (fideo largo)",
       "unit": "kg",
       "queries": {
-        "mercadona": "espagueti -integral -sin -soja -ecologico",
+        "mercadona": "spaghetti -integral -huevo -gluten -carbonara",
         "bonpreu": "espaguetis -integrals",
-        "aldi": "despensa/pasta: espagueti -integral -soja -ecologico",
+        "aldi": "despensa/pasta: spaghetti -integral -integrales -gluten -soja -edamame -trigo -rapida",
         "dia": "espagueti -integral -sin -soja -ecologico",
         "consum": "spaghetti -integral -soja -ecologico",
         "caprabo": "2059806-alimentacion/2060029-legumbres-arroz-y-pasta/2060033-espagueti-tallarines-y-pasta-larga: spaguetti -huevo -tinta -integral"
@@ -945,7 +945,9 @@
         "dia": "52208",
         "consum": "8529",
         "bonpreu": "78267",
-        "caprabo": "70565"
+        "caprabo": "70565",
+        "mercadona": "6245",
+        "aldi": "despensa/pasta/793700"
       }
     },
     {
@@ -2316,6 +2318,448 @@
         "dia": "21242",
         "consum": "5319",
         "caprabo": "15712136"
+      }
+    },
+    {
+      "id": "galets",
+      "name": "Pasta galets",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "pasta galets",
+        "bonpreu": "galets -nadal"
+      },
+      "pinned": {
+        "mercadona": "6343",
+        "bonpreu": "02773"
+      }
+    },
+    {
+      "id": "cacao-soluble",
+      "name": "Cacao soluble",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "cacao soluble hacendado",
+        "bonpreu": "cacau soluble bonpreu",
+        "dia": "cacao soluble dia",
+        "consum": "cacao instantaneo consum",
+        "caprabo": "2060118-dulces-y-desayuno/2060129-cacao-en-polvo-y-crema-de-cacao/4000013-cacao-instantaneo | 2060118-dulces-y-desayuno/2060129-cacao-en-polvo-y-crema-de-cacao/2060130-cacao-soluble: eroski cacao -noche"
+      },
+      "pinned": {
+        "mercadona": "20919",
+        "bonpreu": "32365",
+        "dia": "57965",
+        "consum": "13564",
+        "caprabo": "16441818"
+      }
+    },
+    {
+      "id": "azucar-moreno",
+      "name": "Azúcar moreno",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "azucar moreno cana -sobres -panela",
+        "bonpreu": "sucre more -ecologic -integral",
+        "dia": "azucar moreno 1 kg",
+        "consum": "azucar moreno paquete"
+      },
+      "pinned": {
+        "mercadona": "22349",
+        "bonpreu": "49771",
+        "dia": "304818",
+        "consum": "27576"
+      }
+    },
+    {
+      "id": "laurel",
+      "name": "Laurel en hoja",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "hoja laurel",
+        "dia": "laurel dia",
+        "consum": "laurel hojas consum",
+        "caprabo": "2059806-alimentacion/2060056-salsas-y-especias/2060066-otras-especias: laurel"
+      },
+      "pinned": {
+        "mercadona": "47994",
+        "dia": "310991",
+        "consum": "39335",
+        "caprabo": "18563437"
+      }
+    },
+    {
+      "id": "maizena",
+      "name": "Harina fina de maíz (tipo Maizena)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "harina fina maiz",
+        "aldi": "despensa/harinas-levadura-y-pan-rallado: harina maiz -blanco",
+        "bonpreu": "maizena farina",
+        "consum": "harina maiz maizena",
+        "caprabo": "2059806-alimentacion/2059988-aceite-vinagre-sal-harina-y-pan-rallado/2059998-harina: harina maiz maizena"
+      },
+      "pinned": {
+        "mercadona": "9588",
+        "aldi": "despensa/harinas-levadura-y-pan-rallado/941800",
+        "bonpreu": "37768",
+        "consum": "7759",
+        "caprabo": "17694985"
+      }
+    },
+    {
+      "id": "sardinillas-tomate",
+      "name": "Sardinillas en tomate",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "sardinillas tomate",
+        "aldi": "despensa/conservas-de-pescado: sardinillas tomate",
+        "dia": "sardinillas tomate",
+        "consum": "sardinillas tomate",
+        "bonpreu": "sardines petites tomaquet"
+      },
+      "pinned": {
+        "mercadona": "18209",
+        "aldi": "despensa/conservas-de-pescado/887900",
+        "dia": "5832",
+        "consum": "33482",
+        "bonpreu": "27404"
+      }
+    },
+    {
+      "id": "pan-leche",
+      "name": "Pan de leche",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "pan leche hacendado",
+        "aldi": "panaderia-y-bolleria/bolleria-envasada: pan leche",
+        "dia": "pan leche molino",
+        "consum": "pan leche unidades consum",
+        "bonpreu": "pa llet bonpreu",
+        "caprabo": "2060118-dulces-y-desayuno/2060162-bolleria/2060164-pan-de-leche: pan leche eroski"
+      },
+      "pinned": {
+        "mercadona": "82933",
+        "aldi": "panaderia-y-bolleria/bolleria-envasada/601649400",
+        "dia": "288023",
+        "consum": "5888",
+        "bonpreu": "80889",
+        "caprabo": "15637804"
+      }
+    },
+    {
+      "id": "cebolla-figueres",
+      "name": "Cebolla de Figueres",
+      "unit": "kg",
+      "queries": {
+        "bonpreu": "ceba figueres malla"
+      },
+      "pinned": {
+        "bonpreu": "05470"
+      }
+    },
+    {
+      "id": "naranja-zumo",
+      "name": "Naranja de zumo (malla)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "naranjas malla",
+        "dia": "naranja malla",
+        "consum": "naranja malla",
+        "caprabo": "2059698-frescos/2059699-frutas/2059700-naranjas-y-otros-citricos: naranja malla 5 kg"
+      },
+      "pinned": {
+        "mercadona": "3485",
+        "dia": "13627",
+        "consum": "47355",
+        "caprabo": "24554503"
+      }
+    },
+    {
+      "id": "pepino",
+      "name": "Pepino",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "pepino -holandes",
+        "bonpreu": "cogombre -curt -ecologic -anxova -picants -km0",
+        "dia": "pepino granel",
+        "consum": "pepino -midi -holandes",
+        "caprabo": "2059698-frescos/2059710-verduras-y-hortalizas/2059716-lechuga-pepino-y-otros: pepino"
+      },
+      "pinned": {
+        "mercadona": "69584",
+        "bonpreu": "07318",
+        "dia": "272355",
+        "consum": "4698",
+        "caprabo": "90514"
+      }
+    },
+    {
+      "id": "secreto-iberico",
+      "name": "Secreto ibérico",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "secreto cerdo iberico -hamburguesa -arroz",
+        "aldi": "carne/cerdo: secreto iberico",
+        "consum": "secreto iberico",
+        "bonpreu": "secret iberic"
+      },
+      "pinned": {
+        "mercadona": "4919",
+        "aldi": "carne/cerdo/555000",
+        "consum": "44259",
+        "bonpreu": "53943"
+      }
+    },
+    {
+      "id": "cachopo",
+      "name": "Cachopo de ternera",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "cachopo",
+        "dia": "cachopo jamon queso"
+      },
+      "pinned": {
+        "mercadona": "52810",
+        "dia": "306545"
+      }
+    },
+    {
+      "id": "chorizo-criollo",
+      "name": "Chorizo criollo",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "criollo",
+        "consum": "longaniza criolla"
+      },
+      "pinned": {
+        "mercadona": "6045",
+        "consum": "34070"
+      }
+    },
+    {
+      "id": "gamba-pelada",
+      "name": "Gamba pelada cruda (congelada)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "gamba pelada cruda mediano",
+        "aldi": "congelados/pescado-y-marisco-congelado: gamba pelada",
+        "dia": "gambas peladas crudas medianas",
+        "bonpreu": "gamba pelada crua mitjana",
+        "caprabo": "2059919-congelados/2059934-marisco/2059938-otros-mariscos: gamba pelada mediana"
+      },
+      "pinned": {
+        "mercadona": "24181",
+        "aldi": "congelados/pescado-y-marisco-congelado/600698000",
+        "dia": "269059",
+        "bonpreu": "27125",
+        "caprabo": "17816141"
+      }
+    },
+    {
+      "id": "salmon-entero",
+      "name": "Salmón entero",
+      "unit": "kg",
+      "queries": {
+        "consum": "salmon entero",
+        "bonpreu": "salmo sencer"
+      },
+      "pinned": {
+        "consum": "13469",
+        "bonpreu": "06207"
+      }
+    },
+    {
+      "id": "boqueron",
+      "name": "Boquerón fresco",
+      "unit": "kg",
+      "queries": {
+        "consum": "boqueron",
+        "bonpreu": "seito costa"
+      },
+      "pinned": {
+        "consum": "15522",
+        "bonpreu": "07835"
+      }
+    },
+    {
+      "id": "ajo-troceado",
+      "name": "Ajo troceado",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "ajo troceado",
+        "dia": "ajo troceado",
+        "consum": "ajo picado verleal",
+        "caprabo": "2059919-congelados/2059942-patatas-verduras-y-setas/2059950-otras-verduras-: ajo picado verleal"
+      },
+      "pinned": {
+        "mercadona": "61251",
+        "dia": "253954",
+        "consum": "24030",
+        "caprabo": "26160960"
+      }
+    },
+    {
+      "id": "vinagre-limpieza",
+      "name": "Vinagre de limpieza",
+      "unit": "L",
+      "queries": {
+        "mercadona": "vinagre limpieza",
+        "aldi": "limpieza-y-hogar/productos-de-limpieza: vinagre limpieza",
+        "dia": "vinagre limpieza",
+        "consum": "limpiador concentrado vinagre",
+        "bonpreu": "vinagre neteja concentrat",
+        "caprabo": "2060538-limpieza/2060556-limpiahogar-y-bano/2060559-multiusos-y-multisuperficies: vinagre"
+      },
+      "pinned": {
+        "mercadona": "49402",
+        "aldi": "limpieza-y-hogar/productos-de-limpieza/601495400",
+        "dia": "301698",
+        "consum": "7021",
+        "bonpreu": "26349",
+        "caprabo": "15728470"
+      }
+    },
+    {
+      "id": "esponja-bano",
+      "name": "Esponja de baño (flor)",
+      "unit": "ud",
+      "queries": {
+        "mercadona": "esponja bano flor",
+        "bonpreu": "esponja bany flor bonpreu",
+        "dia": "esponja exfoliante",
+        "consum": "esponja bano flor",
+        "caprabo": "2060401-higiene-y-belleza/2060514-utiles-higiene-y-belleza/2060521-accesorios-bano-y-otros: esponja flor"
+      },
+      "pinned": {
+        "mercadona": "13654",
+        "bonpreu": "04708",
+        "dia": "293505",
+        "consum": "31202",
+        "caprabo": "16662835"
+      }
+    },
+    {
+      "id": "macarrones",
+      "name": "Macarrones",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "macarron hacendado -integral -huevo -fino -rayado -cheese",
+        "bonpreu": "macarrons gruixuts",
+        "aldi": "despensa/pasta: macarrones",
+        "dia": "macarrones dia -integrales",
+        "consum": "macarrones paquete -finos -rayados -integral",
+        "caprabo": "2059806-alimentacion/2060029-legumbres-arroz-y-pasta/2060034-macarrones-y-pasta-corta: macarrones eroski"
+      },
+      "pinned": {
+        "mercadona": "6250",
+        "bonpreu": "79534",
+        "aldi": "despensa/pasta/793500",
+        "dia": "50973",
+        "consum": "8504",
+        "caprabo": "349183"
+      }
+    },
+    {
+      "id": "gelatina-fresa",
+      "name": "Gelatina de fresa en polvo",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "preparado polvo gelatina fresa",
+        "bonpreu": "royal gelatina maduixa -0",
+        "dia": "gelatina fresa delimagic -azucar",
+        "consum": "gelatina fresa consum",
+        "caprabo": "2060118-dulces-y-desayuno/2060182-azucar-y-edulcorante/5000288-gelatinas-reposteria: gelatina fresa -0%"
+      },
+      "pinned": {
+        "mercadona": "12888",
+        "bonpreu": "24064",
+        "dia": "44619",
+        "consum": "12120",
+        "caprabo": "23636731"
+      }
+    },
+    {
+      "id": "pasta-estrellas",
+      "name": "Pasta estrellas",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "pasta estrellas hacendado",
+        "bonpreu": "pasta estrelles",
+        "dia": "pasta estrellas",
+        "consum": "pasta estrellas",
+        "caprabo": "2059806-alimentacion/2060029-legumbres-arroz-y-pasta/2060036-fideos-y-pasta-sopa: estrellitas"
+      },
+      "pinned": {
+        "mercadona": "6363",
+        "bonpreu": "58455",
+        "dia": "187463",
+        "consum": "5751",
+        "caprabo": "9519059"
+      }
+    },
+    {
+      "id": "mermelada-melocoton",
+      "name": "Mermelada de melocotón",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "mermelada melocoton -monodosis",
+        "bonpreu": "melmelada pressec bonpreu",
+        "dia": "mermelada melocoton extra dia -0%",
+        "consum": "mermelada melocoton frasco",
+        "caprabo": "2060118-dulces-y-desayuno/2060173-miel-y-mermelada/2060174-melocoton-y-albaricoque: mermelada melocoton eroski -bio"
+      },
+      "pinned": {
+        "mercadona": "86684",
+        "bonpreu": "80311",
+        "dia": "20586",
+        "consum": "5712",
+        "caprabo": "23415300"
+      }
+    },
+    {
+      "id": "anis-grano",
+      "name": "Anís en grano",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "anis grano",
+        "caprabo": "2059806-alimentacion/2060056-salsas-y-especias/2060066-otras-especias: anis verde"
+      },
+      "pinned": {
+        "mercadona": "34123",
+        "caprabo": "695726"
+      }
+    },
+    {
+      "id": "sazonador-paella",
+      "name": "Condimento para paella",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "sazonador paella",
+        "dia": "sazonador paella dia",
+        "consum": "preparado paella",
+        "caprabo": "2059806-alimentacion/2060056-salsas-y-especias/2060066-otras-especias: sazonador paella carne"
+      },
+      "pinned": {
+        "mercadona": "34702",
+        "dia": "311783",
+        "consum": "10959",
+        "caprabo": "24067050"
+      }
+    },
+    {
+      "id": "refresco-limon",
+      "name": "Refresco de limón 2 L",
+      "unit": "L",
+      "queries": {
+        "mercadona": "refresco limon hacendado -lima -zero -lata",
+        "dia": "refresco limon dia",
+        "consum": "refresco limon botella 2 l -lima -cero",
+        "caprabo": "2060211-bebidas/2060219-refrescos/2060223-limon-con-gas: refresco limon eroski 2 litros"
+      },
+      "pinned": {
+        "mercadona": "29077",
+        "dia": "82954",
+        "consum": "19926",
+        "caprabo": "17771320"
       }
     }
   ]

@@ -100,7 +100,7 @@ def _tarjetas(html):
     """[(id, nombre, precio, cantidad_txt)] de una página de categoría."""
     html = re.sub(r"\s+", " ", html)
     out = []
-    for parte in html.split('class="product-title product-title-resp"')[1:]:
+    for parte in html.split('class="product-description"')[1:]:   # vale para la vista pequeña y la grande
         m_id = re.search(r"productdetail/(\d+)-", parte)
         m_nom = re.search(r'product-title-link"[^>]*>([^<]+)<', parte)
         precios = re.findall(r'class="price-offer-now">\s*([\d.,]+)\s*<', parte)
