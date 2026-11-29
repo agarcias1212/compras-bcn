@@ -48,8 +48,22 @@
     "candidatos": []
   },
   "nuez-moscada": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "nou moscada molta",
+    "candidatos": [
+      {
+        "product_id": "18975",
+        "name": "BONPREU Nou moscada molta",
+        "packaging": null,
+        "price": 1.26,
+        "ref_price": 28.0,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/18975",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/5540c312-55cc-4cdb-8dfd-556dfa489c59/150x150.webp"
+      }
+    ],
+    "elegido": "18975",
+    "nuevo_pin": "18975"
   },
   "margarina": {
     "modo": "omitido",
@@ -120,8 +134,52 @@
     "candidatos": []
   },
   "cappuccino": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "cafe soluble capuccino",
+    "candidatos": [
+      {
+        "product_id": "88195",
+        "name": "MARCILLA Cafè soluble Cappuccino Milka",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 18.69,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/88195",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/e6567574-0930-4aaf-a942-e81b53ccc739/150x150.webp"
+      },
+      {
+        "product_id": "59577",
+        "name": "NESCAFÉ Cafè soluble Cappuccino",
+        "packaging": null,
+        "price": 4.95,
+        "ref_price": 19.8,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/59577",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/272875f1-2954-4861-82ea-71e96645f6e2/150x150.webp"
+      },
+      {
+        "product_id": "04764",
+        "name": "NESCAFÉ Cafè soluble descafeïnat Cappuccino",
+        "packaging": null,
+        "price": 4.95,
+        "ref_price": 19.8,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/04764",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/3ee4787a-ecc0-48ba-ba74-eb8a72d7e0fe/150x150.webp"
+      },
+      {
+        "product_id": "66321",
+        "name": "MARCILLA Cafè soluble Cappuccino Original",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 16.99,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/66321",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/590ee785-9bcc-4a78-9f50-b9314ab9fb9e/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "salchichas-frankfurt": {
     "modo": "omitido",
@@ -360,11 +418,8 @@
     "candidatos": []
   },
   "papel-higienico": {
-    "modo": "busqueda",
-    "query": "paper higienic -humit",
-    "candidatos": [],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "hamburguesa-vacuno": {
     "modo": "omitido",
@@ -407,8 +462,22 @@
     "candidatos": []
   },
   "nachos": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "nachos -salsa",
+    "candidatos": [
+      {
+        "product_id": "49306",
+        "name": "TGT Formatge ratllat especial nachos",
+        "packaging": null,
+        "price": 2.35,
+        "ref_price": 15.67,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/49306",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1ac427f4-47a0-4eab-8050-da3d7870bd5f/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "garbanzos": {
     "modo": "omitido",

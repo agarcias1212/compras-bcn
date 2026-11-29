@@ -363,8 +363,8 @@
         "product_id": "7112",
         "name": "Queso Brie Punta 200 Gr",
         "packaging": null,
-        "price": 1.65,
-        "ref_price": 8.25,
+        "price": 1.75,
+        "ref_price": 8.75,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/queso-brie-punta/7197051"
       }
@@ -573,13 +573,13 @@
         "url": "https://tienda.consum.es/es/p/ajo-molido/7435840"
       },
       {
-        "product_id": "10572",
-        "name": "Ajo Tarro 58 Gr",
+        "product_id": "46013",
+        "name": "Sazonador Ajo y Perejil 70 Gr",
         "packaging": null,
-        "price": 2.89,
-        "ref_price": 49.83,
+        "price": 1.25,
+        "ref_price": 17.86,
         "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/ajo-tarro/308759"
+        "url": "https://tienda.consum.es/es/p/sazonador-ajo-y-perejil/7476435"
       },
       {
         "product_id": "9208",
@@ -591,22 +591,22 @@
         "url": "https://tienda.consum.es/es/p/sazonador-ajo-perejil-tarro/679191"
       },
       {
-        "product_id": "46013",
-        "name": "Sazonador Ajo y Perejil 70 Gr",
+        "product_id": "10572",
+        "name": "Ajo Tarro 58 Gr",
         "packaging": null,
-        "price": 1.25,
-        "ref_price": 17.86,
+        "price": 2.89,
+        "ref_price": 49.83,
         "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/sazonador-ajo-y-perejil/7476435"
+        "url": "https://tienda.consum.es/es/p/ajo-tarro/308759"
       },
       {
-        "product_id": "6475",
-        "name": "Pan Tostado Sabor Ajo y Perejil 160 Gr",
+        "product_id": "43438",
+        "name": "Aliño Aceite-Ajo-Perejil 250 Gr",
         "packaging": null,
-        "price": 1.2,
-        "ref_price": 7.5,
+        "price": 1.79,
+        "ref_price": 7.16,
         "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/pan-tostado-sabor-ajo-y-perejil/7153794"
+        "url": "https://tienda.consum.es/es/p/alino-aceite-ajo-perejil/7458750"
       }
     ],
     "elegido": null,
@@ -906,8 +906,8 @@
         "product_id": "46902",
         "name": "Jamón de Cebo Ibérico 50% Ibérico 24 Meses",
         "packaging": null,
-        "price": 54.0,
-        "ref_price": 54.0,
+        "price": 48.6,
+        "ref_price": 48.6,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/jamon-de-cebo-iberico-50-iberico-24-meses/7486269"
       }
@@ -951,8 +951,8 @@
         "product_id": "4703",
         "name": "Tomate Ensalada",
         "packaging": null,
-        "price": 0.51,
-        "ref_price": 2.55,
+        "price": 0.5,
+        "ref_price": 2.49,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/tomate-ensalada/60012"
       }
@@ -979,8 +979,8 @@
         "product_id": "4710",
         "name": "Lechuga Iceberg Peso Aproximado 350 Gr. 0,35 Kg",
         "packaging": null,
-        "price": 1.05,
-        "ref_price": 3.0,
+        "price": 0.9,
+        "ref_price": 2.57,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/lechuga-iceberg-peso-aproximado-350-gr/71126"
       }
@@ -993,8 +993,8 @@
         "product_id": "5355",
         "name": "Calabacín Verde",
         "packaging": null,
-        "price": 0.87,
-        "ref_price": 1.9,
+        "price": 0.73,
+        "ref_price": 1.59,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/calabacin-verde/5526694"
       }
@@ -1120,8 +1120,7 @@
     "nuevo_pin": null
   },
   "mayonesa-light": {
-    "modo": "busqueda",
-    "query": "salsa ligera",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "9235",
@@ -1132,9 +1131,7 @@
         "ref_unit": "L",
         "url": "https://tienda.consum.es/es/p/salsa-ligera-bocabajo/7043214"
       }
-    ],
-    "elegido": "9235",
-    "nuevo_pin": "9235"
+    ]
   },
   "mostaza": {
     "modo": "fijado",
@@ -1261,13 +1258,13 @@
         "url": "https://tienda.consum.es/es/p/molde-aluminio-rectangular-27-l/7409394"
       },
       {
-        "product_id": "30558",
-        "name": "Molde Aluminio Rectangular, 2,2 L 2 U",
+        "product_id": "30666",
+        "name": "Molde Aluminio Rectangular, 0,5 L 5 U",
         "packaging": null,
-        "price": 2.25,
+        "price": 1.95,
         "ref_price": null,
         "ref_unit": "1 U",
-        "url": "https://tienda.consum.es/es/p/molde-aluminio-rectangular-22-l/7409386"
+        "url": "https://tienda.consum.es/es/p/molde-aluminio-rectangular-05-l/7409373"
       }
     ],
     "elegido": null,
@@ -1329,40 +1326,40 @@
         "url": "https://tienda.consum.es/es/p/higienico-doble-capa-compacto/7216666"
       },
       {
-        "product_id": "34071",
-        "name": "Higiénico Doble Capa Original 24 U",
+        "product_id": "6672",
+        "name": "Higiénico Doble Capa 6 U",
         "packaging": null,
-        "price": 5.99,
-        "ref_price": 0.25,
+        "price": 1.89,
+        "ref_price": 0.315,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-doble-capa-original/7436553"
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa/7166887"
       },
       {
-        "product_id": "29894",
-        "name": "Higiénico Megarollo 6 Rollos 6 U",
+        "product_id": "27943",
+        "name": "Higiénico Resistente Cuatro Capas 8 U",
         "packaging": null,
-        "price": 2.99,
-        "ref_price": 0.498,
+        "price": 3.7,
+        "ref_price": 0.463,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-megarollo-6-rollos/7403921"
+        "url": "https://tienda.consum.es/es/p/higienico-resistente-cuatro-capas/7383834"
       },
       {
-        "product_id": "46913",
-        "name": "Higiénico Seda Acolchado 6 U",
+        "product_id": "6804",
+        "name": "Higiénico Doble Capa 12 U",
         "packaging": null,
-        "price": 2.79,
-        "ref_price": 0.465,
+        "price": 2.5,
+        "ref_price": 0.208,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-seda-acolchado/7485910"
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa/7177723"
       },
       {
-        "product_id": "6373",
-        "name": "Higiénico Mega3 4 U",
+        "product_id": "6805",
+        "name": "Higiénico Triple Capa Perfumado 12 U",
         "packaging": null,
-        "price": 3.19,
-        "ref_price": 0.797,
+        "price": 4.99,
+        "ref_price": 0.416,
         "ref_unit": "ud",
-        "url": "https://tienda.consum.es/es/p/higienico-mega3/7141471"
+        "url": "https://tienda.consum.es/es/p/higienico-triple-capa-perfumado/7177736"
       }
     ],
     "elegido": null,
@@ -1372,6 +1369,15 @@
     "modo": "busqueda",
     "query": "hamburguesa vacuno -pollo -cerdo -vegetal -pan -mixta",
     "candidatos": [
+      {
+        "product_id": "6109",
+        "name": "Burger de Vacuno 4 Unidades 360 Gr",
+        "packaging": null,
+        "price": 4.2,
+        "ref_price": 11.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/burger-de-vacuno-4-unidades/7098734"
+      },
       {
         "product_id": "33787",
         "name": "Vacuno Ceb.Caramelizad Burger Meat 150 Gr",
@@ -1389,15 +1395,6 @@
         "ref_price": 12.08,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/vacuno-burger-meat/7470032"
-      },
-      {
-        "product_id": "6109",
-        "name": "Burger de Vacuno 4 Unidades 360 Gr",
-        "packaging": null,
-        "price": 4.2,
-        "ref_price": 11.67,
-        "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/burger-de-vacuno-4-unidades/7098734"
       },
       {
         "product_id": "5165",
@@ -1428,8 +1425,8 @@
         "product_id": "7610",
         "name": "Hamburguesa Pollo y Espinacas 313 Gr",
         "packaging": null,
-        "price": 3.49,
-        "ref_price": 11.15,
+        "price": 3.21,
+        "ref_price": 10.26,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/hamburguesa-pollo-y-espinacas/7224421"
       }
@@ -1589,8 +1586,8 @@
         "product_id": "4708",
         "name": "Pimiento Rojo",
         "packaging": null,
-        "price": 1.12,
-        "ref_price": 3.49,
+        "price": 1.05,
+        "ref_price": 3.29,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/pimiento-rojo/66290"
       }

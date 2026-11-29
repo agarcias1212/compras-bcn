@@ -105,19 +105,8 @@
     ]
   },
   "cerdo": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "6833388",
-        "name": "Lomo de cerdo trozo XXL EROSKI, bandeja aprox. 1.2 kg",
-        "packaging": null,
-        "price": 5.4,
-        "ref_price": 4.5,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/6833388-p/",
-        "image_url": "https://www.capraboacasa.com/images/6833388.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "leche-sin-lactosa": {
     "modo": "fijado",
@@ -390,8 +379,19 @@
     ]
   },
   "queso-brie": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6818090",
+        "name": "Queso Brie EROSKI, cuña 200 g",
+        "packaging": null,
+        "price": 1.65,
+        "ref_price": 8.25,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/6818090-p/",
+        "image_url": "https://www.capraboacasa.com/images/6818090.jpg"
+      }
+    ]
   },
   "leche-evaporada": {
     "modo": "fijado",
@@ -876,58 +876,7 @@
   "alubia-roja": {
     "modo": "busqueda",
     "query": "2059806-alimentacion/2060029-legumbres-arroz-y-pasta/2060030-legumbres: alubia roja -cocida",
-    "candidatos": [
-      {
-        "product_id": "15933138",
-        "name": "Alubia blanca selecta LUENGO, paquete 500 g",
-        "packaging": null,
-        "price": 2.15,
-        "ref_price": 4.3,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/15933138-p/",
-        "image_url": "https://www.capraboacasa.com/images/15933138.jpg"
-      },
-      {
-        "product_id": "14708085",
-        "name": "Alubia negrita LUENGO, paquete 500 g",
-        "packaging": null,
-        "price": 1.69,
-        "ref_price": 3.38,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/14708085-p/",
-        "image_url": "https://www.capraboacasa.com/images/14708085.jpg"
-      },
-      {
-        "product_id": "23466204",
-        "name": "Lenteja roja pelada LUENGO, bolsa 400 g",
-        "packaging": null,
-        "price": 2.65,
-        "ref_price": 6.63,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/23466204-p/",
-        "image_url": "https://www.capraboacasa.com/images/23466204.jpg"
-      },
-      {
-        "product_id": "20065355",
-        "name": "Alubia blanca riñón I.G.P. Bañeza EROSKI SELEQTIA, caja 500 g",
-        "packaging": null,
-        "price": 2.35,
-        "ref_price": 4.7,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/20065355-p/",
-        "image_url": "https://www.capraboacasa.com/images/20065355.jpg"
-      },
-      {
-        "product_id": "26016709",
-        "name": "Alubia pinta EROSKI, paquete 500 g",
-        "packaging": null,
-        "price": 1.15,
-        "ref_price": 2.3,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/26016709-p/",
-        "image_url": "https://www.capraboacasa.com/images/26016709.jpg"
-      }
-    ],
+    "candidatos": [],
     "elegido": null,
     "nuevo_pin": null
   },
@@ -962,19 +911,8 @@
     ]
   },
   "jamon-iberico": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "23053408",
-        "name": "Jamón ibérico de cebo 50% raza ibérica IGLESIAS, sobre 100 g",
-        "packaging": null,
-        "price": 6.49,
-        "ref_price": 64.9,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/23053408-p/",
-        "image_url": "https://www.capraboacasa.com/images/23053408.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "tomate-frito": {
     "modo": "fijado",
@@ -1013,8 +951,8 @@
         "product_id": "17506619",
         "name": "Tomate Bola, al peso, compra mínima 500 g",
         "packaging": null,
-        "price": 1.25,
-        "ref_price": 2.5,
+        "price": 1.3,
+        "ref_price": 2.6,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/17506619-p/",
         "image_url": "https://www.capraboacasa.com/images/17506619.jpg"
@@ -1039,48 +977,7 @@
   "lechuga": {
     "modo": "busqueda",
     "query": "2059698-frescos/2059710-verduras-y-hortalizas/2059716-lechuga-pepino-y-otros: lechuga iceberg",
-    "candidatos": [
-      {
-        "product_id": "71126",
-        "name": "Lechuga Iceberg EROSKI, unidad",
-        "packaging": null,
-        "price": 1.05,
-        "ref_price": null,
-        "ref_unit": null,
-        "url": "https://www.capraboacasa.com/es/productdetail/71126-p/",
-        "image_url": "https://www.capraboacasa.com/images/71126.jpg"
-      },
-      {
-        "product_id": "71332",
-        "name": "Lechuga Romana EROSKI, unidad",
-        "packaging": null,
-        "price": 1.18,
-        "ref_price": null,
-        "ref_unit": null,
-        "url": "https://www.capraboacasa.com/es/productdetail/71332-p/",
-        "image_url": "https://www.capraboacasa.com/images/71332.jpg"
-      },
-      {
-        "product_id": "536250",
-        "name": "Lechuga Trocadero de Galicia, unidad, aprox. 200 g",
-        "packaging": null,
-        "price": 1.95,
-        "ref_price": 9.75,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/536250-p/",
-        "image_url": "https://www.capraboacasa.com/images/536250.jpg"
-      },
-      {
-        "product_id": "22894984",
-        "name": "Lechuga hoja roure, 1u",
-        "packaging": null,
-        "price": 1.55,
-        "ref_price": null,
-        "ref_unit": null,
-        "url": "https://www.capraboacasa.com/es/productdetail/22894984-p/",
-        "image_url": "https://www.capraboacasa.com/images/22894984.jpg"
-      }
-    ],
+    "candidatos": [],
     "elegido": null,
     "nuevo_pin": null
   },
@@ -1091,8 +988,8 @@
         "product_id": "26794016",
         "name": "Calabacín verde, al peso, compra mínima 500 g",
         "packaging": null,
-        "price": 0.94,
-        "ref_price": 1.88,
+        "price": 0.95,
+        "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/26794016-p/",
         "image_url": "https://www.capraboacasa.com/images/26794016.jpg"
@@ -1222,58 +1119,7 @@
   "zumo-lima": {
     "modo": "busqueda",
     "query": "2059806-alimentacion/2059988-aceite-vinagre-sal-harina-y-pan-rallado/2059994-vinagres-especiales | 2059806-alimentacion/2059988-aceite-vinagre-sal-harina-y-pan-rallado/2059995-vinagre | 2059806-alimentacion/2060056-salsas-y-especias/2060062-otras-salsas-frias | 2060211-bebidas/2060243-zumos-y-nectar/4000006-zumos-y-nectares: zumo lima",
-    "candidatos": [
-      {
-        "product_id": "11639101",
-        "name": "Zumo de limón exprimido SOLIMON, botellín 28 cl",
-        "packaging": null,
-        "price": 1.45,
-        "ref_price": 5.18,
-        "ref_unit": "L",
-        "url": "https://www.capraboacasa.com/es/productdetail/11639101-p/",
-        "image_url": "https://www.capraboacasa.com/images/11639101.jpg"
-      },
-      {
-        "product_id": "23627474",
-        "name": "Zumo de limón exprimido EROSKI, botella 250 ml",
-        "packaging": null,
-        "price": 1.25,
-        "ref_price": 5.0,
-        "ref_unit": "L",
-        "url": "https://www.capraboacasa.com/es/productdetail/23627474-p/",
-        "image_url": "https://www.capraboacasa.com/images/23627474.jpg"
-      },
-      {
-        "product_id": "12750808",
-        "name": "Zumo de naranja 100% Premium GRANINI, botella 1 litro",
-        "packaging": null,
-        "price": 3.3,
-        "ref_price": 3.3,
-        "ref_unit": "L",
-        "url": "https://www.capraboacasa.com/es/productdetail/12750808-p/",
-        "image_url": "https://www.capraboacasa.com/images/12750808.jpg"
-      },
-      {
-        "product_id": "19539220",
-        "name": "Zumo de piña, manzana y uva EROSKI, brik 1 litro",
-        "packaging": null,
-        "price": 1.2,
-        "ref_price": 1.2,
-        "ref_unit": "L",
-        "url": "https://www.capraboacasa.com/es/productdetail/19539220-p/",
-        "image_url": "https://www.capraboacasa.com/images/19539220.jpg"
-      },
-      {
-        "product_id": "449603",
-        "name": "Zumo de manzana 100% Premium GRANINI, botella 1 litro",
-        "packaging": null,
-        "price": 2.99,
-        "ref_price": 2.99,
-        "ref_unit": "L",
-        "url": "https://www.capraboacasa.com/es/productdetail/449603-p/",
-        "image_url": "https://www.capraboacasa.com/images/449603.jpg"
-      }
-    ],
+    "candidatos": [],
     "elegido": null,
     "nuevo_pin": null
   },
@@ -1355,58 +1201,7 @@
   "bolsas-reutilizables": {
     "modo": "busqueda",
     "query": "2060538-limpieza/2060601-conservacion-alimentos/2060604-bolsas-de-conservacion: bolsa reutilizable",
-    "candidatos": [
-      {
-        "product_id": "16963266",
-        "name": "Bolsa para congelar ziploc ALBAL, caja 20 uds",
-        "packaging": null,
-        "price": 4.85,
-        "ref_price": 0.242,
-        "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/16963266-p/",
-        "image_url": "https://www.capraboacasa.com/images/16963266.jpg"
-      },
-      {
-        "product_id": "27197615",
-        "name": "Bolsa para congelar mediana EROSKI, caja 40 uds",
-        "packaging": null,
-        "price": 0.88,
-        "ref_price": 0.022,
-        "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/27197615-p/",
-        "image_url": "https://www.capraboacasa.com/images/27197615.jpg"
-      },
-      {
-        "product_id": "27197672",
-        "name": "Bolsa para congelar grande con cierre zip EROSKI, caja 10 uds",
-        "packaging": null,
-        "price": 0.87,
-        "ref_price": 0.087,
-        "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/27197672-p/",
-        "image_url": "https://www.capraboacasa.com/images/27197672.jpg"
-      },
-      {
-        "product_id": "16963001",
-        "name": "Bolsa multiuso zipper 1 litro ALBAL, caja 12 uds",
-        "packaging": null,
-        "price": 3.46,
-        "ref_price": 0.288,
-        "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/16963001-p/",
-        "image_url": "https://www.capraboacasa.com/images/16963001.jpg"
-      },
-      {
-        "product_id": "6832117",
-        "name": "Bolsa para bocadillo ALBAL, caja 50 uds",
-        "packaging": null,
-        "price": 2.35,
-        "ref_price": 0.047,
-        "ref_unit": "ud",
-        "url": "https://www.capraboacasa.com/es/productdetail/6832117-p/",
-        "image_url": "https://www.capraboacasa.com/images/6832117.jpg"
-      }
-    ],
+    "candidatos": [],
     "elegido": null,
     "nuevo_pin": null
   },
@@ -1717,8 +1512,8 @@
         "product_id": "26794008",
         "name": "Pimiento lamuyo rojo, al peso, compra mínima 500 g",
         "packaging": null,
-        "price": 1.8,
-        "ref_price": 3.6,
+        "price": 1.65,
+        "ref_price": 3.3,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/26794008-p/",
         "image_url": "https://www.capraboacasa.com/images/26794008.jpg"
@@ -1732,8 +1527,8 @@
         "product_id": "13118591",
         "name": "Pimiento dulce mezcla, bolsa 500 g",
         "packaging": null,
-        "price": 2.15,
-        "ref_price": 4.3,
+        "price": 2.29,
+        "ref_price": 4.58,
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/13118591-p/",
         "image_url": "https://www.capraboacasa.com/images/13118591.jpg"
@@ -1756,19 +1551,8 @@
     ]
   },
   "queso-untar": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "27617760",
-        "name": "Queso para untar natural EROSKI, tarrina 300 g",
-        "packaging": null,
-        "price": 1.4,
-        "ref_price": 4.67,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/27617760-p/",
-        "image_url": "https://www.capraboacasa.com/images/27617760.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "perejil": {
     "modo": "fijado",

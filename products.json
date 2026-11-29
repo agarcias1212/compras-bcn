@@ -164,7 +164,8 @@
         "bonpreu": "54981",
         "dia": "260899",
         "consum": "8265",
-        "caprabo": "6833388"
+        "caprabo": "6833388",
+        "aldi": "carne/cerdo/951400"
       }
     },
     {
@@ -268,7 +269,8 @@
         "mercadona": "34173",
         "dia": "297207",
         "consum": "35877",
-        "caprabo": "308981"
+        "caprabo": "308981",
+        "bonpreu": "18975"
       }
     },
     {
@@ -599,7 +601,7 @@
       "pinned": {
         "dia": "296356",
         "consum": "10194",
-        "aldi": "fruta-y-verdura/verduras-y-hortalizas/990900",
+        "aldi": "fruta-y-verdura/verduras-y-hortalizas/319200",
         "bonpreu": "02473",
         "caprabo": "7114903"
       }
@@ -618,7 +620,7 @@
       },
       "pinned": {
         "aldi": "limpieza-y-hogar/cuidado-de-la-ropa/602140700",
-        "mercadona": "86397",
+        "mercadona": "18795",
         "dia": "273998",
         "consum": "45813",
         "bonpreu": "74079",
@@ -802,7 +804,7 @@
       "pinned": {
         "dia": "1293",
         "mercadona": "5598",
-        "aldi": "despensa/especias-y-condimentos/600719200",
+        "aldi": "despensa/especias-y-condimentos/601811701",
         "consum": "35919",
         "bonpreu": "05867",
         "caprabo": "27221423"
@@ -982,7 +984,7 @@
       "pinned": {
         "dia": "105429",
         "mercadona": "86341",
-        "aldi": "desayuno/cereales/601491500",
+        "aldi": "desayuno/cereales/273600",
         "consum": "33872",
         "bonpreu": "07381",
         "caprabo": "26747618"
@@ -1326,7 +1328,8 @@
         "dia": "110",
         "mercadona": "69937",
         "consum": "4703",
-        "caprabo": "17506619"
+        "caprabo": "17506619",
+        "aldi": "fruta-y-verdura/verduras-y-hortalizas/980700"
       }
     },
     {
@@ -1387,7 +1390,8 @@
         "mercadona": "69338",
         "consum": "5355",
         "bonpreu": "07315",
-        "caprabo": "26794016"
+        "caprabo": "26794016",
+        "aldi": "fruta-y-verdura/verduras-y-hortalizas/982500"
       }
     },
     {
@@ -1488,7 +1492,7 @@
       "pinned": {
         "dia": "171233",
         "mercadona": "8280",
-        "aldi": "fruta-y-verdura/fruta/988500",
+        "aldi": "fruta-y-verdura/fruta/601591500",
         "consum": "47145",
         "bonpreu": "49235",
         "caprabo": "24918351"

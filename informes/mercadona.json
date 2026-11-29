@@ -445,18 +445,30 @@
     "nuevo_pin": null
   },
   "detergente-marsella": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "detergente marsella",
     "candidatos": [
       {
-        "product_id": "86397",
+        "product_id": "18795",
         "name": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
         "packaging": "Botella",
         "price": 3.5,
-        "ref_price": 0.07,
+        "ref_price": 0.059,
         "ref_unit": "lavado",
-        "url": "https://tienda.mercadona.es/product/86397/detergente-ropa-jabon-natural-marsella-bosque-verde-liquido-botella"
+        "url": "https://tienda.mercadona.es/product/18795/detergente-ropa-jabon-natural-marsella-bosque-verde-liquido-botella"
+      },
+      {
+        "product_id": "14271",
+        "name": "Detergente ropa jabón de Marsella Bosque Verde en polvo",
+        "packaging": "Caja",
+        "price": 5.9,
+        "ref_price": 0.118,
+        "ref_unit": "lavado",
+        "url": "https://tienda.mercadona.es/product/14271/detergente-ropa-jabon-marsella-bosque-verde-polvo-contiene-dosificador-caja"
       }
-    ]
+    ],
+    "elegido": "18795",
+    "nuevo_pin": "18795"
   },
   "cappuccino": {
     "modo": "fijado",
@@ -749,16 +761,15 @@
         "product_id": "5330",
         "name": "Lenteja pardina Hacendado",
         "packaging": "Paquete",
-        "price": 1.85,
-        "ref_price": 1.85,
+        "price": 1.75,
+        "ref_price": 1.75,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete"
       }
     ]
   },
   "manzanilla": {
-    "modo": "busqueda",
-    "query": "manzanilla -aceituna -oliva -vino -champu -anchoa -relleno -gel",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "11168",
@@ -768,32 +779,11 @@
         "ref_price": 0.033,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11168/infusion-manzanilla-hacendado-caja"
-      },
-      {
-        "product_id": "11430",
-        "name": "Infusión Manzanilla con anís Hacendado",
-        "packaging": "Caja",
-        "price": 0.85,
-        "ref_price": 0.042,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/11430/infusion-manzanilla-con-anis-hacendado-caja"
-      },
-      {
-        "product_id": "11454",
-        "name": "Infusión Manzanilla sabor a miel Hacendado",
-        "packaging": "Caja",
-        "price": 1.15,
-        "ref_price": 0.057,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/11454/infusion-manzanilla-sabor-miel-hacendado-con-edulcorante-caja"
       }
-    ],
-    "elegido": "11168",
-    "nuevo_pin": "11168"
+    ]
   },
   "infusion-manzana-canela": {
-    "modo": "busqueda",
-    "query": "infusion manzana canela",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "52607",
@@ -804,13 +794,10 @@
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/52607/infusion-manzana-canela-hacendado-caja"
       }
-    ],
-    "elegido": "52607",
-    "nuevo_pin": "52607"
+    ]
   },
   "poleo-menta": {
-    "modo": "busqueda",
-    "query": "poleo menta",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "60671",
@@ -821,13 +808,10 @@
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/60671/infusion-menta-poleo-hacendado-caja"
       }
-    ],
-    "elegido": "60671",
-    "nuevo_pin": "60671"
+    ]
   },
   "tila": {
-    "modo": "busqueda",
-    "query": "tila -tilapia",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "11431",
@@ -838,13 +822,10 @@
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/11431/infusion-tila-hacendado-caja"
       }
-    ],
-    "elegido": "11431",
-    "nuevo_pin": "11431"
+    ]
   },
   "te-verde": {
-    "modo": "busqueda",
-    "query": "te verde -matcha -bebida",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "13651",
@@ -854,32 +835,11 @@
         "ref_price": 0.037,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/13651/te-verde-hacendado-caja"
-      },
-      {
-        "product_id": "11175",
-        "name": "Té verde con hierbabuena Hacendado",
-        "packaging": "Caja",
-        "price": 1.35,
-        "ref_price": 0.068,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/11175/te-verde-con-hierbabuena-hacendado-caja"
-      },
-      {
-        "product_id": "21827",
-        "name": "Refresco té verde Zero Hacendado sabor maracuyá y mango",
-        "packaging": null,
-        "price": 3.0,
-        "ref_price": 0.5,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/21827/refresco-te-verde-sabor-maracuya-mango-hacendado-zero"
       }
-    ],
-    "elegido": "13651",
-    "nuevo_pin": "13651"
+    ]
   },
   "rooibos": {
-    "modo": "busqueda",
-    "query": "rooibos",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "13652",
@@ -890,13 +850,10 @@
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/13652/infusion-rooibos-citricos-hacendado-caja"
       }
-    ],
-    "elegido": "13652",
-    "nuevo_pin": "13652"
+    ]
   },
   "infusion-frutos-rojos": {
-    "modo": "busqueda",
-    "query": "infusion frutos rojos",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "8805",
@@ -907,9 +864,7 @@
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/8805/infusion-frutos-rojos-hacendado-caja"
       }
-    ],
-    "elegido": "8805",
-    "nuevo_pin": "8805"
+    ]
   },
   "maiz-palomitas": {
     "modo": "fijado",
@@ -1083,7 +1038,7 @@
         "product_id": "69937",
         "name": "Tomate ensalada",
         "packaging": "Pieza",
-        "price": 0.6,
+        "price": 0.58,
         "ref_price": 2.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -1153,7 +1108,7 @@
         "product_id": "3238",
         "name": "Mandarina",
         "packaging": "Pieza",
-        "price": 0.24,
+        "price": 0.26,
         "ref_price": 2.15,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3238/mandarina-pieza"
@@ -1167,7 +1122,7 @@
         "product_id": "3897",
         "name": "Lima",
         "packaging": "Pieza",
-        "price": 0.38,
+        "price": 0.34,
         "ref_price": 4.8,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3897/lima-pieza"
@@ -1258,6 +1213,15 @@
         "url": "https://tienda.mercadona.es/product/21889/cocktail-sabor-caipirinha-coco-sin-alcohol-piomka-con-zumo-lima-botellin"
       },
       {
+        "product_id": "39702",
+        "name": "Bebida zumo de frutas con gas Magic sin alcohol",
+        "packaging": "Botella",
+        "price": 2.5,
+        "ref_price": 3.33,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/39702/bebida-zumo-frutas-con-gas-magic-sin-alcohol-botella"
+      },
+      {
         "product_id": "26990",
         "name": "Refresco lima limón Sprite",
         "packaging": "Botella",
@@ -1270,8 +1234,8 @@
         "product_id": "28176",
         "name": "Refresco lima limón Sprite",
         "packaging": "Pack-8",
-        "price": 5.2,
-        "ref_price": 1.97,
+        "price": 4.32,
+        "ref_price": 1.64,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/28176/refresco-lima-limon-sprite-pack-8"
       },
@@ -1279,19 +1243,10 @@
         "product_id": "27845",
         "name": "Refresco lima limón Sprite",
         "packaging": "Lata",
-        "price": 0.69,
-        "ref_price": 2.09,
+        "price": 0.59,
+        "ref_price": 1.79,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/27845/refresco-lima-limon-sprite-lata"
-      },
-      {
-        "product_id": "21731",
-        "name": "Refresco lima limón Hacendado fresh gas",
-        "packaging": "Botella",
-        "price": 0.95,
-        "ref_price": 0.47,
-        "ref_unit": "L",
-        "url": "https://tienda.mercadona.es/product/21731/refresco-lima-limon-hacendado-fresh-gas-botella"
       }
     ],
     "elegido": null,
@@ -1372,15 +1327,6 @@
     "query": "bolsa reutilizable -congelacion -zip -multiusos",
     "candidatos": [
       {
-        "product_id": "50199",
-        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
-        "packaging": "Caja",
-        "price": 5.0,
-        "ref_price": 1.0,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
-      },
-      {
         "product_id": "8945",
         "name": "Mascarillas quirúrgicas Deliplus no reutilizables",
         "packaging": "Paquete",
@@ -1415,6 +1361,15 @@
         "ref_price": 0.175,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/15968/vasos-grandes-plastico-bosque-verde-reutilizables-multiusos-550-ml-paquete"
+      },
+      {
+        "product_id": "13717",
+        "name": "Cucharas de plástico Bosque Verde reutilizables",
+        "packaging": "Paquete",
+        "price": 1.55,
+        "ref_price": 0.104,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/13717/cucharas-plastico-bosque-verde-reutilizables-paquete"
       }
     ],
     "elegido": null,
@@ -1424,15 +1379,6 @@
     "modo": "busqueda",
     "query": "bolsa cierre -basura",
     "candidatos": [
-      {
-        "product_id": "50199",
-        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
-        "packaging": "Caja",
-        "price": 5.0,
-        "ref_price": 1.0,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
-      },
       {
         "product_id": "49224",
         "name": "Bolsas congelación medianas Bosque Verde reutilizables",
@@ -1468,6 +1414,15 @@
         "ref_price": 0.083,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/49074/bolsas-zip-congelacion-grandes-bosque-verde-27-x-308-cm-caja"
+      },
+      {
+        "product_id": "15636",
+        "name": "Bolsa isotérmica",
+        "packaging": null,
+        "price": 1.9,
+        "ref_price": 1.9,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/15636/bolsa-isotermica"
       }
     ],
     "elegido": null,
@@ -1684,8 +1639,8 @@
         "product_id": "8645",
         "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
         "packaging": null,
-        "price": 4.1,
-        "ref_price": 22.78,
+        "price": 3.45,
+        "ref_price": 19.17,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/8645/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-pack-3"
       },
@@ -1693,8 +1648,8 @@
         "product_id": "8618",
         "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
         "packaging": "Vaso",
-        "price": 1.65,
-        "ref_price": 27.5,
+        "price": 1.4,
+        "ref_price": 23.33,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/8618/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-vaso"
       }
@@ -1863,7 +1818,7 @@
         "product_id": "69310",
         "name": "Pimiento rojo",
         "packaging": "Pieza",
-        "price": 0.9,
+        "price": 0.96,
         "ref_price": 2.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
