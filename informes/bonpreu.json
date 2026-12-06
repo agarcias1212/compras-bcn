@@ -48,22 +48,8 @@
     "candidatos": []
   },
   "nuez-moscada": {
-    "modo": "busqueda",
-    "query": "nou moscada molta",
-    "candidatos": [
-      {
-        "product_id": "18975",
-        "name": "BONPREU Nou moscada molta",
-        "packaging": null,
-        "price": 1.26,
-        "ref_price": 28.0,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/18975",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/5540c312-55cc-4cdb-8dfd-556dfa489c59/150x150.webp"
-      }
-    ],
-    "elegido": "18975",
-    "nuevo_pin": "18975"
+    "modo": "omitido",
+    "candidatos": []
   },
   "margarina": {
     "modo": "omitido",
@@ -134,60 +120,30 @@
     "candidatos": []
   },
   "cappuccino": {
-    "modo": "busqueda",
-    "query": "cafe soluble capuccino",
-    "candidatos": [
-      {
-        "product_id": "88195",
-        "name": "MARCILLA Cafè soluble Cappuccino Milka",
-        "packaging": null,
-        "price": 2.99,
-        "ref_price": 18.69,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/88195",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/e6567574-0930-4aaf-a942-e81b53ccc739/150x150.webp"
-      },
-      {
-        "product_id": "59577",
-        "name": "NESCAFÉ Cafè soluble Cappuccino",
-        "packaging": null,
-        "price": 4.95,
-        "ref_price": 19.8,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/59577",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/272875f1-2954-4861-82ea-71e96645f6e2/150x150.webp"
-      },
-      {
-        "product_id": "04764",
-        "name": "NESCAFÉ Cafè soluble descafeïnat Cappuccino",
-        "packaging": null,
-        "price": 4.95,
-        "ref_price": 19.8,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/04764",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/3ee4787a-ecc0-48ba-ba74-eb8a72d7e0fe/150x150.webp"
-      },
-      {
-        "product_id": "66321",
-        "name": "MARCILLA Cafè soluble Cappuccino Original",
-        "packaging": null,
-        "price": 2.99,
-        "ref_price": 16.99,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/66321",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/590ee785-9bcc-4a78-9f50-b9314ab9fb9e/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "salchichas-frankfurt": {
     "modo": "omitido",
     "candidatos": []
   },
   "clavo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "clau olor",
+    "candidatos": [
+      {
+        "product_id": "18931",
+        "name": "BONPREU Clau en gra",
+        "packaging": null,
+        "price": 1.19,
+        "ref_price": 39.67,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/18931",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/d7d3e1ba-d2fc-41ca-b8c3-b962c6b0f52b/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "canela-rama": {
     "modo": "omitido",
@@ -214,8 +170,62 @@
     "candidatos": []
   },
   "ajo-polvo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "all pols",
+    "candidatos": [
+      {
+        "product_id": "70327",
+        "name": "ZANETTI Formatge Parmigiano Reggiano pols",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 32.25,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/70327",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/4d0ed1b2-1ec4-42db-9f5a-b3a5c74a2fa5/150x150.webp"
+      },
+      {
+        "product_id": "33958",
+        "name": "ZANETTI Formatge grana padano en pols",
+        "packaging": null,
+        "price": 1.99,
+        "ref_price": 19.9,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/33958",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/b49a82e0-8c35-4653-8165-b0132be6c4d5/150x150.webp"
+      },
+      {
+        "product_id": "60755",
+        "name": "ROYAL Gasificant en pols",
+        "packaging": null,
+        "price": 2.25,
+        "ref_price": 28.13,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/60755",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/42b0c7a2-d1e0-4dc9-87a1-bcb9b394dff8/150x150.webp"
+      },
+      {
+        "product_id": "79855",
+        "name": "EL TIGRE Gasificant en pols",
+        "packaging": null,
+        "price": 0.89,
+        "ref_price": 22.25,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/79855",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/4e1ad367-1afa-4ef1-9d2a-6aa559bf67c3/150x150.webp"
+      },
+      {
+        "product_id": "03359",
+        "name": "BONPREU Formatge fos en pols",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 8.6,
+        "ref_unit": "kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/03359",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ab4f5efc-68a9-4adf-a930-122251e9e73d/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "romero": {
     "modo": "omitido",
@@ -462,22 +472,8 @@
     "candidatos": []
   },
   "nachos": {
-    "modo": "busqueda",
-    "query": "nachos -salsa",
-    "candidatos": [
-      {
-        "product_id": "49306",
-        "name": "TGT Formatge ratllat especial nachos",
-        "packaging": null,
-        "price": 2.35,
-        "ref_price": 15.67,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/49306",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1ac427f4-47a0-4eab-8050-da3d7870bd5f/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "garbanzos": {
     "modo": "omitido",
@@ -533,6 +529,118 @@
   },
   "apio": {
     "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "galets": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "cacao-soluble": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "azucar-moreno": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "laurel": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "maizena": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "sardinillas-tomate": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "pan-leche": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "cebolla-figueres": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "naranja-zumo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "pepino": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "secreto-iberico": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "cachopo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chorizo-criollo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "gamba-pelada": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "salmon-entero": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "boqueron": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "ajo-troceado": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "vinagre-limpieza": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "esponja-bano": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "macarrones": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "gelatina-fresa": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "pasta-estrellas": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "mermelada-melocoton": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "anis-grano": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "sazonador-paella": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "refresco-limon": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "pavo-fresco": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "toallitas-bano": {
+    "modo": "omitido",
     "candidatos": []
   }
 }

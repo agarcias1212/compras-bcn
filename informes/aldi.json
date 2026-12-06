@@ -18,18 +18,21 @@
     "candidatos": []
   },
   "arroz": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "despensa/arroz: arroz redondo -tarrina",
     "candidatos": [
       {
-        "product_id": "768700",
-        "name": "Arroz redondo",
+        "product_id": "246400",
+        "name": "Arroz basmati",
         "packaging": "1 kg unidad",
-        "price": 1.09,
-        "ref_price": 1.09,
+        "price": 1.89,
+        "ref_price": 1.89,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/arroz-redondo-768700.html"
+        "url": "https://www.aldi.es/producto/arroz-basmati-246400.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "azucar": {
     "modo": "busqueda",
@@ -53,36 +56,95 @@
     ]
   },
   "ternera": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "carne/hamburguesas-y-carne-picada: picada vacuno -cerdo -pollo -ecologica",
     "candidatos": [
       {
         "product_id": "601452700",
         "name": "Burger meat picada de vacuno",
-        "packaging": "500 g unidad",
-        "price": 4.55,
-        "ref_price": 9.1,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/burger-meat-picada-de-vacuno-601452700.html"
+      },
+      {
+        "product_id": "601491900",
+        "name": "Burger meat de vacuno",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/burger-meat-de-vacuno-601491900.html"
+      },
+      {
+        "product_id": "600463600",
+        "name": "Burger meat de vacuno angus",
+        "packaging": "300 g unidad",
+        "price": 3.89,
+        "ref_price": 12.97,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/burger-meat-de-vacuno-angus-600463600.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "pollo": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "carne/pollo-y-pavo: pechuga pollo",
     "candidatos": [
       {
-        "product_id": "600273000",
-        "name": "Pechuga de pollo marinada extratierna",
-        "packaging": "550 g  aprox. / unidad",
-        "price": 4.17,
-        "ref_price": 7.58,
+        "product_id": "954900",
+        "name": "Pechuga de pollo corte fino",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/pechuga-de-pollo-marinada-extratierna-600273000.html"
+        "url": "https://www.aldi.es/producto/pechuga-de-pollo-corte-fino-954900.html"
+      },
+      {
+        "product_id": "747600",
+        "name": "Pechuga entera de pollo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pechuga-entera-de-pollo-747600.html"
+      },
+      {
+        "product_id": "747500",
+        "name": "Filetes de pechuga de pollo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/filetes-de-pechuga-de-pollo-747500.html"
+      },
+      {
+        "product_id": "702800",
+        "name": "Filetes de pechuga de pollo certificado",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/filetes-de-pechuga-de-pollo-certificado-702800.html"
+      },
+      {
+        "product_id": "15300",
+        "name": "Pechuga de pollo prémium",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pechuga-de-pollo-premium-15300.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "cerdo": {
-    "modo": "busqueda",
-    "query": "carne/cerdo: lomo cerdo -iberico",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "951400",
@@ -93,9 +155,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/cabeza-de-lomo-de-cerdo-951400.html"
       }
-    ],
-    "elegido": "951400",
-    "nuevo_pin": "carne/cerdo/951400"
+    ]
   },
   "leche-sin-lactosa": {
     "modo": "fijado",
@@ -238,18 +298,11 @@
     ]
   },
   "servilletas": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "410700",
-        "name": "Servilletas",
-        "packaging": "pack de 100 unidades",
-        "price": 1.55,
-        "ref_price": 0.015,
-        "ref_unit": "ud",
-        "url": "https://www.aldi.es/producto/servilletas-410700.html"
-      }
-    ]
+    "modo": "busqueda",
+    "query": "limpieza-y-hogar/papel-higienico-y-celulosa: servilletas",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "kefir": {
     "modo": "fijado",
@@ -266,18 +319,48 @@
     ]
   },
   "arroz-vaporizado": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "despensa/arroz: arroz vaporizado",
     "candidatos": [
       {
-        "product_id": "246500",
-        "name": "Arroz vaporizado",
-        "packaging": "1 kg unidad",
-        "price": 1.39,
-        "ref_price": 1.39,
+        "product_id": "601673800",
+        "name": "Arroz integral en tarrina",
+        "packaging": "pack de 2 x 125 g",
+        "price": 1.09,
+        "ref_price": 4.36,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/arroz-vaporizado-246500.html"
+        "url": "https://www.aldi.es/producto/arroz-integral-en-tarrina-601673800.html"
+      },
+      {
+        "product_id": "601673700",
+        "name": "Arroz basmati  en tarrina",
+        "packaging": "pack de 2 x 125 g",
+        "price": 1.15,
+        "ref_price": 4.6,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/arroz-basmati-en-tarrina-601673700.html"
+      },
+      {
+        "product_id": "248300",
+        "name": "Arroz redondo en tarrina",
+        "packaging": "pack de 2 x 125 g",
+        "price": 1.09,
+        "ref_price": 4.36,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/arroz-redondo-en-tarrina-248300.html"
+      },
+      {
+        "product_id": "246400",
+        "name": "Arroz basmati",
+        "packaging": "1 kg unidad",
+        "price": 1.89,
+        "ref_price": 1.89,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/arroz-basmati-246400.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "alubias-blancas": {
     "modo": "busqueda",
@@ -287,8 +370,8 @@
         "product_id": "601218700",
         "name": "Quinoa blanca",
         "packaging": "400 g unidad",
-        "price": 2.15,
-        "ref_price": 5.38,
+        "price": 2.07,
+        "ref_price": 5.18,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/quinoa-blanca-601218700.html"
       },
@@ -368,8 +451,8 @@
         "product_id": "740400",
         "name": "Queso brie",
         "packaging": "200 g unidad",
-        "price": 1.59,
-        "ref_price": 7.95,
+        "price": 1.69,
+        "ref_price": 8.45,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/queso-brie-740400.html"
       }
@@ -390,8 +473,7 @@
     ]
   },
   "patatas": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/verduras-y-hortalizas: patatas",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "319200",
@@ -402,9 +484,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/patata-nueva-blanca-319200.html"
       }
-    ],
-    "elegido": "319200",
-    "nuevo_pin": "fruta-y-verdura/verduras-y-hortalizas/319200"
+    ]
   },
   "detergente-marsella": {
     "modo": "busqueda",
@@ -558,8 +638,7 @@
     "nuevo_pin": null
   },
   "oregano": {
-    "modo": "busqueda",
-    "query": "despensa/especias-y-condimentos: oregano -provolone -queso",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "601811701",
@@ -570,9 +649,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/oregano-601811701.html"
       }
-    ],
-    "elegido": "601811701",
-    "nuevo_pin": "despensa/especias-y-condimentos/601811701"
+    ]
   },
   "ajo-polvo": {
     "modo": "fijado",
@@ -623,11 +700,20 @@
         "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-662500.html"
       },
       {
+        "product_id": "602320700",
+        "name": "Aceite de oliva virgen extra",
+        "packaging": "5 l unidad",
+        "price": 18.95,
+        "ref_price": 4.14,
+        "ref_unit": "L",
+        "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-602320700.html"
+      },
+      {
         "product_id": "602031000",
         "name": "Aceite de oliva virgen extra",
         "packaging": "1 l unidad",
-        "price": 4.69,
-        "ref_price": 4.69,
+        "price": 6.99,
+        "ref_price": 6.99,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-602031000.html"
       },
@@ -639,15 +725,6 @@
         "ref_price": 6.55,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-602030900.html"
-      },
-      {
-        "product_id": "601917500",
-        "name": "Aceite de oliva virgen extra primera cosecha",
-        "packaging": "500 ml unidad",
-        "price": 5.79,
-        "ref_price": 11.58,
-        "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-primera-cosecha-601917500.html"
       },
       {
         "product_id": "601186400",
@@ -712,11 +789,18 @@
     "nuevo_pin": null
   },
   "espaguetis": {
-    "modo": "busqueda",
-    "query": "despensa/pasta: espagueti -integral -soja -ecologico",
-    "candidatos": [],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "793700",
+        "name": "Spaghetti",
+        "packaging": "1 kg unidad",
+        "price": 1.15,
+        "ref_price": 1.15,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/spaghetti-793700.html"
+      }
+    ]
   },
   "fideos": {
     "modo": "fijado",
@@ -725,29 +809,26 @@
         "product_id": "601230300",
         "name": "Fideo mediano",
         "packaging": "500 g unidad",
-        "price": 0.85,
-        "ref_price": 1.7,
+        "price": 0.79,
+        "ref_price": 1.58,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/fideo-mediano-601230300.html"
       }
     ]
   },
   "copos-avena": {
-    "modo": "busqueda",
-    "query": "desayuno/cereales: copos avena",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "273600",
         "name": "Copos de avena integral",
         "packaging": "500 g unidad",
-        "price": 0.75,
-        "ref_price": 1.5,
+        "price": 0.73,
+        "ref_price": 1.46,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/copos-de-avena-integral-273600.html"
       }
-    ],
-    "elegido": "273600",
-    "nuevo_pin": "desayuno/cereales/273600"
+    ]
   },
   "lentejas": {
     "modo": "fijado",
@@ -867,6 +948,15 @@
         "ref_price": 4.6,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/tiras-de-maiz-frito-sabor-barbacoa-601797000.html"
+      },
+      {
+        "product_id": "601178900",
+        "name": "Tiras fritas de maíz sabor barbacoa XXL",
+        "packaging": "300 g unidad",
+        "price": 1.29,
+        "ref_price": 4.3,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/tiras-fritas-de-maiz-sabor-barbacoa-xxl-601178900.html"
       }
     ],
     "elegido": null,
@@ -962,8 +1052,7 @@
     "nuevo_pin": null
   },
   "tomate": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/verduras-y-hortalizas: tomate -cherry",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "980700",
@@ -974,9 +1063,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/tomate-para-ensalada-980700.html"
       }
-    ],
-    "elegido": "980700",
-    "nuevo_pin": "fruta-y-verdura/verduras-y-hortalizas/980700"
+    ]
   },
   "zanahoria": {
     "modo": "fijado",
@@ -993,22 +1080,60 @@
     ]
   },
   "lechuga": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "fruta-y-verdura/lechuga-y-ensaladas: lechuga iceberg",
     "candidatos": [
       {
         "product_id": "981500",
         "name": "Lechuga iceberg",
-        "packaging": "400 g unidad",
-        "price": 0.75,
-        "ref_price": 1.88,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/lechuga-iceberg-981500.html"
+      },
+      {
+        "product_id": "994900",
+        "name": "Lechuga romana",
+        "packaging": "550 g unidad",
+        "price": 1.25,
+        "ref_price": 2.27,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/lechuga-romana-994900.html"
+      },
+      {
+        "product_id": "994600",
+        "name": "Lechuga ecológica",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/lechuga-ecologica-994600.html"
+      },
+      {
+        "product_id": "987800",
+        "name": "Lechuga",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/lechuga-987800.html"
+      },
+      {
+        "product_id": "315700",
+        "name": "Ensalada iceberg",
+        "packaging": "250 g unidad",
+        "price": 0.89,
+        "ref_price": 3.56,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/ensalada-iceberg-315700.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "calabacin": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/verduras-y-hortalizas: calabacin",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "982500",
@@ -1019,9 +1144,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/calabacin-982500.html"
       }
-    ],
-    "elegido": "982500",
-    "nuevo_pin": "fruta-y-verdura/verduras-y-hortalizas/982500"
+    ]
   },
   "uva": {
     "modo": "busqueda",
@@ -1035,15 +1158,6 @@
         "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/uva-de-mesa-blanca-sin-semillas-995700.html"
-      },
-      {
-        "product_id": "994700",
-        "name": "Uva de mesa roja",
-        "packaging": null,
-        "price": null,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/uva-de-mesa-roja-994700.html"
       },
       {
         "product_id": "940600",
@@ -1065,8 +1179,8 @@
         "product_id": "991000",
         "name": "Mandarina",
         "packaging": "precio kg (a granel)",
-        "price": 1.59,
-        "ref_price": 1.59,
+        "price": 1.49,
+        "ref_price": 1.49,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/mandarina-991000.html"
       }
@@ -1090,22 +1204,24 @@
     "nuevo_pin": null
   },
   "pera": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "fruta-y-verdura/fruta: pera",
     "candidatos": [
       {
-        "product_id": "984500",
+        "product_id": "984700",
         "name": "Pera",
-        "packaging": "precio kg (a granel)",
-        "price": 1.79,
-        "ref_price": 1.79,
+        "packaging": "1 kg unidad",
+        "price": 1.99,
+        "ref_price": 1.99,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/pera-984500.html"
+        "url": "https://www.aldi.es/producto/pera-984700.html"
       }
-    ]
+    ],
+    "elegido": "984700",
+    "nuevo_pin": "fruta-y-verdura/fruta/984700"
   },
   "manzana": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/fruta: manzana",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "601591500",
@@ -1115,19 +1231,8 @@
         "ref_price": 1.53,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/manzana-601591500.html"
-      },
-      {
-        "product_id": "982400",
-        "name": "Manzana",
-        "packaging": "precio kg (a granel)",
-        "price": 2.39,
-        "ref_price": 2.39,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/manzana-982400.html"
       }
-    ],
-    "elegido": "601591500",
-    "nuevo_pin": "fruta-y-verdura/fruta/601591500"
+    ]
   },
   "platano": {
     "modo": "busqueda",
@@ -1207,8 +1312,8 @@
         "product_id": "601052100",
         "name": "Mayonesa",
         "packaging": "450 ml unidad",
-        "price": 2.95,
-        "ref_price": 6.56,
+        "price": 2.65,
+        "ref_price": 5.89,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/mayonesa-601052100.html"
       },
@@ -1230,37 +1335,10 @@
     "query": "despensa/tomates-y-salsas: mostaza -dijon -antigua",
     "candidatos": [
       {
-        "product_id": "601857703",
-        "name": "Salsa de albaricoques y mostaza",
-        "packaging": "105 ml unidad",
-        "price": 2.35,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/salsa-de-albaricoques-y-mostaza-601857703.html"
-      },
-      {
-        "product_id": "601857702",
-        "name": "Salsa de higos y mostaza",
-        "packaging": "105 ml unidad",
-        "price": 2.35,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/salsa-de-higos-y-mostaza-601857702.html"
-      },
-      {
-        "product_id": "601857701",
-        "name": "Salsa de peras y mostaza",
-        "packaging": null,
-        "price": 2.35,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/salsa-de-peras-y-mostaza-601857701.html"
-      },
-      {
         "product_id": "435802",
         "name": "Salsa de mostaza y miel",
         "packaging": "250 ml unidad",
-        "price": 1.99,
+        "price": 1.49,
         "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/salsa-de-mostaza-y-miel-435802.html"
@@ -1475,6 +1553,15 @@
         "ref_price": 0.463,
         "ref_unit": "ud",
         "url": "https://www.aldi.es/producto/bayeta-pequena-de-microfibra-601307100.html"
+      },
+      {
+        "product_id": "601234500",
+        "name": "Bayeta de microfibra XXL",
+        "packaging": "pack de 4 unidades",
+        "price": 2.99,
+        "ref_price": 0.748,
+        "ref_unit": "ud",
+        "url": "https://www.aldi.es/producto/bayeta-de-microfibra-xxl-601234500.html"
       }
     ],
     "elegido": null,
@@ -1602,9 +1689,9 @@
       {
         "product_id": "602103200",
         "name": "Hamburguesa reducida en grasa eco",
-        "packaging": "150 g unidad",
-        "price": 2.49,
-        "ref_price": 16.6,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/hamburguesa-reducida-en-grasa-eco-602103200.html"
       },
@@ -1629,9 +1716,9 @@
       {
         "product_id": "601452700",
         "name": "Burger meat picada de vacuno",
-        "packaging": "500 g unidad",
-        "price": 4.55,
-        "ref_price": 9.1,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/burger-meat-picada-de-vacuno-601452700.html"
       }
@@ -1644,40 +1731,49 @@
     "query": "carne/hamburguesas-y-carne-picada: hamburguesa pollo",
     "candidatos": [
       {
+        "product_id": "601879600",
+        "name": "Hamburguesa de pollo y espinacas",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/hamburguesa-de-pollo-y-espinacas-601879600.html"
+      },
+      {
+        "product_id": "601879500",
+        "name": "Hamburguesa de pollo y zanahoria",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/hamburguesa-de-pollo-y-zanahoria-601879500.html"
+      },
+      {
+        "product_id": "601879300",
+        "name": "Hamburguesa de pollo y pavo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/hamburguesa-de-pollo-y-pavo-601879300.html"
+      },
+      {
+        "product_id": "600050900",
+        "name": "Hamburguesa de pollo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/hamburguesa-de-pollo-600050900.html"
+      },
+      {
         "product_id": "602103200",
         "name": "Hamburguesa reducida en grasa eco",
-        "packaging": "150 g unidad",
-        "price": 2.49,
-        "ref_price": 16.6,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/hamburguesa-reducida-en-grasa-eco-602103200.html"
-      },
-      {
-        "product_id": "601726900",
-        "name": "Hamburguesa de vaca madurada",
-        "packaging": null,
-        "price": null,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/hamburguesa-de-vaca-madurada-601726900.html"
-      },
-      {
-        "product_id": "601462700",
-        "name": "Picada de pollo y pavo",
-        "packaging": "500 g unidad",
-        "price": 2.99,
-        "ref_price": 5.98,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/picada-de-pollo-y-pavo-601462700.html"
-      },
-      {
-        "product_id": "517400",
-        "name": "Hamburguesas de vacuno ecológicas",
-        "packaging": null,
-        "price": null,
-        "ref_price": null,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/hamburguesas-de-vacuno-ecologicas-517400.html"
       }
     ],
     "elegido": null,
@@ -1933,9 +2029,9 @@
       {
         "product_id": "980200",
         "name": "Pimientos dulces tricolor",
-        "packaging": "500 g unidad",
-        "price": 1.19,
-        "ref_price": 2.38,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/pimientos-dulces-tricolor-980200.html"
       }
@@ -1944,18 +2040,57 @@
     "nuevo_pin": null
   },
   "pimientos-tricolor": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "fruta-y-verdura/verduras-y-hortalizas: pimientos tricolor",
     "candidatos": [
       {
         "product_id": "980200",
         "name": "Pimientos dulces tricolor",
-        "packaging": "500 g unidad",
-        "price": 1.19,
-        "ref_price": 2.38,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/pimientos-dulces-tricolor-980200.html"
+      },
+      {
+        "product_id": "982100",
+        "name": "Pimiento dulce rojo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pimiento-dulce-rojo-982100.html"
+      },
+      {
+        "product_id": "981300",
+        "name": "Pimiento dulce verde",
+        "packaging": "precio kg (a granel)",
+        "price": 1.89,
+        "ref_price": 1.89,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pimiento-dulce-verde-981300.html"
+      },
+      {
+        "product_id": "981200",
+        "name": "Pimientos",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pimientos-981200.html"
+      },
+      {
+        "product_id": "981100",
+        "name": "Pimiento dulce rojo",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pimiento-dulce-rojo-981100.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "vinagre-blanco": {
     "modo": "fijado",
@@ -2023,20 +2158,195 @@
     "candidatos": []
   },
   "compresas-normal": {
+    "modo": "busqueda",
+    "query": "cuidado-personal/higiene-intima: compresa normal alas",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "apio": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "galets": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "cacao-soluble": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "azucar-moreno": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "laurel": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "maizena": {
     "modo": "fijado",
     "candidatos": [
       {
-        "product_id": "601586401",
-        "name": "Compresa normal con alas",
-        "packaging": "pack de 32 unidades",
-        "price": 4.35,
-        "ref_price": 0.136,
-        "ref_unit": "ud",
-        "url": "https://www.aldi.es/producto/compresa-normal-con-alas-601586401.html"
+        "product_id": "941800",
+        "name": "Harina de maíz",
+        "packaging": "400 g unidad",
+        "price": 1.45,
+        "ref_price": 3.63,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/harina-de-maiz-941800.html"
       }
     ]
   },
-  "apio": {
+  "sardinillas-tomate": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "887900",
+        "name": "Sardinillas en tomate",
+        "packaging": "pack de 2 x 62 g peso esc.",
+        "price": 1.75,
+        "ref_price": 14.11,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/sardinillas-en-tomate-887900.html"
+      }
+    ]
+  },
+  "pan-leche": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "601649400",
+        "name": "Pan de leche",
+        "packaging": "400 g unidad",
+        "price": 1.45,
+        "ref_price": 3.63,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/pan-de-leche-601649400.html"
+      }
+    ]
+  },
+  "cebolla-figueres": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "naranja-zumo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "pepino": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "secreto-iberico": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "555000",
+        "name": "Secreto de cerdo ibérico",
+        "packaging": "300 g  aprox. / unidad",
+        "price": 7.79,
+        "ref_price": 25.95,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/secreto-de-cerdo-iberico-555000.html"
+      }
+    ]
+  },
+  "cachopo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chorizo-criollo": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "gamba-pelada": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "600698000",
+        "name": "Gamba pelada",
+        "packaging": "350 g unidad",
+        "price": 5.59,
+        "ref_price": 15.97,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/gamba-pelada-600698000.html"
+      }
+    ]
+  },
+  "salmon-entero": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "boqueron": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "ajo-troceado": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "vinagre-limpieza": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "601495400",
+        "name": "Vinagre de limpieza",
+        "packaging": "1 l unidad",
+        "price": 0.85,
+        "ref_price": 0.85,
+        "ref_unit": "L",
+        "url": "https://www.aldi.es/producto/vinagre-de-limpieza-601495400.html"
+      }
+    ]
+  },
+  "esponja-bano": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "macarrones": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "793500",
+        "name": "Macarrones",
+        "packaging": "1 kg unidad",
+        "price": 1.15,
+        "ref_price": 1.15,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/macarrones-793500.html"
+      }
+    ]
+  },
+  "gelatina-fresa": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "pasta-estrellas": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "mermelada-melocoton": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "anis-grano": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "sazonador-paella": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "refresco-limon": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "pavo-fresco": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "toallitas-bano": {
     "modo": "sin_consulta",
     "candidatos": []
   }

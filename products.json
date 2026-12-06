@@ -415,7 +415,7 @@
         "aldi": "lacteos-y-huevos/yogures-y-postres-lacteos/882601",
         "dia": "307309",
         "mercadona": "17927",
-        "consum": "45738",
+        "consum": "44432",
         "caprabo": "23633118"
       }
     },
@@ -1473,7 +1473,7 @@
       "pinned": {
         "dia": "159310",
         "mercadona": "14470",
-        "aldi": "fruta-y-verdura/fruta/984500",
+        "aldi": "fruta-y-verdura/fruta/984700",
         "consum": "4683",
         "bonpreu": "90670",
         "caprabo": "17533"
@@ -2760,6 +2760,36 @@
         "dia": "82954",
         "consum": "19926",
         "caprabo": "17771320"
+      }
+    },
+    {
+      "id": "pavo-fresco",
+      "name": "Pavo fresco (lomo / filetes de pechuga)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "filetes pechuga pavo -marinados",
+        "dia": "filetes pechuga pavo seleccion -tiernos",
+        "consum": "pechuga pavo fileteada",
+        "caprabo": "2059698-frescos/2059746-carnes-y-aves/2059754-pavo-pato-y-otras-aves: filete pechuga pavo -ajillo -pimenton -marinada"
+      },
+      "pinned": {
+        "mercadona": "2794",
+        "dia": "261349",
+        "consum": "5366",
+        "caprabo": "5848916"
+      }
+    },
+    {
+      "id": "toallitas-bano",
+      "name": "Toallitas limpiadoras de baño",
+      "unit": "ud",
+      "queries": {
+        "mercadona": "toallitas limpiadoras banos",
+        "bonpreu": "tovalloletes humides banys"
+      },
+      "pinned": {
+        "mercadona": "43482",
+        "bonpreu": "97654"
       }
     }
   ]

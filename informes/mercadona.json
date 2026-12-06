@@ -59,13 +59,13 @@
     "modo": "fijado",
     "candidatos": [
       {
-        "product_id": "19731",
-        "name": "Sal fina Hacendado",
+        "product_id": "19732",
+        "name": "Sal yodada fina Hacendado",
         "packaging": "Paquete",
-        "price": 0.45,
-        "ref_price": 0.45,
+        "price": 0.5,
+        "ref_price": 0.5,
         "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/19731/sal-fina-hacendado-paquete"
+        "url": "https://tienda.mercadona.es/product/19732/sal-yodada-fina-hacendado-paquete"
       }
     ]
   },
@@ -445,8 +445,7 @@
     "nuevo_pin": null
   },
   "detergente-marsella": {
-    "modo": "busqueda",
-    "query": "detergente marsella",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "18795",
@@ -456,19 +455,8 @@
         "ref_price": 0.059,
         "ref_unit": "lavado",
         "url": "https://tienda.mercadona.es/product/18795/detergente-ropa-jabon-natural-marsella-bosque-verde-liquido-botella"
-      },
-      {
-        "product_id": "14271",
-        "name": "Detergente ropa jabón de Marsella Bosque Verde en polvo",
-        "packaging": "Caja",
-        "price": 5.9,
-        "ref_price": 0.118,
-        "ref_unit": "lavado",
-        "url": "https://tienda.mercadona.es/product/14271/detergente-ropa-jabon-marsella-bosque-verde-polvo-contiene-dosificador-caja"
       }
-    ],
-    "elegido": "18795",
-    "nuevo_pin": "18795"
+    ]
   },
   "cappuccino": {
     "modo": "fijado",
@@ -646,8 +634,8 @@
         "product_id": "4241",
         "name": "Aceite de oliva 0,4º Hacendado",
         "packaging": "Garrafa",
-        "price": 16.75,
-        "ref_price": 3.35,
+        "price": 16.25,
+        "ref_price": 3.25,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4241/aceite-oliva-04o-hacendado-garrafa"
       },
@@ -655,8 +643,8 @@
         "product_id": "4240",
         "name": "Aceite de oliva 0,4º Hacendado",
         "packaging": "Botella",
-        "price": 3.6,
-        "ref_price": 3.6,
+        "price": 3.5,
+        "ref_price": 3.5,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4240/aceite-oliva-04o-hacendado-botella"
       },
@@ -664,8 +652,8 @@
         "product_id": "4717",
         "name": "Aceite de oliva virgen extra Hacendado",
         "packaging": "Garrafa",
-        "price": 11.25,
-        "ref_price": 3.75,
+        "price": 11.0,
+        "ref_price": 3.67,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa"
       },
@@ -673,8 +661,8 @@
         "product_id": "4740",
         "name": "Aceite de oliva virgen extra Hacendado",
         "packaging": "Botella",
-        "price": 4.1,
-        "ref_price": 4.1,
+        "price": 4.0,
+        "ref_price": 4.0,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4740/aceite-oliva-virgen-extra-hacendado-botella"
       },
@@ -720,11 +708,18 @@
     ]
   },
   "espaguetis": {
-    "modo": "busqueda",
-    "query": "espagueti -integral -sin -soja -ecologico",
-    "candidatos": [],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6245",
+        "name": "Spaghetti Hacendado",
+        "packaging": "Paquete",
+        "price": 1.2,
+        "ref_price": 1.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/6245/spaghetti-hacendado-paquete"
+      }
+    ]
   },
   "fideos": {
     "modo": "fijado",
@@ -1038,7 +1033,7 @@
         "product_id": "69937",
         "name": "Tomate ensalada",
         "packaging": "Pieza",
-        "price": 0.58,
+        "price": 0.6,
         "ref_price": 2.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -1080,7 +1075,7 @@
         "product_id": "69338",
         "name": "Calabacín verde",
         "packaging": "Pieza",
-        "price": 0.74,
+        "price": 0.76,
         "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -1108,7 +1103,7 @@
         "product_id": "3238",
         "name": "Mandarina",
         "packaging": "Pieza",
-        "price": 0.26,
+        "price": 0.28,
         "ref_price": 2.15,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3238/mandarina-pieza"
@@ -1136,8 +1131,8 @@
         "product_id": "14470",
         "name": "Peras Conferencia",
         "packaging": null,
-        "price": 2.55,
-        "ref_price": 2.3,
+        "price": 2.22,
+        "ref_price": 2.0,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/14470/peras-conferencia"
       }
@@ -1164,8 +1159,8 @@
         "product_id": "3819",
         "name": "Plátano de Canarias IGP",
         "packaging": "Pieza",
-        "price": 0.51,
-        "ref_price": 3.2,
+        "price": 0.47,
+        "ref_price": 2.95,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
       }
@@ -1327,6 +1322,15 @@
     "query": "bolsa reutilizable -congelacion -zip -multiusos",
     "candidatos": [
       {
+        "product_id": "50199",
+        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
+        "packaging": "Caja",
+        "price": 5.0,
+        "ref_price": 1.0,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
+      },
+      {
         "product_id": "8945",
         "name": "Mascarillas quirúrgicas Deliplus no reutilizables",
         "packaging": "Paquete",
@@ -1361,15 +1365,6 @@
         "ref_price": 0.175,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/15968/vasos-grandes-plastico-bosque-verde-reutilizables-multiusos-550-ml-paquete"
-      },
-      {
-        "product_id": "13717",
-        "name": "Cucharas de plástico Bosque Verde reutilizables",
-        "packaging": "Paquete",
-        "price": 1.55,
-        "ref_price": 0.104,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/13717/cucharas-plastico-bosque-verde-reutilizables-paquete"
       }
     ],
     "elegido": null,
@@ -1379,6 +1374,15 @@
     "modo": "busqueda",
     "query": "bolsa cierre -basura",
     "candidatos": [
+      {
+        "product_id": "50199",
+        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
+        "packaging": "Caja",
+        "price": 5.0,
+        "ref_price": 1.0,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
+      },
       {
         "product_id": "49224",
         "name": "Bolsas congelación medianas Bosque Verde reutilizables",
@@ -1414,15 +1418,6 @@
         "ref_price": 0.083,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/49074/bolsas-zip-congelacion-grandes-bosque-verde-27-x-308-cm-caja"
-      },
-      {
-        "product_id": "15636",
-        "name": "Bolsa isotérmica",
-        "packaging": null,
-        "price": 1.9,
-        "ref_price": 1.9,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/15636/bolsa-isotermica"
       }
     ],
     "elegido": null,
@@ -1583,8 +1578,8 @@
         "product_id": "47835",
         "name": "Papel higiénico doble hoja Bosque Verde",
         "packaging": "Paquete",
-        "price": 2.4,
-        "ref_price": 0.2,
+        "price": 2.45,
+        "ref_price": 0.204,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/47835/papel-higienico-doble-hoja-bosque-verde-paquete"
       }
@@ -1678,8 +1673,8 @@
         "product_id": "4717",
         "name": "Aceite de oliva virgen extra Hacendado",
         "packaging": "Garrafa",
-        "price": 11.25,
-        "ref_price": 3.75,
+        "price": 11.0,
+        "ref_price": 3.67,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa"
       }
@@ -1692,8 +1687,8 @@
         "product_id": "4241",
         "name": "Aceite de oliva 0,4º Hacendado",
         "packaging": "Garrafa",
-        "price": 16.75,
-        "ref_price": 3.35,
+        "price": 16.25,
+        "ref_price": 3.25,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/4241/aceite-oliva-04o-hacendado-garrafa"
       }
@@ -1818,7 +1813,7 @@
         "product_id": "69310",
         "name": "Pimiento rojo",
         "packaging": "Pieza",
-        "price": 0.96,
+        "price": 0.99,
         "ref_price": 2.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
@@ -1976,6 +1971,515 @@
         "ref_price": 2.2,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69275/apio-verde-paquete"
+      }
+    ]
+  },
+  "galets": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6343",
+        "name": "Pasta galets Hacendado",
+        "packaging": "Paquete",
+        "price": 1.5,
+        "ref_price": 3.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/6343/pasta-galets-hacendado-paquete"
+      }
+    ]
+  },
+  "cacao-soluble": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "20919",
+        "name": "Cacao soluble instantáneo Hacendado",
+        "packaging": "Caja",
+        "price": 3.75,
+        "ref_price": 4.69,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/20919/cacao-soluble-instantaneo-hacendado-caja"
+      }
+    ]
+  },
+  "azucar-moreno": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "22349",
+        "name": "Azúcar moreno de caña Hacendado",
+        "packaging": "Paquete",
+        "price": 1.9,
+        "ref_price": 1.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/22349/azucar-moreno-cana-hacendado-paquete"
+      }
+    ]
+  },
+  "laurel": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "47994",
+        "name": "Hoja de laurel Hacendado",
+        "packaging": "Paquete",
+        "price": 0.85,
+        "ref_price": 70.84,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/47994/hoja-laurel-hacendado-paquete"
+      }
+    ]
+  },
+  "maizena": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "9588",
+        "name": "Harina fina de maíz Hacendado",
+        "packaging": "Paquete",
+        "price": 1.2,
+        "ref_price": 3.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/9588/harina-fina-maiz-hacendado-paquete"
+      }
+    ]
+  },
+  "sardinillas-tomate": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "18209",
+        "name": "Sardinillas en tomate Hacendado",
+        "packaging": null,
+        "price": 1.75,
+        "ref_price": 13.46,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/18209/sardinillas-tomate-hacendado-6-12-ud-pack-2"
+      }
+    ]
+  },
+  "pan-leche": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "82933",
+        "name": "Pan de leche Hacendado",
+        "packaging": "Paquete",
+        "price": 1.85,
+        "ref_price": 3.85,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/82933/pan-leche-hacendado-paquete"
+      }
+    ]
+  },
+  "cebolla-figueres": {
+    "modo": "busqueda",
+    "query": "Cebolla de Figueres",
+    "candidatos": [
+      {
+        "product_id": "34208",
+        "name": "Cebolla frita crujiente Hacendado",
+        "packaging": "Bote",
+        "price": 1.15,
+        "ref_price": 7.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/34208/cebolla-frita-crujiente-hacendado-bote"
+      },
+      {
+        "product_id": "34138",
+        "name": "Cebolla en polvo Hacendado",
+        "packaging": "Bote",
+        "price": 0.94,
+        "ref_price": 15.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/34138/cebolla-polvo-hacendado-bote"
+      },
+      {
+        "product_id": "33556",
+        "name": "Aperitivo de patata sabor crema agria y cebolla Pringles",
+        "packaging": "Bote",
+        "price": 1.9,
+        "ref_price": 11.52,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/33556/aperitivo-patata-sabor-crema-agria-cebolla-pringles-bote"
+      },
+      {
+        "product_id": "8953",
+        "name": "Aperitivo de patata con sabor a nata agria y cebolla",
+        "packaging": "Bote",
+        "price": 1.75,
+        "ref_price": 10.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/8953/aperitivo-patata-con-sabor-nata-agria-cebolla-bote"
+      },
+      {
+        "product_id": "13069",
+        "name": "Patatas fritas onduladas sabor queso de cabra y cebolla caramelizada Hacendado",
+        "packaging": "Paquete",
+        "price": 1.25,
+        "ref_price": 8.33,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/13069/patatas-fritas-sabor-queso-cabra-cebolla-caramelizada-hacendado-paquete"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "naranja-zumo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "3485",
+        "name": "Naranjas",
+        "packaging": "Malla",
+        "price": 4.75,
+        "ref_price": 0.95,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/3485/naranjas-malla"
+      }
+    ]
+  },
+  "pepino": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "69584",
+        "name": "Pepino",
+        "packaging": "Pieza",
+        "price": 0.35,
+        "ref_price": 1.85,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/69584/pepino-pieza"
+      }
+    ]
+  },
+  "secreto-iberico": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4919",
+        "name": "Secreto de cerdo ibérico",
+        "packaging": "Bandeja",
+        "price": 6.5,
+        "ref_price": 26.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/4919/secreto-cerdo-iberico-bandeja"
+      }
+    ]
+  },
+  "cachopo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "52810",
+        "name": "Cachopo de vacuno con jamón y queso sin gluten",
+        "packaging": "Bandeja",
+        "price": 4.43,
+        "ref_price": 17.7,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/52810/cachopo-vacuno-con-jamon-queso-bandeja"
+      }
+    ]
+  },
+  "chorizo-criollo": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6045",
+        "name": "Longaniza fresca estilo criollo",
+        "packaging": "Bandeja",
+        "price": 3.34,
+        "ref_price": 8.8,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/6045/longaniza-fresca-estilo-criollo-bandeja"
+      }
+    ]
+  },
+  "gamba-pelada": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "24181",
+        "name": "Gamba pelada cruda tamaño mediano Hacendado ultracongelada",
+        "packaging": "Paquete",
+        "price": 4.9,
+        "ref_price": 13.61,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/24181/gamba-pelada-cruda-tamano-mediano-hacendado-ultracongelada-paquete"
+      }
+    ]
+  },
+  "salmon-entero": {
+    "modo": "busqueda",
+    "query": "Salmón entero",
+    "candidatos": [
+      {
+        "product_id": "2781",
+        "name": "Pollo entero",
+        "packaging": "Bandeja",
+        "price": 6.44,
+        "ref_price": 3.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/2781/pollo-entero-bandeja"
+      },
+      {
+        "product_id": "2782",
+        "name": "Pollo certificado entero alimentado con un 50% de maíz",
+        "packaging": "Bandeja",
+        "price": 8.6,
+        "ref_price": 5.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/2782/pollo-certificado-entero-alimentado-con-50-maiz-bandeja"
+      },
+      {
+        "product_id": "2795",
+        "name": "Picanton entero de pollo",
+        "packaging": "Bandeja",
+        "price": 4.14,
+        "ref_price": 9.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/2795/picantones-pollo-bandeja"
+      },
+      {
+        "product_id": "2797",
+        "name": "Conejo entero",
+        "packaging": "Pieza",
+        "price": 10.92,
+        "ref_price": 9.1,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/2797/conejo-entero-pieza"
+      },
+      {
+        "product_id": "52336",
+        "name": "Paté de salmón Hacendado",
+        "packaging": "Tarro",
+        "price": 1.1,
+        "ref_price": 6.88,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/52336/pate-salmon-hacendado-tarro"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "boqueron": {
+    "modo": "busqueda",
+    "query": "Boquerón fresco",
+    "candidatos": [
+      {
+        "product_id": "23990",
+        "name": "Foie gras de pato fresco",
+        "packaging": "Paquete",
+        "price": 6.8,
+        "ref_price": 85.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/23990/foie-gras-pato-fresco-paquete"
+      },
+      {
+        "product_id": "52406",
+        "name": "Queso fresco Burgos natural Hacendado",
+        "packaging": "Pack-2",
+        "price": 2.05,
+        "ref_price": 4.1,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/52406/queso-fresco-burgos-natural-hacendado-pack-2"
+      },
+      {
+        "product_id": "52408",
+        "name": "Queso fresco Burgos natural Hacendado",
+        "packaging": "Pack-4",
+        "price": 1.15,
+        "ref_price": 4.6,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/52408/queso-fresco-burgos-natural-hacendado-pack-4"
+      },
+      {
+        "product_id": "52409",
+        "name": "Queso fresco Burgos desnatado 0% MG Hacendado",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 4.6,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/52409/queso-fresco-burgos-desnatado-0-mg-hacendado-pack-4"
+      },
+      {
+        "product_id": "51044",
+        "name": "Queso fresco de vaca Burgo de Arias",
+        "packaging": "Pack-3",
+        "price": 3.4,
+        "ref_price": 15.74,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/51044/queso-fresco-vaca-burgo-arias-pack-3"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "ajo-troceado": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "61251",
+        "name": "Ajo troceado Hacendado ultracongelado",
+        "packaging": "Paquete",
+        "price": 0.95,
+        "ref_price": 6.33,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/61251/ajo-troceado-hacendado-ultracongelado-paquete"
+      }
+    ]
+  },
+  "vinagre-limpieza": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "49402",
+        "name": "Vinagre de Limpieza Bosque Verde concentrado",
+        "packaging": "Botella",
+        "price": 0.9,
+        "ref_price": 0.9,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/49402/vinagre-limpieza-bosque-verde-concentrado-botella"
+      }
+    ]
+  },
+  "esponja-bano": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "13654",
+        "name": "Esponja de baño flor Deliplus exfoliación suave",
+        "packaging": "Paquete",
+        "price": 0.8,
+        "ref_price": 0.8,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/13654/esponja-bano-flor-deliplus-exfoliacion-suave-paquete"
+      }
+    ]
+  },
+  "macarrones": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6250",
+        "name": "Macarrón Hacendado",
+        "packaging": "Paquete",
+        "price": 1.2,
+        "ref_price": 1.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/6250/macarron-hacendado-paquete"
+      }
+    ]
+  },
+  "gelatina-fresa": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "12888",
+        "name": "Preparado en polvo gelatina fresa Hacendado",
+        "packaging": "Paquete",
+        "price": 1.8,
+        "ref_price": 10.11,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/12888/preparado-polvo-gelatina-fresa-hacendado-paquete"
+      }
+    ]
+  },
+  "pasta-estrellas": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6363",
+        "name": "Pasta estrellas Hacendado",
+        "packaging": "Paquete",
+        "price": 0.85,
+        "ref_price": 1.7,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/6363/pasta-estrellas-hacendado-sopa-paquete"
+      }
+    ]
+  },
+  "mermelada-melocoton": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "86684",
+        "name": "Mermelada de melocotón Hacendado",
+        "packaging": "Tarro",
+        "price": 1.35,
+        "ref_price": 3.07,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/86684/mermelada-melocoton-hacendado-tarro"
+      }
+    ]
+  },
+  "anis-grano": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "34123",
+        "name": "Anís en grano Hacendado",
+        "packaging": "Bote",
+        "price": 2.0,
+        "ref_price": 40.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/34123/anis-grano-hacendado-bote"
+      }
+    ]
+  },
+  "sazonador-paella": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "34702",
+        "name": "Sazonador para paella Hacendado",
+        "packaging": "Caja",
+        "price": 1.4,
+        "ref_price": 70.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/34702/sazonador-paella-con-azafran-hacendado-caja"
+      }
+    ]
+  },
+  "refresco-limon": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "29077",
+        "name": "Refresco de limón Hacendado fresh gas",
+        "packaging": "Botella",
+        "price": 0.95,
+        "ref_price": 0.47,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/29077/refresco-limon-hacendado-fresh-gas-botella"
+      }
+    ]
+  },
+  "pavo-fresco": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "2794",
+        "name": "Filetes pechuga de pavo",
+        "packaging": "Bandeja",
+        "price": 4.87,
+        "ref_price": 8.25,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/2794/filetes-pechuga-pavo-bandeja"
+      }
+    ]
+  },
+  "toallitas-bano": {
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "43482",
+        "name": "Toallitas limpiadoras de baños Bosque Verde",
+        "packaging": "Paquete",
+        "price": 1.3,
+        "ref_price": 0.026,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/43482/toallitas-limpiadoras-banos-bosque-verde-paquete"
       }
     ]
   }
