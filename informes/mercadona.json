@@ -48,8 +48,8 @@
         "product_id": "19897",
         "name": "Azúcar blanco Hacendado",
         "packaging": "Paquete",
-        "price": 0.9,
-        "ref_price": 0.9,
+        "price": 0.85,
+        "ref_price": 0.85,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/19897/azucar-blanco-hacendado-paquete"
       }
@@ -1089,8 +1089,8 @@
         "product_id": "3321",
         "name": "Uva roja sin semillas",
         "packaging": "Bandeja",
-        "price": 2.76,
-        "ref_price": 4.6,
+        "price": 3.36,
+        "ref_price": 5.6,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3321/uva-roja-sin-semillas-bandeja"
       }
@@ -1103,7 +1103,7 @@
         "product_id": "3238",
         "name": "Mandarina",
         "packaging": "Pieza",
-        "price": 0.28,
+        "price": 0.32,
         "ref_price": 2.15,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3238/mandarina-pieza"
@@ -1117,7 +1117,7 @@
         "product_id": "3897",
         "name": "Lima",
         "packaging": "Pieza",
-        "price": 0.34,
+        "price": 0.29,
         "ref_price": 4.8,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3897/lima-pieza"
@@ -1322,15 +1322,6 @@
     "query": "bolsa reutilizable -congelacion -zip -multiusos",
     "candidatos": [
       {
-        "product_id": "50199",
-        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
-        "packaging": "Caja",
-        "price": 5.0,
-        "ref_price": 1.0,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
-      },
-      {
         "product_id": "8945",
         "name": "Mascarillas quirúrgicas Deliplus no reutilizables",
         "packaging": "Paquete",
@@ -1365,6 +1356,15 @@
         "ref_price": 0.175,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/15968/vasos-grandes-plastico-bosque-verde-reutilizables-multiusos-550-ml-paquete"
+      },
+      {
+        "product_id": "13717",
+        "name": "Cucharas de plástico Bosque Verde reutilizables",
+        "packaging": "Paquete",
+        "price": 1.55,
+        "ref_price": 0.104,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/13717/cucharas-plastico-bosque-verde-reutilizables-paquete"
       }
     ],
     "elegido": null,
@@ -1374,15 +1374,6 @@
     "modo": "busqueda",
     "query": "bolsa cierre -basura",
     "candidatos": [
-      {
-        "product_id": "50199",
-        "name": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
-        "packaging": "Caja",
-        "price": 5.0,
-        "ref_price": 1.0,
-        "ref_unit": "ud",
-        "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja"
-      },
       {
         "product_id": "49224",
         "name": "Bolsas congelación medianas Bosque Verde reutilizables",
@@ -1418,6 +1409,15 @@
         "ref_price": 0.083,
         "ref_unit": "ud",
         "url": "https://tienda.mercadona.es/product/49074/bolsas-zip-congelacion-grandes-bosque-verde-27-x-308-cm-caja"
+      },
+      {
+        "product_id": "15636",
+        "name": "Bolsa isotérmica",
+        "packaging": null,
+        "price": 1.9,
+        "ref_price": 1.9,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/15636/bolsa-isotermica"
       }
     ],
     "elegido": null,
@@ -1634,8 +1634,8 @@
         "product_id": "8645",
         "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
         "packaging": null,
-        "price": 3.45,
-        "ref_price": 19.17,
+        "price": 4.1,
+        "ref_price": 22.78,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/8645/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-pack-3"
       },
@@ -1643,8 +1643,8 @@
         "product_id": "8618",
         "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
         "packaging": "Vaso",
-        "price": 1.4,
-        "ref_price": 23.33,
+        "price": 1.65,
+        "ref_price": 27.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/8618/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-vaso"
       }
@@ -1813,7 +1813,7 @@
         "product_id": "69310",
         "name": "Pimiento rojo",
         "packaging": "Pieza",
-        "price": 0.99,
+        "price": 0.9,
         "ref_price": 2.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
@@ -2009,8 +2009,8 @@
         "product_id": "22349",
         "name": "Azúcar moreno de caña Hacendado",
         "packaging": "Paquete",
-        "price": 1.9,
-        "ref_price": 1.9,
+        "price": 1.8,
+        "ref_price": 1.8,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/22349/azucar-moreno-cana-hacendado-paquete"
       }
@@ -2462,8 +2462,8 @@
         "product_id": "2794",
         "name": "Filetes pechuga de pavo",
         "packaging": "Bandeja",
-        "price": 4.87,
-        "ref_price": 8.25,
+        "price": 5.16,
+        "ref_price": 8.75,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/2794/filetes-pechuga-pavo-bandeja"
       }

@@ -128,22 +128,8 @@
     "candidatos": []
   },
   "clavo": {
-    "modo": "busqueda",
-    "query": "clau olor",
-    "candidatos": [
-      {
-        "product_id": "18931",
-        "name": "BONPREU Clau en gra",
-        "packaging": null,
-        "price": 1.19,
-        "ref_price": 39.67,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/18931",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/d7d3e1ba-d2fc-41ca-b8c3-b962c6b0f52b/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "canela-rama": {
     "modo": "omitido",
@@ -170,62 +156,8 @@
     "candidatos": []
   },
   "ajo-polvo": {
-    "modo": "busqueda",
-    "query": "all pols",
-    "candidatos": [
-      {
-        "product_id": "70327",
-        "name": "ZANETTI Formatge Parmigiano Reggiano pols",
-        "packaging": null,
-        "price": 1.29,
-        "ref_price": 32.25,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/70327",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/4d0ed1b2-1ec4-42db-9f5a-b3a5c74a2fa5/150x150.webp"
-      },
-      {
-        "product_id": "33958",
-        "name": "ZANETTI Formatge grana padano en pols",
-        "packaging": null,
-        "price": 1.99,
-        "ref_price": 19.9,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/33958",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/b49a82e0-8c35-4653-8165-b0132be6c4d5/150x150.webp"
-      },
-      {
-        "product_id": "60755",
-        "name": "ROYAL Gasificant en pols",
-        "packaging": null,
-        "price": 2.25,
-        "ref_price": 28.13,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/60755",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/42b0c7a2-d1e0-4dc9-87a1-bcb9b394dff8/150x150.webp"
-      },
-      {
-        "product_id": "79855",
-        "name": "EL TIGRE Gasificant en pols",
-        "packaging": null,
-        "price": 0.89,
-        "ref_price": 22.25,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/79855",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/4e1ad367-1afa-4ef1-9d2a-6aa559bf67c3/150x150.webp"
-      },
-      {
-        "product_id": "03359",
-        "name": "BONPREU Formatge fos en pols",
-        "packaging": null,
-        "price": 1.29,
-        "ref_price": 8.6,
-        "ref_unit": "kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/03359",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ab4f5efc-68a9-4adf-a930-122251e9e73d/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "romero": {
     "modo": "omitido",
@@ -264,8 +196,62 @@
     "candidatos": []
   },
   "manzanilla": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "camamilla -xampu",
+    "candidatos": [
+      {
+        "product_id": "62066",
+        "name": "HORNIMANS Camamilla",
+        "packaging": null,
+        "price": 2.25,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/62066",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/2e9b1d36-6c71-4c03-b994-e9da2d7b2cc9/150x150.webp"
+      },
+      {
+        "product_id": "87716",
+        "name": "BONPREU Camamilla",
+        "packaging": null,
+        "price": 0.65,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87716",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/18e74394-8121-4dbe-b062-028378798023/150x150.webp"
+      },
+      {
+        "product_id": "27697",
+        "name": "BONPREU Infusió ecològica de camamilla",
+        "packaging": null,
+        "price": 1.49,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/27697",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/22ac0208-a9a5-49bd-b1b3-6b3cb6eda3c6/150x150.webp"
+      },
+      {
+        "product_id": "87720",
+        "name": "BONPREU Camamilla amb anís",
+        "packaging": null,
+        "price": 0.85,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87720",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/da58b9a0-c275-4c6e-bf21-3edf973e724e/150x150.webp"
+      },
+      {
+        "product_id": "37045",
+        "name": "FLOR DEL PIRINEO Camamilla",
+        "packaging": null,
+        "price": 2.95,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.kg",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/37045",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ce0d8a06-3aa4-4cdb-8b36-a86afb43984a/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "infusion-manzana-canela": {
     "modo": "omitido",
