@@ -82,15 +82,6 @@
         "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/burger-meat-de-vacuno-601491900.html"
-      },
-      {
-        "product_id": "600463600",
-        "name": "Burger meat de vacuno angus",
-        "packaging": "300 g unidad",
-        "price": 3.89,
-        "ref_price": 12.97,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/burger-meat-de-vacuno-angus-600463600.html"
       }
     ],
     "elegido": null,
@@ -206,18 +197,57 @@
     ]
   },
   "atun-natural": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "despensa/conservas-de-pescado: atun claro natural",
     "candidatos": [
       {
-        "product_id": "547100",
-        "name": "Atún claro al natural",
-        "packaging": "pack de 6 x 60 g peso esc.",
-        "price": 4.02,
-        "ref_price": 11.17,
+        "product_id": "601966200",
+        "name": "Atún claro en aceite de oliva",
+        "packaging": "140 g peso esc. unidad",
+        "price": 3.99,
+        "ref_price": 28.5,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/atun-claro-al-natural-547100.html"
+        "url": "https://www.aldi.es/producto/atun-claro-en-aceite-de-oliva-601966200.html"
+      },
+      {
+        "product_id": "600772200",
+        "name": "Atún claro en aceite de girasol",
+        "packaging": "pack de 3x52 g peso esc.",
+        "price": 2.19,
+        "ref_price": 14.04,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/atun-claro-en-aceite-de-girasol-600772200.html"
+      },
+      {
+        "product_id": "680800",
+        "name": "Almejones al natural",
+        "packaging": "63 g peso esc. unidad",
+        "price": 1.45,
+        "ref_price": 23.02,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/almejones-al-natural-680800.html"
+      },
+      {
+        "product_id": "662600",
+        "name": "Berberechos al natural",
+        "packaging": "63 g peso esc. unidad",
+        "price": 3.09,
+        "ref_price": 49.05,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/berberechos-al-natural-662600.html"
+      },
+      {
+        "product_id": "601831900",
+        "name": "Salmón al natural",
+        "packaging": "pack de 3 x 50 g",
+        "price": 3.89,
+        "ref_price": 25.93,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/salmon-al-natural-601831900.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "nuez-moscada": {
     "modo": "fijado",
@@ -304,8 +334,7 @@
     ]
   },
   "servilletas": {
-    "modo": "busqueda",
-    "query": "limpieza-y-hogar/papel-higienico-y-celulosa: servilletas",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "336300",
@@ -316,9 +345,7 @@
         "ref_unit": "ud",
         "url": "https://www.aldi.es/producto/servilletas-336300.html"
       }
-    ],
-    "elegido": "336300",
-    "nuevo_pin": "limpieza-y-hogar/papel-higienico-y-celulosa/336300"
+    ]
   },
   "kefir": {
     "modo": "fijado",
@@ -480,8 +507,7 @@
     ]
   },
   "patatas": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/verduras-y-hortalizas: patatas",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "990900",
@@ -492,9 +518,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/patata-especial-para-freir-990900.html"
       }
-    ],
-    "elegido": "990900",
-    "nuevo_pin": "fruta-y-verdura/verduras-y-hortalizas/990900"
+    ]
   },
   "detergente-marsella": {
     "modo": "busqueda",
@@ -522,8 +546,8 @@
         "product_id": "601365900",
         "name": "Detergente líquido colonia",
         "packaging": "46 lavados unidad",
-        "price": 2.89,
-        "ref_price": 0.063,
+        "price": 3.39,
+        "ref_price": 0.074,
         "ref_unit": "lavado",
         "url": "https://www.aldi.es/producto/detergente-liquido-colonia-601365900.html"
       },
@@ -710,20 +734,11 @@
         "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-662500.html"
       },
       {
-        "product_id": "602320700",
-        "name": "Aceite de oliva virgen extra",
-        "packaging": "5 l unidad",
-        "price": 18.95,
-        "ref_price": 4.14,
-        "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-602320700.html"
-      },
-      {
         "product_id": "602031000",
         "name": "Aceite de oliva virgen extra",
         "packaging": "1 l unidad",
-        "price": 6.99,
-        "ref_price": 6.99,
+        "price": 4.69,
+        "ref_price": 4.69,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-602031000.html"
       },
@@ -731,19 +746,28 @@
         "product_id": "602030900",
         "name": "Aceite de oliva suave",
         "packaging": "1 l unidad",
-        "price": 3.99,
-        "ref_price": 3.99,
+        "price": 6.55,
+        "ref_price": 6.55,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-602030900.html"
       },
       {
-        "product_id": "601186400",
-        "name": "Aceite de oliva suave",
-        "packaging": "3 l unidad",
-        "price": 10.05,
-        "ref_price": 3.35,
+        "product_id": "600625100",
+        "name": "Aceite de coco eco",
+        "packaging": "250 g unidad",
+        "price": 2.99,
+        "ref_price": null,
         "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-601186400.html"
+        "url": "https://www.aldi.es/producto/aceite-de-coco-eco-600625100.html"
+      },
+      {
+        "product_id": "600494804",
+        "name": "Condimento preparado a base de aceite de oliva virgen extra",
+        "packaging": "250 ml unidad",
+        "price": 3.59,
+        "ref_price": 14.36,
+        "ref_unit": "L",
+        "url": "https://www.aldi.es/producto/condimento-preparado-a-base-de-aceite-de-oliva-virgen-extra-600494804.html"
       }
     ],
     "elegido": null,
@@ -1062,8 +1086,7 @@
     "nuevo_pin": null
   },
   "tomate": {
-    "modo": "busqueda",
-    "query": "fruta-y-verdura/verduras-y-hortalizas: tomate -cherry",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "989400",
@@ -1073,19 +1096,8 @@
         "ref_price": 1.59,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/tomate-pera-989400.html"
-      },
-      {
-        "product_id": "980600",
-        "name": "Tomate en rama",
-        "packaging": "precio kg (a granel)",
-        "price": 1.85,
-        "ref_price": 1.85,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/tomate-en-rama-980600.html"
       }
-    ],
-    "elegido": "989400",
-    "nuevo_pin": "fruta-y-verdura/verduras-y-hortalizas/989400"
+    ]
   },
   "zanahoria": {
     "modo": "busqueda",
@@ -1148,8 +1160,8 @@
         "product_id": "994900",
         "name": "Lechuga romana",
         "packaging": "550 g unidad",
-        "price": 1.25,
-        "ref_price": 2.27,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/lechuga-romana-994900.html"
       },
@@ -1246,18 +1258,39 @@
     "nuevo_pin": null
   },
   "mandarina": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "fruta-y-verdura/fruta: mandarina",
     "candidatos": [
+      {
+        "product_id": "991700",
+        "name": "Mandarina",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/mandarina-991700.html"
+      },
       {
         "product_id": "991000",
         "name": "Mandarina",
         "packaging": "precio kg (a granel)",
-        "price": 1.49,
-        "ref_price": 1.49,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/mandarina-991000.html"
+      },
+      {
+        "product_id": "601533500",
+        "name": "Mandarina con hoja",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/mandarina-con-hoja-601533500.html"
       }
-    ]
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "lima": {
     "modo": "fijado",
@@ -1322,26 +1355,53 @@
     "query": "fruta-y-verdura/fruta: manzana",
     "candidatos": [
       {
-        "product_id": "600237700",
+        "product_id": "988500",
         "name": "Manzana",
-        "packaging": "1,5 kg unidad",
-        "price": 1.99,
-        "ref_price": 1.33,
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/manzana-600237700.html"
+        "url": "https://www.aldi.es/producto/manzana-988500.html"
+      },
+      {
+        "product_id": "988300",
+        "name": "Manzana",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/manzana-988300.html"
       },
       {
         "product_id": "984000",
         "name": "Manzana roja",
         "packaging": "precio kg (a granel)",
-        "price": 2.09,
-        "ref_price": 2.09,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/manzana-roja-984000.html"
+      },
+      {
+        "product_id": "983500",
+        "name": "Manzana",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/manzana-983500.html"
+      },
+      {
+        "product_id": "982400",
+        "name": "Manzana",
+        "packaging": null,
+        "price": null,
+        "ref_price": null,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/manzana-982400.html"
       }
     ],
-    "elegido": "600237700",
-    "nuevo_pin": "fruta-y-verdura/fruta/600237700"
+    "elegido": null,
+    "nuevo_pin": null
   },
   "platano": {
     "modo": "busqueda",
@@ -1947,18 +2007,39 @@
     ]
   },
   "aceite-oliva-suave": {
-    "modo": "fijado",
+    "modo": "busqueda",
+    "query": "despensa/aceites-y-vinagres: aceite oliva -virgen -orujo",
     "candidatos": [
       {
-        "product_id": "601186400",
+        "product_id": "110500",
         "name": "Aceite de oliva suave",
-        "packaging": "3 l unidad",
-        "price": 10.05,
-        "ref_price": 3.35,
+        "packaging": "1 l unidad",
+        "price": 3.49,
+        "ref_price": 3.49,
         "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-601186400.html"
+        "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-110500.html"
+      },
+      {
+        "product_id": "111000",
+        "name": "Aceite de oliva intenso",
+        "packaging": "1 l unidad",
+        "price": 3.69,
+        "ref_price": 3.69,
+        "ref_unit": "L",
+        "url": "https://www.aldi.es/producto/aceite-de-oliva-intenso-111000.html"
+      },
+      {
+        "product_id": "602030900",
+        "name": "Aceite de oliva suave",
+        "packaging": "1 l unidad",
+        "price": 6.55,
+        "ref_price": 6.55,
+        "ref_unit": "L",
+        "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-602030900.html"
       }
-    ]
+    ],
+    "elegido": "110500",
+    "nuevo_pin": "despensa/aceites-y-vinagres/110500"
   },
   "curcuma": {
     "modo": "fijado",
@@ -1989,8 +2070,7 @@
     ]
   },
   "pan-molde": {
-    "modo": "busqueda",
-    "query": "panaderia-y-bolleria/pan-de-molde-y-otras-especialidades: pan molde -integral",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "230200",
@@ -2000,37 +2080,8 @@
         "ref_price": 2.07,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/pan-de-molde-12-semillas-y-cereales-230200.html"
-      },
-      {
-        "product_id": "233300",
-        "name": "Pan de molde sin corteza",
-        "packaging": "450 g unidad",
-        "price": 0.99,
-        "ref_price": 2.2,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/pan-de-molde-sin-corteza-233300.html"
-      },
-      {
-        "product_id": "601949000",
-        "name": "Pan de molde rústico",
-        "packaging": "650 g unidad",
-        "price": 1.69,
-        "ref_price": 2.6,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/pan-de-molde-rustico-601949000.html"
-      },
-      {
-        "product_id": "601635100",
-        "name": "Pan de molde de semillas y pipas",
-        "packaging": "675 g unidad",
-        "price": 1.79,
-        "ref_price": 2.65,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/pan-de-molde-de-semillas-y-pipas-601635100.html"
       }
-    ],
-    "elegido": "230200",
-    "nuevo_pin": "panaderia-y-bolleria/pan-de-molde-y-otras-especialidades/230200"
+    ]
   },
   "calamares-americana": {
     "modo": "busqueda",
@@ -2280,8 +2331,7 @@
     "candidatos": []
   },
   "sazonador-pollo": {
-    "modo": "busqueda",
-    "query": "despensa/especias-y-condimentos: sazonador pollo",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "601697101",
@@ -2292,9 +2342,7 @@
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/sazonador-para-pollo-601697101.html"
       }
-    ],
-    "elegido": "601697101",
-    "nuevo_pin": "despensa/especias-y-condimentos/601697101"
+    ]
   },
   "panecillos": {
     "modo": "sin_consulta",
@@ -2402,8 +2450,8 @@
         "product_id": "952300",
         "name": "Secreto de cerdo blanco",
         "packaging": "700 g  aprox. / unidad",
-        "price": 4.19,
-        "ref_price": 5.99,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/secreto-de-cerdo-blanco-952300.html"
       },
@@ -2411,8 +2459,8 @@
         "product_id": "555200",
         "name": "Presa de cerdo ibérico",
         "packaging": "300 g  aprox. / unidad",
-        "price": 8.54,
-        "ref_price": 28.45,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/presa-de-cerdo-iberico-555200.html"
       },
@@ -2420,8 +2468,8 @@
         "product_id": "554600",
         "name": "Lomo de cerdo ibérico",
         "packaging": "310 g  aprox. / unidad",
-        "price": 6.75,
-        "ref_price": 21.77,
+        "price": null,
+        "ref_price": null,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/lomo-de-cerdo-iberico-554600.html"
       }

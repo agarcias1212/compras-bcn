@@ -426,15 +426,6 @@
         "url": "https://tienda.consum.es/es/p/caffe-latte-mr-big-capuccino/7288111"
       },
       {
-        "product_id": "45736",
-        "name": "Café con Leche Deliss Capuccino 240 ml",
-        "packaging": null,
-        "price": 1.0,
-        "ref_price": null,
-        "ref_unit": "1 L",
-        "url": "https://tienda.consum.es/es/p/cafe-con-leche-deliss-capuccino/7476703"
-      },
-      {
         "product_id": "16056",
         "name": "Tinte 5.3 Capuccino 1 U",
         "packaging": null,
@@ -442,6 +433,15 @@
         "ref_price": null,
         "ref_unit": "1 U",
         "url": "https://tienda.consum.es/es/p/tinte-53-capuccino/7291834"
+      },
+      {
+        "product_id": "45736",
+        "name": "Café con Leche Deliss Capuccino 240 ml",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": null,
+        "ref_unit": "1 L",
+        "url": "https://tienda.consum.es/es/p/cafe-con-leche-deliss-capuccino/7476703"
       }
     ],
     "elegido": null,
@@ -564,6 +564,15 @@
     "query": "ajo polvo",
     "candidatos": [
       {
+        "product_id": "9208",
+        "name": "Sazonador Ajo Perejil Tarro 43 Gr",
+        "packaging": null,
+        "price": 2.49,
+        "ref_price": 57.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/sazonador-ajo-perejil-tarro/679191"
+      },
+      {
         "product_id": "35870",
         "name": "Ajo Molido 85 Gr",
         "packaging": null,
@@ -571,15 +580,6 @@
         "ref_price": 11.18,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/ajo-molido/7435840"
-      },
-      {
-        "product_id": "10572",
-        "name": "Ajo Tarro 58 Gr",
-        "packaging": null,
-        "price": 2.89,
-        "ref_price": 49.83,
-        "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/ajo-tarro/308759"
       },
       {
         "product_id": "46013",
@@ -591,13 +591,13 @@
         "url": "https://tienda.consum.es/es/p/sazonador-ajo-y-perejil/7476435"
       },
       {
-        "product_id": "9208",
-        "name": "Sazonador Ajo Perejil Tarro 43 Gr",
+        "product_id": "10572",
+        "name": "Ajo Tarro 58 Gr",
         "packaging": null,
-        "price": 2.49,
-        "ref_price": 57.9,
+        "price": 2.89,
+        "ref_price": 49.83,
         "ref_unit": "kg",
-        "url": "https://tienda.consum.es/es/p/sazonador-ajo-perejil-tarro/679191"
+        "url": "https://tienda.consum.es/es/p/ajo-tarro/308759"
       },
       {
         "product_id": "6475",
@@ -973,308 +973,1098 @@
     ]
   },
   "lechuga": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4710",
+        "name": "Lechuga Iceberg Peso Aproximado 350 Gr. 0,35 Kg",
+        "packaging": null,
+        "price": 0.9,
+        "ref_price": 2.57,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/lechuga-iceberg-peso-aproximado-350-gr/71126"
+      }
+    ]
   },
   "calabacin": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5355",
+        "name": "Calabacín Verde",
+        "packaging": null,
+        "price": 0.87,
+        "ref_price": 1.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/calabacin-verde/5526694"
+      }
+    ]
   },
   "uva": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "14336",
+        "name": "Uva Aledo",
+        "packaging": null,
+        "price": 3.99,
+        "ref_price": 3.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/uva-aledo/7114510"
+      }
+    ]
   },
   "mandarina": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "33196",
+        "name": "Mandarina Malla 1,5 Kg",
+        "packaging": null,
+        "price": 2.93,
+        "ref_price": 1.95,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/mandarina-malla/7431430"
+      }
+    ]
   },
   "lima": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6791",
+        "name": "Lima Bandeja 250 Gr",
+        "packaging": null,
+        "price": 1.59,
+        "ref_price": 6.36,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/lima-bandeja/7177165"
+      }
+    ]
   },
   "pera": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4683",
+        "name": "Pera Conferencia",
+        "packaging": null,
+        "price": 0.56,
+        "ref_price": 2.35,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pera-conferencia/17210"
+      }
+    ]
   },
   "manzana": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "47145",
+        "name": "Manzana Golden Bolsa 1,5 Kg",
+        "packaging": null,
+        "price": 2.69,
+        "ref_price": 1.79,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/manzana-golden-bolsa/7487775"
+      }
+    ]
   },
   "platano": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4687",
+        "name": "Plátano Canario IGP",
+        "packaging": null,
+        "price": 0.51,
+        "ref_price": 2.75,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/platano-canario-igp/26104"
+      }
+    ]
   },
   "guacamole": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "24230",
+        "name": "Guacamole Tarrina 500 Gr",
+        "packaging": null,
+        "price": 3.95,
+        "ref_price": 7.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/guacamole-tarrina/7357762"
+      }
+    ]
   },
   "mantequilla": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6163",
+        "name": "Mantequilla Pastilla 250 Gr",
+        "packaging": null,
+        "price": 2.05,
+        "ref_price": 8.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/mantequilla-pastilla/7104599"
+      }
+    ]
   },
   "zumo-lima": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "zumo lima -mango",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "mayonesa-light": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "9235",
+        "name": "Salsa Ligera Bocabajo 430 ml",
+        "packaging": null,
+        "price": 2.65,
+        "ref_price": 6.16,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/salsa-ligera-bocabajo/7043214"
+      }
+    ]
   },
   "mostaza": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "18816",
+        "name": "Mostaza 300 Gr",
+        "packaging": null,
+        "price": 0.99,
+        "ref_price": 3.3,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/mostaza/7309391"
+      }
+    ]
   },
   "salsa-barbacoa": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "34982",
+        "name": "Salsa Barbacoa 360 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 3.19,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/salsa-barbacoa/7438518"
+      }
+    ]
   },
   "lavavajillas-mano": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "33328",
+        "name": "Lavavajillas a Mano Diluído 1,3 L",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 0.88,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/lavavajillas-a-mano-diluido/7407492"
+      }
+    ]
   },
   "bolsas-basura": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "14564",
+        "name": "Bolsas Basura Envases 30 Litros 30 U",
+        "packaging": null,
+        "price": 1.75,
+        "ref_price": 0.058,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/bolsas-basura-envases-30-litros/7260131"
+      }
+    ]
   },
   "bolsas-reutilizables": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "bolsa reutilizable -congelacion -zip -multiusos",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "bolsas-cierre": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "bolsa cierre -basura",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "film": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "23552",
+        "name": "Film Transparente 80 M",
+        "packaging": null,
+        "price": 1.65,
+        "ref_price": 0.021,
+        "ref_unit": "m",
+        "url": "https://tienda.consum.es/es/p/film-transparente/7342418"
+      }
+    ]
   },
   "aluminio": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "papel aluminio -bandeja -recipiente",
+    "candidatos": [
+      {
+        "product_id": "5819",
+        "name": "Aluminio 50 M",
+        "packaging": null,
+        "price": 3.59,
+        "ref_price": 0.072,
+        "ref_unit": "m",
+        "url": "https://tienda.consum.es/es/p/aluminio/7069008"
+      },
+      {
+        "product_id": "5818",
+        "name": "Aluminio 30 M",
+        "packaging": null,
+        "price": 2.25,
+        "ref_price": 0.075,
+        "ref_unit": "m",
+        "url": "https://tienda.consum.es/es/p/aluminio/7069003"
+      },
+      {
+        "product_id": "31305",
+        "name": "Aluminio 20 M",
+        "packaging": null,
+        "price": 3.65,
+        "ref_price": 0.182,
+        "ref_unit": "m",
+        "url": "https://tienda.consum.es/es/p/aluminio/7416089"
+      },
+      {
+        "product_id": "30559",
+        "name": "Molde Aluminio Rectangular, 2,7 L 2 U",
+        "packaging": null,
+        "price": 2.45,
+        "ref_price": null,
+        "ref_unit": "1 U",
+        "url": "https://tienda.consum.es/es/p/molde-aluminio-rectangular-27-l/7409394"
+      },
+      {
+        "product_id": "30558",
+        "name": "Molde Aluminio Rectangular, 2,2 L 2 U",
+        "packaging": null,
+        "price": 2.25,
+        "ref_price": null,
+        "ref_unit": "1 U",
+        "url": "https://tienda.consum.es/es/p/molde-aluminio-rectangular-22-l/7409386"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "bayetas": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7224",
+        "name": "Bayeta Multiusos Suave Colores 6 U",
+        "packaging": null,
+        "price": 0.84,
+        "ref_price": 0.14,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/bayeta-multiusos-suave-colores/7202534"
+      }
+    ]
   },
   "panos-absorbentes": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7169",
+        "name": "Rollo Bayeta Amarilla Multiusos 1 U",
+        "packaging": null,
+        "price": 1.4,
+        "ref_price": 1.4,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/rollo-bayeta-amarilla-multiusos/7199693"
+      }
+    ]
   },
   "papel-cocina": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "6809",
+        "name": "Papel Cocina Blanco 4 U",
+        "packaging": null,
+        "price": 2.19,
+        "ref_price": 0.547,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/papel-cocina-blanco/7178234"
+      }
+    ]
   },
   "papel-higienico": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "papel higienico -humedo",
+    "candidatos": [
+      {
+        "product_id": "7463",
+        "name": "Higiénico Doble Capa Compacto 6 U",
+        "packaging": null,
+        "price": 2.45,
+        "ref_price": 0.408,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa-compacto/7216661"
+      },
+      {
+        "product_id": "7464",
+        "name": "Higiénico Doble Capa Compacto 12 U",
+        "packaging": null,
+        "price": 4.7,
+        "ref_price": 0.392,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa-compacto/7216666"
+      },
+      {
+        "product_id": "6672",
+        "name": "Higiénico Doble Capa 6 U",
+        "packaging": null,
+        "price": 1.89,
+        "ref_price": 0.315,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-doble-capa/7166887"
+      },
+      {
+        "product_id": "6805",
+        "name": "Higiénico Triple Capa Perfumado 12 U",
+        "packaging": null,
+        "price": 4.99,
+        "ref_price": 0.416,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-triple-capa-perfumado/7177736"
+      },
+      {
+        "product_id": "23456",
+        "name": "Higiénico Acolchado Tres Capas 6 U",
+        "packaging": null,
+        "price": 3.99,
+        "ref_price": 0.665,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/higienico-acolchado-tres-capas/7338767"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "hamburguesa-vacuno": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "hamburguesa vacuno -pollo -cerdo -vegetal -pan -mixta",
+    "candidatos": [
+      {
+        "product_id": "33787",
+        "name": "Vacuno Ceb.Caramelizad Burger Meat 150 Gr",
+        "packaging": null,
+        "price": 2.39,
+        "ref_price": 15.93,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/vacuno-cebcaramelizad-burger-meat/7435618"
+      },
+      {
+        "product_id": "44988",
+        "name": "Vacuno Burger Meat 120 Gr",
+        "packaging": null,
+        "price": 1.45,
+        "ref_price": 12.08,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/vacuno-burger-meat/7470032"
+      },
+      {
+        "product_id": "6109",
+        "name": "Burger de Vacuno 4 Unidades 360 Gr",
+        "packaging": null,
+        "price": 4.2,
+        "ref_price": 11.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/burger-de-vacuno-4-unidades/7098734"
+      },
+      {
+        "product_id": "45330",
+        "name": "Smash Burger Meat Vacuno 160 Gr",
+        "packaging": null,
+        "price": 2.49,
+        "ref_price": 15.56,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/smash-burger-meat-vacuno/7473031"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "hamburguesa-pollo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7610",
+        "name": "Hamburguesa Pollo y Espinacas 313 Gr",
+        "packaging": null,
+        "price": 3.49,
+        "ref_price": 11.15,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/hamburguesa-pollo-y-espinacas/7224421"
+      }
+    ]
   },
   "patatas-paja": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "patatas paja",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "aceite-oliva-virgen-extra": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "14480",
+        "name": "Aceite de Oliva Virgen Extra 3 L",
+        "packaging": null,
+        "price": 11.0,
+        "ref_price": 3.67,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/aceite-de-oliva-virgen-extra/7281074"
+      }
+    ]
   },
   "aceite-oliva-suave": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "32302",
+        "name": "Aceite de Oliva Suave 3 L",
+        "packaging": null,
+        "price": 10.15,
+        "ref_price": 3.38,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/aceite-de-oliva-suave/7414808"
+      }
+    ]
   },
   "curcuma": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "35875",
+        "name": "Cúrcuma 60 Gr",
+        "packaging": null,
+        "price": 1.3,
+        "ref_price": 21.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/curcuma/7435910"
+      }
+    ]
   },
   "pan-barra": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "25963",
+        "name": "Barra de Pan . 250 Gr",
+        "packaging": null,
+        "price": 0.5,
+        "ref_price": 2.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/barra-de-pan-/7370323"
+      }
+    ]
   },
   "pan-molde": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7067",
+        "name": "Pan Molde Normal 820 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 1.4,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pan-molde-normal/7194884"
+      }
+    ]
   },
   "calamares-americana": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5639",
+        "name": "Trozos de Calamar en Salsa Americana Pack 3 x 59 Gr",
+        "packaging": null,
+        "price": 2.7,
+        "ref_price": 15.25,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/trozos-de-calamar-en-salsa-americana-pack/7046063"
+      }
+    ]
   },
   "nata-cocinar": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10260",
+        "name": "Nata para Cocinar Minibrik Pack de 3 3 x 200 ml",
+        "packaging": null,
+        "price": 1.85,
+        "ref_price": 3.08,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/nata-para-cocinar-minibrik-pack-de-3/7264096"
+      }
+    ]
   },
   "nachos": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "31241",
+        "name": "Nachos Blancos Bolsa 150 Gr",
+        "packaging": null,
+        "price": 0.9,
+        "ref_price": 6.0,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/nachos-blancos-bolsa/7391829"
+      }
+    ]
   },
   "garbanzos": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "19845",
+        "name": "Garbanzo Selecto Paquete 1 Kg",
+        "packaging": null,
+        "price": 2.15,
+        "ref_price": 2.15,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/garbanzo-selecto-paquete/7316768"
+      }
+    ]
   },
   "yogur-natural": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7163",
+        "name": "Yogur Natural Pack de 12 Unidades 12 x 125 Gr",
+        "packaging": null,
+        "price": 2.15,
+        "ref_price": 1.43,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/yogur-natural-pack-de-12-unidades/7199636"
+      }
+    ]
   },
   "pimiento-rojo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4708",
+        "name": "Pimiento Rojo",
+        "packaging": null,
+        "price": 0.96,
+        "ref_price": 2.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pimiento-rojo/66290"
+      }
+    ]
   },
   "pimientos-tricolor": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "12407",
+        "name": "Pimiento Tricolor 500 Gr",
+        "packaging": null,
+        "price": 2.35,
+        "ref_price": 4.7,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pimiento-tricolor/7043370"
+      }
+    ]
   },
   "vinagre-blanco": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5676",
+        "name": "Vinagre de Vino Blanco 1000 ml",
+        "packaging": null,
+        "price": 0.65,
+        "ref_price": 0.65,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/vinagre-de-vino-blanco/7049690"
+      }
+    ]
   },
   "queso-untar": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "9666",
+        "name": "Queso Untar Natural Tarrina 250 Gr",
+        "packaging": null,
+        "price": 1.28,
+        "ref_price": 5.12,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/queso-untar-natural-tarrina/7258390"
+      }
+    ]
   },
   "perejil": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5919",
+        "name": "Perejil Bolsa 150 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 7.67,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/perejil-bolsa/7078707"
+      }
+    ]
   },
   "cebolla-crujiente": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7105",
+        "name": "Cebolla Crujiente Bote 100 Gr",
+        "packaging": null,
+        "price": 1.59,
+        "ref_price": 15.9,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/cebolla-crujiente-bote/7196520"
+      }
+    ]
   },
   "chili-con-carne": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10282",
+        "name": "Chili con Carne Lata 418 Gr",
+        "packaging": null,
+        "price": 4.79,
+        "ref_price": 11.46,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/chili-con-carne-lata/122903"
+      }
+    ]
   },
   "sazonador-pollo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10764",
+        "name": "Sazonador Pollo Tarro 75 Gr",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 39.87,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/sazonador-pollo-tarro/7199297"
+      }
+    ]
   },
   "panecillos": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "22687",
+        "name": "Panecillo 10 Unidades 450 Gr",
+        "packaging": null,
+        "price": 1.15,
+        "ref_price": 0.115,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/panecillo-10-unidades/7342780"
+      }
+    ]
   },
   "compresas-noche": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "30942",
+        "name": "Compresas Ultra Noche Con Alas 10 U",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 0.129,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/compresas-ultra-noche-con-alas/7388036"
+      }
+    ]
   },
   "compresas-normal": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "31068",
+        "name": "Compresa Normal Alas  Dry 16 U",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 0.081,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/compresa-normal-alas-dry/7388028"
+      }
+    ]
   },
   "apio": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5319",
+        "name": "Apio Verde Manojo Peso Aproximado 600 gr 0,6 Kg",
+        "packaging": null,
+        "price": 1.4,
+        "ref_price": 2.33,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/apio-verde-manojo-peso-aproximado-600-gr/4461810"
+      }
+    ]
   },
   "galets": {
     "modo": "sin_consulta",
     "candidatos": []
   },
   "cacao-soluble": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "13564",
+        "name": "Cacao Instantáneo 1 Kg",
+        "packaging": null,
+        "price": 4.69,
+        "ref_price": 4.69,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/cacao-instantaneo/7252489"
+      }
+    ]
   },
   "azucar-moreno": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "27576",
+        "name": "Azúcar Moreno Paquete 1 Kg",
+        "packaging": null,
+        "price": 1.8,
+        "ref_price": 1.8,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/azucar-moreno-paquete/7384196"
+      }
+    ]
   },
   "laurel": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "39335",
+        "name": "Laurel en Hojas 12 Gr",
+        "packaging": null,
+        "price": 0.85,
+        "ref_price": 70.8,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/laurel-en-hojas/7435956"
+      }
+    ]
   },
   "maizena": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7759",
+        "name": "Harina de Maíz Caja 400 Gr",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 7.48,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/harina-de-maiz-caja/7233385"
+      }
+    ]
   },
   "sardinillas-tomate": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "33482",
+        "name": "Sardinillas en Tomate 82 Gr",
+        "packaging": null,
+        "price": 2.5,
+        "ref_price": 30.48,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/sardinillas-en-tomate/7432631"
+      }
+    ]
   },
   "pan-leche": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5888",
+        "name": "Pan de Leche 8 Unidades 320 Gr",
+        "packaging": null,
+        "price": 1.25,
+        "ref_price": 3.91,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pan-de-leche-8-unidades/7075401"
+      }
+    ]
   },
   "cebolla-figueres": {
     "modo": "sin_consulta",
     "candidatos": []
   },
   "naranja-zumo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "47355",
+        "name": "Naranja Malla 5 Kg",
+        "packaging": null,
+        "price": 5.75,
+        "ref_price": 1.15,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/naranja-malla/7488252"
+      }
+    ]
   },
   "pepino": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "4698",
+        "name": "Pepino",
+        "packaging": null,
+        "price": 0.36,
+        "ref_price": 1.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pepino/53512"
+      }
+    ]
   },
   "secreto-iberico": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "44259",
+        "name": "Secreto Ibérico Papada Origen España",
+        "packaging": null,
+        "price": 2.09,
+        "ref_price": 18.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/secreto-iberico-papada-origen-espana/7464634"
+      }
+    ]
   },
   "cachopo": {
     "modo": "sin_consulta",
     "candidatos": []
   },
   "chorizo-criollo": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "34070",
+        "name": "Longaniza Criolla",
+        "packaging": null,
+        "price": 4.05,
+        "ref_price": 8.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/longaniza-criolla/7435162"
+      }
+    ]
   },
   "gamba-pelada": {
     "modo": "sin_consulta",
     "candidatos": []
   },
   "salmon-entero": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "13469",
+        "name": "Salmón Entero o Mitades",
+        "packaging": null,
+        "price": 31.29,
+        "ref_price": 10.95,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/salmon-entero-o-mitades/7209625"
+      }
+    ]
   },
   "boqueron": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "15522",
+        "name": "Boquerón.",
+        "packaging": null,
+        "price": 7.95,
+        "ref_price": 7.95,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/boqueron/225292"
+      }
+    ]
   },
   "ajo-troceado": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "24030",
+        "name": "Ajo Picado 125 Gr",
+        "packaging": null,
+        "price": 1.68,
+        "ref_price": 13.44,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/ajo-picado/7354665"
+      }
+    ]
   },
   "vinagre-limpieza": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "7021",
+        "name": "Limpiador Concentrado de Vinagre 1 L",
+        "packaging": null,
+        "price": 0.9,
+        "ref_price": 0.9,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/limpiador-concentrado-de-vinagre/7192698"
+      }
+    ]
   },
   "esponja-bano": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "31202",
+        "name": "Esponja de Baño Flor 1 U",
+        "packaging": null,
+        "price": 0.8,
+        "ref_price": 0.8,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/esponja-de-bano-flor/7406960"
+      }
+    ]
   },
   "macarrones": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "8504",
+        "name": "Macarrones Paquete 1 Kg",
+        "packaging": null,
+        "price": 1.2,
+        "ref_price": 1.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/macarrones-paquete/7259104"
+      }
+    ]
   },
   "gelatina-fresa": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "12120",
+        "name": "Gelatina de Fresa 170 Gr",
+        "packaging": null,
+        "price": 1.69,
+        "ref_price": 9.94,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/gelatina-de-fresa/7235646"
+      }
+    ]
   },
   "pasta-estrellas": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5751",
+        "name": "Pasta Estrellas Paquete 500 Gr",
+        "packaging": null,
+        "price": 0.85,
+        "ref_price": 1.7,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pasta-estrellas-paquete/7060577"
+      }
+    ]
   },
   "mermelada-melocoton": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5712",
+        "name": "Mermelada Melocotón Frasco 410 Gr",
+        "packaging": null,
+        "price": 1.29,
+        "ref_price": 3.15,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/mermelada-melocoton-frasco/7055267"
+      }
+    ]
   },
   "anis-grano": {
     "modo": "sin_consulta",
     "candidatos": []
   },
   "sazonador-paella": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "10959",
+        "name": "Preparado para Paella Frasco 53 Gr",
+        "packaging": null,
+        "price": 3.09,
+        "ref_price": 58.3,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/preparado-para-paella-frasco/7251309"
+      }
+    ]
   },
   "refresco-limon": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "19926",
+        "name": "Refresco Limón Botella 2 L",
+        "packaging": null,
+        "price": 0.95,
+        "ref_price": 0.48,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-limon-botella/7315554"
+      }
+    ]
   },
   "pavo-fresco": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "fijado",
+    "candidatos": [
+      {
+        "product_id": "5366",
+        "name": "Pechuga de Pavo Fileteada",
+        "packaging": null,
+        "price": 4.5,
+        "ref_price": 8.99,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/pechuga-de-pavo-fileteada/5848916"
+      }
+    ]
   },
   "toallitas-bano": {
     "modo": "sin_consulta",

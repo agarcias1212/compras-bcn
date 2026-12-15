@@ -996,6 +996,15 @@
         "url": "https://tienda.mercadona.es/product/17330/tomate-frito-sin-azucares-anadidos-hacendado-tarro"
       },
       {
+        "product_id": "24535",
+        "name": "Chicles gragea hierbabuena sin azúcar Hacendado",
+        "packaging": null,
+        "price": 1.35,
+        "ref_price": 25.23,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/24535/chicles-hierbabuena-gragea-hacendado"
+      },
+      {
         "product_id": "65235",
         "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
         "packaging": "Paquete",
@@ -1012,15 +1021,6 @@
         "ref_price": 19.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/65067/chicles-menta-fuerte-gragea-hacendado-bote"
-      },
-      {
-        "product_id": "65161",
-        "name": "Chicles gragea hierbabuena sin azúcar Hacendado",
-        "packaging": "Paquete",
-        "price": 1.0,
-        "ref_price": 22.23,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/65161/chicles-hierbabuena-gragea-hacendado-paquete"
       }
     ],
     "elegido": null,
@@ -1033,7 +1033,7 @@
         "product_id": "69937",
         "name": "Tomate ensalada",
         "packaging": "Pieza",
-        "price": 0.6,
+        "price": 0.63,
         "ref_price": 2.5,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -1075,7 +1075,7 @@
         "product_id": "69338",
         "name": "Calabacín verde",
         "packaging": "Pieza",
-        "price": 0.76,
+        "price": 0.74,
         "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -1159,8 +1159,8 @@
         "product_id": "3819",
         "name": "Plátano de Canarias IGP",
         "packaging": "Pieza",
-        "price": 0.47,
-        "ref_price": 2.95,
+        "price": 0.44,
+        "ref_price": 2.75,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
       }
@@ -1220,8 +1220,8 @@
         "product_id": "26990",
         "name": "Refresco lima limón Sprite",
         "packaging": "Botella",
-        "price": 1.69,
-        "ref_price": 0.84,
+        "price": 1.39,
+        "ref_price": 0.69,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/26990/refresco-lima-limon-sprite-botella"
       },
@@ -1229,8 +1229,8 @@
         "product_id": "28176",
         "name": "Refresco lima limón Sprite",
         "packaging": "Pack-8",
-        "price": 4.32,
-        "ref_price": 1.64,
+        "price": 5.2,
+        "ref_price": 1.97,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/28176/refresco-lima-limon-sprite-pack-8"
       },
@@ -1238,8 +1238,8 @@
         "product_id": "27845",
         "name": "Refresco lima limón Sprite",
         "packaging": "Lata",
-        "price": 0.59,
-        "ref_price": 1.79,
+        "price": 0.69,
+        "ref_price": 2.09,
         "ref_unit": "L",
         "url": "https://tienda.mercadona.es/product/27845/refresco-lima-limon-sprite-lata"
       }
@@ -1813,7 +1813,7 @@
         "product_id": "69310",
         "name": "Pimiento rojo",
         "packaging": "Pieza",
-        "price": 0.9,
+        "price": 0.93,
         "ref_price": 2.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"

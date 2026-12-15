@@ -196,70 +196,64 @@
     "candidatos": []
   },
   "manzanilla": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "infusion-manzana-canela": {
     "modo": "busqueda",
-    "query": "camamilla -xampu",
+    "query": "infusio poma canyella",
     "candidatos": [
       {
-        "product_id": "62066",
-        "name": "HORNIMANS Camamilla",
+        "product_id": "69420",
+        "name": "ALMA HOME Infusió rooibos amb canyella i menta ecològica",
         "packaging": null,
-        "price": 2.25,
+        "price": 4.69,
         "ref_price": null,
         "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/62066",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/2e9b1d36-6c71-4c03-b994-e9da2d7b2cc9/150x150.webp"
-      },
-      {
-        "product_id": "87716",
-        "name": "BONPREU Camamilla",
-        "packaging": null,
-        "price": 0.65,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87716",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/18e74394-8121-4dbe-b062-028378798023/150x150.webp"
-      },
-      {
-        "product_id": "27697",
-        "name": "BONPREU Infusió ecològica de camamilla",
-        "packaging": null,
-        "price": 1.49,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/27697",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/22ac0208-a9a5-49bd-b1b3-6b3cb6eda3c6/150x150.webp"
-      },
-      {
-        "product_id": "87720",
-        "name": "BONPREU Camamilla amb anís",
-        "packaging": null,
-        "price": 0.85,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87720",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/da58b9a0-c275-4c6e-bf21-3edf973e724e/150x150.webp"
-      },
-      {
-        "product_id": "37045",
-        "name": "FLOR DEL PIRINEO Camamilla",
-        "packaging": null,
-        "price": 2.95,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.kg",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/37045",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ce0d8a06-3aa4-4cdb-8b36-a86afb43984a/150x150.webp"
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/69420",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/5d874dfe-9de0-4ad8-9cae-c8745b74d74a/150x150.webp"
       }
     ],
     "elegido": null,
     "nuevo_pin": null
   },
-  "infusion-manzana-canela": {
-    "modo": "omitido",
-    "candidatos": []
-  },
   "poleo-menta": {
-    "modo": "omitido",
-    "candidatos": []
+    "modo": "busqueda",
+    "query": "poliol menta",
+    "candidatos": [
+      {
+        "product_id": "87717",
+        "name": "BONPREU Menta poliol",
+        "packaging": null,
+        "price": 0.75,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87717",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1d39acb8-64c1-48fa-b6ba-f641f81beb3d/150x150.webp"
+      },
+      {
+        "product_id": "62068",
+        "name": "HORNIMANS Menta poliol",
+        "packaging": null,
+        "price": 2.25,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/62068",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/7beead99-e4fb-4e79-9dcd-d230760ba06c/150x150.webp"
+      },
+      {
+        "product_id": "87717",
+        "name": "BONPREU Menta poliol",
+        "packaging": "20 per paquet",
+        "price": 0.75,
+        "ref_price": null,
+        "ref_unit": "fop.price.per.each",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87717",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1d39acb8-64c1-48fa-b6ba-f641f81beb3d/150x150.webp"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
   },
   "tila": {
     "modo": "omitido",
