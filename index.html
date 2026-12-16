@@ -66,6 +66,19 @@ header { padding: 18px 0 6px; display: flex; align-items: baseline; justify-cont
 h1 { margin: 0; font: 700 30px/1 var(--num); letter-spacing: .01em; }
 .updated { color: var(--muted); font-size: 13px; text-align: right; }
 
+/* Selector de supermercados a comparar */
+.compare { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px 0 2px; }
+.compare .lbl { font-size: 13px; color: var(--muted); margin-right: 2px; }
+.compare .note { flex-basis: 100%; font-size: 12.5px; color: var(--muted); }
+.compare button {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+  border-radius: 999px; padding: 6px 11px; font-size: 14px; font-weight: 600;
+}
+.compare button .dot { opacity: .35; }
+.compare button[aria-pressed="true"] { color: var(--c); border-color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
+.compare button[aria-pressed="true"] .dot { opacity: 1; }
+
 /* Barra inferior de vistas */
 nav.views {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
@@ -90,7 +103,7 @@ nav.views button[aria-pressed="true"] { background: var(--ink); color: var(--bg)
 .search input::placeholder { color: var(--muted); }
 
 /* Cabecera de columnas de súper */
-.cols { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 0 13px 6px; font-size: 10.5px; color: var(--muted); }
+.cols { display: grid; grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr)); gap: 4px; padding: 0 13px 6px; font-size: 10.5px; color: var(--muted); }
 .cols .store-name { display: block; padding-bottom: 3px; border-bottom: 3px solid; text-overflow: ellipsis; letter-spacing: -.01em; }
 .cols .store-name .dot { display: none; }
 .cols .mercadona { border-color: var(--mercadona); } .cols .bonpreu { border-color: var(--bonpreu); } .cols .aldi { border-color: var(--aldi); } .cols .dia { border-color: var(--dia); } .cols .consum { border-color: var(--consum); } .cols .caprabo { border-color: var(--caprabo); }
@@ -112,7 +125,7 @@ ul.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .verdict { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex-shrink: 1; }
 .pname { flex-shrink: 0; max-width: 62%; }
 .row { min-width: 0; }
-.prices { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.prices { display: grid; grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr)); gap: 4px; }
 
 /* La etiqueta de precio: el elemento protagonista */
 .tag {
@@ -185,31 +198,19 @@ section.group p.hint { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
     <div class="updated" id="updated"></div>
   </header>
 
+  <div class="compare" id="compare" role="group" aria-label="Supermercados a comparar"></div>
+
   <main id="view-products">
     <div class="search">
       <input id="q" type="search" placeholder="Buscar producto" autocomplete="off" aria-label="Buscar producto">
     </div>
-    <div class="cols" aria-hidden="true">
-      <span class="store-name mercadona"><span class="dot mercadona"></span>Mercadona</span>
-      <span class="store-name bonpreu"><span class="dot bonpreu"></span>Bonpreu</span>
-      <span class="store-name aldi"><span class="dot aldi"></span>Aldi</span>
-      <span class="store-name dia"><span class="dot dia"></span>Dia</span>
-      <span class="store-name consum"><span class="dot consum"></span>Consum</span>
-      <span class="store-name caprabo"><span class="dot caprabo"></span>Caprabo</span>
-    </div>
+    <div class="cols" id="cols" aria-hidden="true"></div>
     <ul class="list" id="list"></ul>
     <div class="empty" id="empty" hidden></div>
   </main>
 
   <main id="view-stores" hidden>
-    <div class="pick" role="group" aria-label="Elegir supermercado">
-      <button class="mercadona" data-store="mercadona" aria-pressed="true"><span class="dot mercadona"></span>Mercadona</button>
-      <button class="bonpreu" data-store="bonpreu" aria-pressed="false"><span class="dot bonpreu"></span>Bonpreu</button>
-      <button class="aldi" data-store="aldi" aria-pressed="false"><span class="dot aldi"></span>Aldi</button>
-      <button class="dia" data-store="dia" aria-pressed="false"><span class="dot dia"></span>Dia</button>
-      <button class="consum" data-store="consum" aria-pressed="false"><span class="dot consum"></span>Consum</button>
-      <button class="caprabo" data-store="caprabo" aria-pressed="false"><span class="dot caprabo"></span>Caprabo</button>
-    </div>
+    <div class="pick" id="pick" role="group" aria-label="Elegir supermercado"></div>
     <div id="groups"></div>
   </main>
 
@@ -251,20 +252,31 @@ const fmt = (v, unit) => {
 const fmtEur = v => v.toLocaleString("es-ES", { style: "currency", currency: "EUR" });
 const norm = t => (t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
+let RAW = [];
 let PRODUCTS = [];
 let currentStore = "mercadona";
 try { currentStore = localStorage.getItem("store") || currentStore; } catch (e) {}
 
+// Súpers que se comparan (se recuerdan en el iPhone). Por defecto, todos.
+let ACTIVE = new Set(STORES.map(s => s.id));
+try {
+  const saved = JSON.parse(localStorage.getItem("compare") || "null");
+  const ok = Array.isArray(saved) ? saved.filter(id => STORE_NAME[id]) : [];
+  if (ok.length) ACTIVE = new Set(ok);
+} catch (e) {}
+const active = () => STORES.filter(s => ACTIVE.has(s.id));
+if (!ACTIVE.has(currentStore)) currentStore = active()[0].id;
+
 // Analiza un producto: precios por súper, mínimo y ganadores.
 function analyse(id, p) {
   const prices = {};
-  for (const s of STORES) {
+  for (const s of active()) {
     const d = p.stores && p.stores[s.id];
     prices[s.id] = d && typeof d.ref_price === "number" && d.ref_unit === p.unit ? d : null;
   }
   const vals = Object.values(prices).filter(Boolean).map(d => d.ref_price);
   const min = vals.length ? Math.min(...vals) : null;
-  const winners = new Set(STORES.map(s => s.id).filter(s => prices[s] && prices[s].ref_price <= min * (1 + TIE) + 1e-9));
+  const winners = new Set(active().map(s => s.id).filter(s => prices[s] && prices[s].ref_price <= min * (1 + TIE) + 1e-9));
   const available = vals.length;
   const tie = available >= 2 && winners.size === available;
   return { id, name: p.name, unit: p.unit, prices, min, winners, available, tie };
@@ -306,12 +318,12 @@ function renderProducts() {
     const top = el("div", "row-top");
     top.append(el("span", "pname", a.name), el("span", "verdict", verdict(a)));
     const prices = el("div", "prices");
-    for (const s of STORES) prices.append(priceTag(a, s.id));
+    for (const s of active()) prices.append(priceTag(a, s.id));
     btn.append(top, prices);
 
     const detail = el("div", "detail");
     const dl = el("dl");
-    for (const s of STORES) {
+    for (const s of active()) {
       const d = a.prices[s.id];
       const item = el("div", "item");
       item.append(el("span", "dot " + s.id));
@@ -366,7 +378,7 @@ function renderStores() {
     if (a.available < 2) { here.push({ a, note: "Solo hay precio aquí" }); continue; }
     if (a.tie) { same.push({ a }); continue; }
     if (a.winners.has(s)) {
-      const others = STORES.filter(o => o.id !== s && a.prices[o.id]).map(o => a.prices[o.id].ref_price);
+      const others = active().filter(o => o.id !== s && a.prices[o.id]).map(o => a.prices[o.id].ref_price);
       const next = Math.min(...others);
       here.push({ a, save: (next - d.ref_price) / next });
     } else {
@@ -401,7 +413,7 @@ function renderStores() {
   section(`Cómpralo en ${name}`, `Aquí es donde sale más barato.`, here,
     it => srow(it.a, it.note || `${pct(it.save)} más barato que en el siguiente`, s));
   section("Da igual", "Mismo precio en todos (diferencia de un 3 % o menos).", same,
-    it => srow(it.a, STORES.filter(o => it.a.prices[o.id]).map(o => o.name).join(", "), s));
+    it => srow(it.a, active().filter(o => it.a.prices[o.id]).map(o => o.name).join(", "), s));
   section("Mejor en otro súper", `Cuánto más caro está en ${name}.`, elsewhere,
     it => srow(it.a, `En ${STORE_NAME[it.best]} a ${fmt(it.a.min, it.a.unit)} ${UNIT_LABEL[it.a.unit]}; aquí un ${pct(it.extra)} más`, s));
   section(`Sin precio en ${name}`, "La web de este súper no lo publica o no tiene equivalente.", missing,
@@ -417,14 +429,72 @@ function setView(v) {
   window.scrollTo(0, 0);
 }
 
+function buildProducts() {
+  PRODUCTS = RAW.map(([id, p]) => analyse(id, p))
+    .sort((x, y) => x.name.localeCompare(y.name, "es"));
+}
+
+function renderCompare() {
+  const box = document.getElementById("compare");
+  box.replaceChildren(el("span", "lbl", "Comparar:"));
+  for (const s of STORES) {
+    const b = el("button");
+    b.type = "button";
+    b.style.setProperty("--c", `var(--${s.id})`);
+    b.setAttribute("aria-pressed", String(ACTIVE.has(s.id)));
+    b.append(el("span", "dot " + s.id), document.createTextNode(s.name));
+    b.addEventListener("click", () => toggleStore(s.id));
+    box.append(b);
+  }
+  if (ACTIVE.size === 1) box.append(el("span", "note", "Con un solo súper no hay comparación: elige al menos dos."));
+}
+
+function renderCols() {
+  document.documentElement.style.setProperty("--n", active().length);
+  const cols = document.getElementById("cols");
+  cols.replaceChildren();
+  for (const s of active()) {
+    const sp = el("span", "store-name " + s.id);
+    sp.append(el("span", "dot " + s.id), document.createTextNode(s.name));
+    cols.append(sp);
+  }
+}
+
+function renderPick() {
+  const pick = document.getElementById("pick");
+  pick.replaceChildren();
+  pick.style.gridTemplateColumns = `repeat(${Math.min(3, active().length)}, 1fr)`;
+  for (const s of active()) {
+    const b = el("button", s.id);
+    b.dataset.store = s.id;
+    b.setAttribute("aria-pressed", String(s.id === currentStore));
+    b.append(el("span", "dot " + s.id), document.createTextNode(s.name));
+    b.addEventListener("click", () => {
+      currentStore = s.id;
+      try { localStorage.setItem("store", currentStore); } catch (e) {}
+      renderStores();
+    });
+    pick.append(b);
+  }
+}
+
+function toggleStore(id) {
+  if (ACTIVE.has(id)) { if (ACTIVE.size === 1) return; ACTIVE.delete(id); } else ACTIVE.add(id);
+  try { localStorage.setItem("compare", JSON.stringify([...ACTIVE])); } catch (e) {}
+  if (!ACTIVE.has(currentStore)) currentStore = active()[0].id;
+  renderCompare(); renderCols(); renderPick();
+  buildProducts(); renderProducts();
+  if (!document.getElementById("view-stores").hidden) renderStores();
+  setTimeout(guardarFotos, 1500);
+}
+
 async function load() {
   try {
     const res = await fetch("prices.json", { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const data = await res.json();
-    PRODUCTS = Object.entries(data.products || {})
-      .map(([id, p]) => analyse(id, p))
-      .sort((x, y) => x.name.localeCompare(y.name, "es"));
+    RAW = Object.entries(data.products || {});
+    buildProducts();
     if (data.updated) {
       const d = new Date(data.updated);
       document.getElementById("updated").textContent = "Precios del " +
@@ -445,11 +515,7 @@ async function load() {
 
 document.getElementById("q").addEventListener("input", renderProducts);
 document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
-document.querySelectorAll(".pick button").forEach(b => b.addEventListener("click", () => {
-  currentStore = b.dataset.store;
-  try { localStorage.setItem("store", currentStore); } catch (e) {}
-  renderStores();
-}));
+renderCompare(); renderCols(); renderPick();
 load();
 
 // Modo sin conexión

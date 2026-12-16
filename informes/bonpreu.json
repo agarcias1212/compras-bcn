@@ -200,60 +200,12 @@
     "candidatos": []
   },
   "infusion-manzana-canela": {
-    "modo": "busqueda",
-    "query": "infusio poma canyella",
-    "candidatos": [
-      {
-        "product_id": "69420",
-        "name": "ALMA HOME Infusió rooibos amb canyella i menta ecològica",
-        "packaging": null,
-        "price": 4.69,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/69420",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/5d874dfe-9de0-4ad8-9cae-c8745b74d74a/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "poleo-menta": {
-    "modo": "busqueda",
-    "query": "poliol menta",
-    "candidatos": [
-      {
-        "product_id": "87717",
-        "name": "BONPREU Menta poliol",
-        "packaging": null,
-        "price": 0.75,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87717",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1d39acb8-64c1-48fa-b6ba-f641f81beb3d/150x150.webp"
-      },
-      {
-        "product_id": "62068",
-        "name": "HORNIMANS Menta poliol",
-        "packaging": null,
-        "price": 2.25,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/62068",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/7beead99-e4fb-4e79-9dcd-d230760ba06c/150x150.webp"
-      },
-      {
-        "product_id": "87717",
-        "name": "BONPREU Menta poliol",
-        "packaging": "20 per paquet",
-        "price": 0.75,
-        "ref_price": null,
-        "ref_unit": "fop.price.per.each",
-        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/87717",
-        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/1d39acb8-64c1-48fa-b6ba-f641f81beb3d/150x150.webp"
-      }
-    ],
-    "elegido": null,
-    "nuevo_pin": null
+    "modo": "omitido",
+    "candidatos": []
   },
   "tila": {
     "modo": "omitido",
@@ -620,6 +572,208 @@
     "candidatos": []
   },
   "toallitas-bano": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "cola-zero": {
+    "modo": "busqueda",
+    "query": "refresc cola zero -llauna",
+    "candidatos": [
+      {
+        "product_id": "54970",
+        "name": "PEPSI Refresc de cola Zero sense sucre en ampolla",
+        "packaging": null,
+        "price": 1.0,
+        "ref_price": 1.0,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/54970",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/bb57d890-a8b9-46ff-aa39-1c1ab5583dcb/150x150.webp"
+      },
+      {
+        "product_id": "02900",
+        "name": "COCA-COLA Refresc de cola Zero sucre Zero cafeïna en ampolla",
+        "packaging": null,
+        "price": 4.18,
+        "ref_price": 1.05,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/02900",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/32c609ee-3cba-41f9-96e6-f78d31ae862b/150x150.webp"
+      },
+      {
+        "product_id": "02007",
+        "name": "COCA-COLA Refresc de cola zero sucre en ampolla",
+        "packaging": null,
+        "price": 4.18,
+        "ref_price": 1.05,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/02007",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/4dd2731e-3487-4373-9041-1b580720094d/150x150.webp"
+      },
+      {
+        "product_id": "02116",
+        "name": "PEPSI MAX Refresc de cola Zero sense sucre en ampolla",
+        "packaging": null,
+        "price": 1.85,
+        "ref_price": 1.06,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/02116",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/9a43797d-9480-42ad-b07f-78a42e63eb6a/150x150.webp"
+      },
+      {
+        "product_id": "58519",
+        "name": "PEPSI Refresc de cola Llima Zero sense sucre",
+        "packaging": null,
+        "price": 1.85,
+        "ref_price": 1.06,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/58519",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/29a307b0-a2c6-4ef6-8f03-d7ce9e27aa78/150x150.webp"
+      }
+    ],
+    "elegido": "54970",
+    "nuevo_pin": "54970"
+  },
+  "refresco-limon-zero-lata": {
+    "modo": "busqueda",
+    "query": "refresc llimona zero llauna",
+    "candidatos": [
+      {
+        "product_id": "03341",
+        "name": "SEVEN UP Refresc de llima i llimona zero sucre en llauna",
+        "packaging": null,
+        "price": 0.65,
+        "ref_price": 1.97,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/03341",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/505711ec-b629-406b-a382-549fecbda3c3/150x150.webp"
+      },
+      {
+        "product_id": "02945",
+        "name": "FANTA Refresc de llimona zero sucre en llauna",
+        "packaging": null,
+        "price": 0.85,
+        "ref_price": 2.58,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/02945",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/d85c0fcb-a42c-4a26-becf-38f23983023b/150x150.webp"
+      },
+      {
+        "product_id": "54631",
+        "name": "SCHWEPPES Refresc de llimona zero 33 cl en llauna",
+        "packaging": null,
+        "price": 0.97,
+        "ref_price": 2.94,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/54631",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/c975d0a9-d511-48f2-86b7-d742c0f189ce/150x150.webp"
+      },
+      {
+        "product_id": "78721",
+        "name": "AQUARIUS Refresc sabor llimona zero sucre en llauna",
+        "packaging": null,
+        "price": 1.05,
+        "ref_price": 3.18,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/78721",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/aaacfddb-3eea-4c77-a2f1-f88a19f70137/150x150.webp"
+      },
+      {
+        "product_id": "68245",
+        "name": "AQUARIUS ORIG Refresc sabor llimona zero sucre 24x33 cl en llauna",
+        "packaging": null,
+        "price": 25.2,
+        "ref_price": 3.18,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/68245",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/ce8d8e84-2cfa-42ca-b585-23a3b7355c26/150x150.webp"
+      }
+    ],
+    "elegido": "03341",
+    "nuevo_pin": "03341"
+  },
+  "cerveza": {
+    "modo": "busqueda",
+    "query": "cervesa -sense -radler -llimona -negra",
+    "candidatos": [
+      {
+        "product_id": "54773",
+        "name": "SKOL Cervesa 12 x 33 cl en llauna",
+        "packaging": null,
+        "price": 4.86,
+        "ref_price": 1.23,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/54773",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/e4affd4b-7e56-4861-a3c6-eb8e5d11e4a7/150x150.webp"
+      },
+      {
+        "product_id": "80278",
+        "name": "SAN MIGUEL Cervesa especial 12 x 33 cl en llauna",
+        "packaging": null,
+        "price": 5.4,
+        "ref_price": 1.36,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/80278",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/513f06c6-0c5a-44d7-93cc-8d5838545f64/150x150.webp"
+      },
+      {
+        "product_id": "26247",
+        "name": "SAN MIGUEL Cervesa especial 12 x 25 cl en ampolla",
+        "packaging": null,
+        "price": 4.99,
+        "ref_price": 1.66,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/26247",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/2039551b-ffd5-4d9e-9dfd-76ea232ff8d2/150x150.webp"
+      },
+      {
+        "product_id": "66930",
+        "name": "MORITZ 7 Cervesa 100% malta 24x33 cl en llauna",
+        "packaging": null,
+        "price": 13.57,
+        "ref_price": 1.71,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/66930",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/040c2d5e-26ef-4e35-ad3d-b9a9641bba30/150x150.webp"
+      },
+      {
+        "product_id": "66806",
+        "name": "MORITZ Cervesa 24x33 cl en llauna",
+        "packaging": null,
+        "price": 14.66,
+        "ref_price": 1.85,
+        "ref_unit": "L",
+        "url": "https://www.compraonline.bonpreuesclat.cat/products/x/66806",
+        "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/9d5d8412-44ad-463a-9d45-dcee545fe976/150x150.webp"
+      }
+    ],
+    "elegido": "54773",
+    "nuevo_pin": "54773"
+  },
+  "desodorante-dove-spray": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "chicles-menta": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "chicles-fresa": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "quinoa": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "tortillas-mexicanas": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "papel-higienico-humedo": {
+    "modo": "omitido",
+    "candidatos": []
+  },
+  "trenza-nueces": {
     "modo": "omitido",
     "candidatos": []
   }

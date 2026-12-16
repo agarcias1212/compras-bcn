@@ -919,16 +919,6 @@
         "image_url": "https://www.capraboacasa.com/images/25946732.jpg"
       },
       {
-        "product_id": "14708085",
-        "name": "Alubia negrita LUENGO, paquete 500 g",
-        "packaging": null,
-        "price": 1.69,
-        "ref_price": 3.38,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/14708085-p/",
-        "image_url": "https://www.capraboacasa.com/images/14708085.jpg"
-      },
-      {
         "product_id": "20065355",
         "name": "Alubia blanca riñón I.G.P. Bañeza EROSKI SELEQTIA, caja 500 g",
         "packaging": null,
@@ -937,25 +927,24 @@
         "ref_unit": "kg",
         "url": "https://www.capraboacasa.com/es/productdetail/20065355-p/",
         "image_url": "https://www.capraboacasa.com/images/20065355.jpg"
+      },
+      {
+        "product_id": "14708085",
+        "name": "Alubia negrita LUENGO, paquete 500 g",
+        "packaging": null,
+        "price": 1.69,
+        "ref_price": 3.38,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/14708085-p/",
+        "image_url": "https://www.capraboacasa.com/images/14708085.jpg"
       }
     ],
     "elegido": null,
     "nuevo_pin": null
   },
   "alubia-pinta": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "26016709",
-        "name": "Alubia pinta EROSKI, paquete 500 g",
-        "packaging": null,
-        "price": 1.15,
-        "ref_price": 2.3,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/26016709-p/",
-        "image_url": "https://www.capraboacasa.com/images/26016709.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "alubia-negra": {
     "modo": "fijado",
@@ -1111,19 +1100,8 @@
     ]
   },
   "uva": {
-    "modo": "fijado",
-    "candidatos": [
-      {
-        "product_id": "12523650",
-        "name": "Uva blanca, al peso, compra mínima 500 g",
-        "packaging": null,
-        "price": 1.93,
-        "ref_price": 3.86,
-        "ref_unit": "kg",
-        "url": "https://www.capraboacasa.com/es/productdetail/12523650-p/",
-        "image_url": "https://www.capraboacasa.com/images/12523650.jpg"
-      }
-    ]
+    "modo": "omitido",
+    "candidatos": []
   },
   "mandarina": {
     "modo": "fijado",
@@ -2240,6 +2218,118 @@
     ]
   },
   "toallitas-bano": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "cola-zero": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "refresco-limon-zero-lata": {
+    "modo": "busqueda",
+    "query": "2060211-bebidas/2060219-refrescos/2060223-limon-con-gas: refresco limon zero lata",
+    "candidatos": [
+      {
+        "product_id": "10840528",
+        "name": "Refresco de limón FANTA Zero, lata 33 cl",
+        "packaging": null,
+        "price": 0.73,
+        "ref_price": 2.21,
+        "ref_unit": "L",
+        "url": "https://www.capraboacasa.com/es/productdetail/10840528-p/",
+        "image_url": "https://www.capraboacasa.com/images/10840528.jpg"
+      },
+      {
+        "product_id": "23399959",
+        "name": "Refresco de limón sin azúcar SCHWEPPES ZERO, lata 33 cl",
+        "packaging": null,
+        "price": 1.03,
+        "ref_price": 3.12,
+        "ref_unit": "L",
+        "url": "https://www.capraboacasa.com/es/productdetail/23399959-p/",
+        "image_url": "https://www.capraboacasa.com/images/23399959.jpg"
+      }
+    ],
+    "elegido": "10840528",
+    "nuevo_pin": "10840528"
+  },
+  "cerveza": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "desodorante-dove-spray": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chicles-menta": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chicles-fresa": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "quinoa": {
+    "modo": "busqueda",
+    "query": "2059806-alimentacion/5000365-productos-de-dietetica/5000387-superalimentos | 2059806-alimentacion/5000364-productos-ecologicos/5000370-arroces-semillas-y-legumbres-eco: quinoa -cocida",
+    "candidatos": [
+      {
+        "product_id": "23157589",
+        "name": "Quinoa real EROSKI BIO, bolsa 500 g",
+        "packaging": null,
+        "price": 3.65,
+        "ref_price": 7.3,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/23157589-p/",
+        "image_url": "https://www.capraboacasa.com/images/23157589.jpg"
+      },
+      {
+        "product_id": "16074585",
+        "name": "Quinoa real en grano VERITAS, bolsa 500 g",
+        "packaging": null,
+        "price": 3.79,
+        "ref_price": 7.58,
+        "ref_unit": "kg",
+        "url": "https://www.capraboacasa.com/es/productdetail/16074585-p/",
+        "image_url": "https://www.capraboacasa.com/images/16074585.jpg"
+      }
+    ],
+    "elegido": "23157589",
+    "nuevo_pin": "23157589"
+  },
+  "tortillas-mexicanas": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "papel-higienico-humedo": {
+    "modo": "busqueda",
+    "query": "2060538-limpieza/2060592-papel-higienico-y-panuelos/2060593-papel-higienico: papel higienico humedo",
+    "candidatos": [
+      {
+        "product_id": "27098300",
+        "name": "Papel higiénico húmedo junior bio EROSKI, paquete 100 uds",
+        "packaging": null,
+        "price": 1.55,
+        "ref_price": 0.015,
+        "ref_unit": "ud",
+        "url": "https://www.capraboacasa.com/es/productdetail/27098300-p/",
+        "image_url": "https://www.capraboacasa.com/images/27098300.jpg"
+      },
+      {
+        "product_id": "10506723",
+        "name": "Papel higiénico húmedo junior SCOTTEX, paquete 76 uds.",
+        "packaging": null,
+        "price": 3.29,
+        "ref_price": 0.043,
+        "ref_unit": "ud",
+        "url": "https://www.capraboacasa.com/es/productdetail/10506723-p/",
+        "image_url": "https://www.capraboacasa.com/images/10506723.jpg"
+      }
+    ],
+    "elegido": "27098300",
+    "nuevo_pin": "27098300"
+  },
+  "trenza-nueces": {
     "modo": "sin_consulta",
     "candidatos": []
   }

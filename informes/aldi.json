@@ -982,15 +982,6 @@
         "ref_price": 4.6,
         "ref_unit": "kg",
         "url": "https://www.aldi.es/producto/tiras-de-maiz-frito-sabor-barbacoa-601797000.html"
-      },
-      {
-        "product_id": "601178900",
-        "name": "Tiras fritas de maíz sabor barbacoa XXL",
-        "packaging": "300 g unidad",
-        "price": 1.29,
-        "ref_price": 4.3,
-        "ref_unit": "kg",
-        "url": "https://www.aldi.es/producto/tiras-fritas-de-maiz-sabor-barbacoa-xxl-601178900.html"
       }
     ],
     "elegido": null,
@@ -1722,15 +1713,6 @@
         "ref_price": 0.463,
         "ref_unit": "ud",
         "url": "https://www.aldi.es/producto/bayeta-pequena-de-microfibra-601307100.html"
-      },
-      {
-        "product_id": "601234500",
-        "name": "Bayeta de microfibra XXL",
-        "packaging": "pack de 4 unidades",
-        "price": 2.99,
-        "ref_price": 0.748,
-        "ref_unit": "ud",
-        "url": "https://www.aldi.es/producto/bayeta-de-microfibra-xxl-601234500.html"
       }
     ],
     "elegido": null,
@@ -2007,8 +1989,7 @@
     ]
   },
   "aceite-oliva-suave": {
-    "modo": "busqueda",
-    "query": "despensa/aceites-y-vinagres: aceite oliva -virgen -orujo",
+    "modo": "fijado",
     "candidatos": [
       {
         "product_id": "110500",
@@ -2018,28 +1999,8 @@
         "ref_price": 3.49,
         "ref_unit": "L",
         "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-110500.html"
-      },
-      {
-        "product_id": "111000",
-        "name": "Aceite de oliva intenso",
-        "packaging": "1 l unidad",
-        "price": 3.69,
-        "ref_price": 3.69,
-        "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-intenso-111000.html"
-      },
-      {
-        "product_id": "602030900",
-        "name": "Aceite de oliva suave",
-        "packaging": "1 l unidad",
-        "price": 6.55,
-        "ref_price": 6.55,
-        "ref_unit": "L",
-        "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-602030900.html"
       }
-    ],
-    "elegido": "110500",
-    "nuevo_pin": "despensa/aceites-y-vinagres/110500"
+    ]
   },
   "curcuma": {
     "modo": "fijado",
@@ -2574,5 +2535,83 @@
   "toallitas-bano": {
     "modo": "sin_consulta",
     "candidatos": []
+  },
+  "cola-zero": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "refresco-limon-zero-lata": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "cerveza": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "desodorante-dove-spray": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chicles-menta": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "chicles-fresa": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "quinoa": {
+    "modo": "busqueda",
+    "query": "despensa/legumbres-y-cereales: quinoa -cocida",
+    "candidatos": [
+      {
+        "product_id": "601218700",
+        "name": "Quinoa blanca",
+        "packaging": "400 g unidad",
+        "price": 2.07,
+        "ref_price": 5.18,
+        "ref_unit": "kg",
+        "url": "https://www.aldi.es/producto/quinoa-blanca-601218700.html"
+      }
+    ],
+    "elegido": "601218700",
+    "nuevo_pin": "despensa/legumbres-y-cereales/601218700"
+  },
+  "tortillas-mexicanas": {
+    "modo": "sin_consulta",
+    "candidatos": []
+  },
+  "papel-higienico-humedo": {
+    "modo": "busqueda",
+    "query": "limpieza-y-hogar/papel-higienico-y-celulosa: papel higienico humedo",
+    "candidatos": [
+      {
+        "product_id": "601299702",
+        "name": "Papel higiénico húmedo sensitive",
+        "packaging": "pack de 80 unidades",
+        "price": 1.19,
+        "ref_price": 0.015,
+        "ref_unit": "ud",
+        "url": "https://www.aldi.es/producto/papel-higienico-humedo-sensitive-601299702.html"
+      },
+      {
+        "product_id": "601299701",
+        "name": "Papel higiénico húmedo aloe vera",
+        "packaging": "pack de 80 unidades",
+        "price": 1.19,
+        "ref_price": 0.015,
+        "ref_unit": "ud",
+        "url": "https://www.aldi.es/producto/papel-higienico-humedo-aloe-vera-601299701.html"
+      }
+    ],
+    "elegido": "601299702",
+    "nuevo_pin": "limpieza-y-hogar/papel-higienico-y-celulosa/601299702"
+  },
+  "trenza-nueces": {
+    "modo": "busqueda",
+    "query": "panaderia-y-bolleria/bolleria-envasada: trenza nueces",
+    "candidatos": [],
+    "elegido": null,
+    "nuevo_pin": null
   }
 }

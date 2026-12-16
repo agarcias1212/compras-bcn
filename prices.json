@@ -12,7 +12,7 @@
           "ref_price": 0.96,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/10380/leche-entera-hacendado-brick",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/10380.webp"
         },
         "bonpreu": {
@@ -34,7 +34,7 @@
           "ref_price": 0.96,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/leche-entera-80000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/80000.webp"
         },
         "dia": {
@@ -56,7 +56,7 @@
           "ref_price": 0.96,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/leche-entera-brik/7080596",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5931.jpg"
         },
         "caprabo": {
@@ -68,7 +68,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/26084350-p/",
           "image_url": "https://www.capraboacasa.com/images/26084350.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26084350.jpg"
         }
       }
@@ -85,7 +85,7 @@
           "ref_price": 3.05,
           "ref_unit": "docena",
           "url": "https://tienda.mercadona.es/product/31504/huevos-grandes-l-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/31504.webp"
         },
         "bonpreu": {
@@ -119,7 +119,7 @@
           "ref_price": 3.05,
           "ref_unit": "docena",
           "url": "https://tienda.consum.es/es/p/huevos-l-grandes-docena/7098395",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6103.jpg"
         },
         "caprabo": {
@@ -131,7 +131,7 @@
           "ref_unit": "docena",
           "url": "https://www.capraboacasa.com/es/productdetail/19550037-p/",
           "image_url": "https://www.capraboacasa.com/images/19550037.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19550037.jpg"
         }
       }
@@ -148,7 +148,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5044/arroz-redondo-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5044.webp"
         },
         "bonpreu": {
@@ -169,7 +169,7 @@
           "ref_price": 1.09,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/arroz-redondo-768700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/768700.png"
         },
         "dia": {
@@ -191,7 +191,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/arroz-redondo-extra-origen-espana/7022762",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5458.jpg"
         },
         "caprabo": {
@@ -203,7 +203,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/302489-p/",
           "image_url": "https://www.capraboacasa.com/images/302489.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/302489.jpg"
         }
       }
@@ -220,7 +220,7 @@
           "ref_price": 0.85,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/19897/azucar-blanco-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/19897.webp"
         },
         "bonpreu": {
@@ -253,7 +253,7 @@
           "ref_price": 0.85,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/azucar-blanco-paquete/2453884",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5245.jpg"
         },
         "caprabo": {
@@ -265,7 +265,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26913889-p/",
           "image_url": "https://www.capraboacasa.com/images/26913889.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26913889.jpg"
         }
       }
@@ -282,7 +282,7 @@
           "ref_price": 0.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/19732/sal-yodada-fina-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/19732.webp"
         },
         "bonpreu": {
@@ -305,7 +305,7 @@
           "ref_price": 0.47,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/sal-marina-fina-yodada-250600.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/250600.webp"
         },
         "dia": {
@@ -326,7 +326,7 @@
           "ref_price": 0.5,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/sal-yodada-bolsa/7080740",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5936.jpg"
         },
         "caprabo": {
@@ -338,7 +338,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/379198-p/",
           "image_url": "https://www.capraboacasa.com/images/379198.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/379198.jpg"
         }
       }
@@ -355,7 +355,7 @@
           "ref_price": 10.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3454/preparado-carne-picada-vacuno-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3454.webp"
         },
         "bonpreu": {
@@ -388,7 +388,7 @@
           "ref_price": 10.98,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/preparado-picada-de-vacuno/922823",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5165.jpg"
         },
         "caprabo": {
@@ -400,7 +400,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26536045-p/",
           "image_url": "https://www.capraboacasa.com/images/26536045.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26536045.jpg"
         }
       }
@@ -417,7 +417,7 @@
           "ref_price": 6.1,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/30006/pechugas-pollo-enteras-congeladas-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/30006.webp"
         },
         "bonpreu": {
@@ -450,7 +450,7 @@
           "ref_price": 6.95,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pechuga-de-pollo/140814",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4729.jpg"
         },
         "caprabo": {
@@ -462,7 +462,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/19230572-p/",
           "image_url": "https://www.capraboacasa.com/images/19230572.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19230572.jpg"
         }
       }
@@ -479,7 +479,7 @@
           "ref_price": 4.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/4590/lomo-cerdo-trozo-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4590.webp"
         },
         "bonpreu": {
@@ -500,7 +500,7 @@
           "ref_price": 4.79,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/cabeza-de-lomo-de-cerdo-951400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/951400.webp"
         },
         "dia": {
@@ -522,7 +522,7 @@
           "ref_price": 6.3,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/cabeza-lomo-de-cerdo/3347531",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/8265.jpg"
         },
         "caprabo": {
@@ -534,7 +534,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/6833388-p/",
           "image_url": "https://www.capraboacasa.com/images/6833388.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/6833388.jpg"
         }
       }
@@ -551,7 +551,7 @@
           "ref_price": 1.03,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/10699/leche-entera-sin-lactosa-hacendado-brick",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/10699.webp"
         },
         "aldi": {
@@ -562,7 +562,7 @@
           "ref_price": 1.03,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/leche-entera-sin-lactosa-872200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/872200.webp"
         },
         "bonpreu": {
@@ -594,7 +594,7 @@
           "ref_price": 1.03,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/leche-sin-lactosa-entera-brik/7260409",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/15435.jpg"
         },
         "caprabo": {
@@ -606,7 +606,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/18843334-p/",
           "image_url": "https://www.capraboacasa.com/images/18843334.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/18843334.jpg"
         }
       }
@@ -623,7 +623,7 @@
           "ref_price": 6.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/22245/patatas-fritas-clasicas-hacendado-pack-2",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/22245.webp"
         },
         "aldi": {
@@ -634,7 +634,7 @@
           "ref_price": 6.0,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/patatas-fritas-al-perol-61700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/61700.webp"
         },
         "bonpreu": {
@@ -666,7 +666,7 @@
           "ref_price": 6.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/patatas-fritas-lisas-bolsa-papel/7056406",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5719.jpg"
         },
         "caprabo": {
@@ -678,7 +678,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/10874733-p/",
           "image_url": "https://www.capraboacasa.com/images/10874733.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/10874733.jpg"
         }
       }
@@ -695,7 +695,7 @@
           "ref_price": 1.38,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/10050/batido-chocolate-hacendado-pack-6",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/10050.webp"
         },
         "aldi": {
@@ -706,7 +706,7 @@
           "ref_price": 1.29,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/batido-de-chocolate-601202000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601202000.webp"
         },
         "bonpreu": {
@@ -738,7 +738,7 @@
           "ref_price": 1.29,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/batido-de-chocolate-minibrik-pack-de-6/7103208",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6152.jpg"
         },
         "caprabo": {
@@ -750,7 +750,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/23183304-p/",
           "image_url": "https://www.capraboacasa.com/images/23183304.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23183304.jpg"
         }
       }
@@ -767,7 +767,7 @@
           "ref_price": 11.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/18018/atun-claro-natural-hacendado",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/18018.webp"
         },
         "aldi": null,
@@ -800,7 +800,7 @@
           "ref_price": 12.5,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/atun-claro-natural-pack-de-6/7358620",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25073.jpg"
         },
         "caprabo": {
@@ -812,7 +812,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/21789656-p/",
           "image_url": "https://www.capraboacasa.com/images/21789656.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/21789656.jpg"
         }
       }
@@ -829,7 +829,7 @@
           "ref_price": 28.45,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34173/nuez-moscada-molida-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34173.webp"
         },
         "aldi": {
@@ -840,7 +840,7 @@
           "ref_price": 25.0,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/nuez-moscada-601613500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601613500.webp"
         },
         "bonpreu": {
@@ -874,7 +874,7 @@
           "ref_price": 28.33,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/nuez-moscada-molida/7435923",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35877.jpg"
         },
         "caprabo": {
@@ -886,7 +886,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/308981-p/",
           "image_url": "https://www.capraboacasa.com/images/308981.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/308981.jpg"
         }
       }
@@ -903,7 +903,7 @@
           "ref_price": 3.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/20846/margarina-hacendado-tarrina",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/20846.webp"
         },
         "aldi": {
@@ -914,7 +914,7 @@
           "ref_price": 2.9,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/margarina-de-girasol-113000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/113000.webp"
         },
         "bonpreu": {
@@ -948,7 +948,7 @@
           "ref_price": 3.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/margarina-vegetal-tarrina/7333065",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/22664.jpg"
         },
         "caprabo": {
@@ -960,7 +960,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/22516678-p/",
           "image_url": "https://www.capraboacasa.com/images/22516678.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/22516678.jpg"
         }
       }
@@ -977,7 +977,7 @@
           "ref_price": 4.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/80895/tortilla-patata-cebolla-hacendado-con-aceite-oliva-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/80895.webp"
         },
         "aldi": {
@@ -988,7 +988,7 @@
           "ref_price": 4.98,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/tortilla-de-patata-con-calabacin-y-cebolla-caramelizada-601832200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601832200.webp"
         },
         "bonpreu": {
@@ -1022,7 +1022,7 @@
           "ref_price": 4.5,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/tortilla-de-patata-fresca-sin-cebolla/7342579",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/22986.jpg"
         },
         "caprabo": {
@@ -1034,7 +1034,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27019272-p/",
           "image_url": "https://www.capraboacasa.com/images/27019272.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27019272.jpg"
         }
       }
@@ -1051,7 +1051,7 @@
           "ref_price": 1.72,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/4041/aceite-girasol-refinado-02o-hacendado-garrafa",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4041.webp"
         },
         "aldi": {
@@ -1062,7 +1062,7 @@
           "ref_price": 1.84,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/aceite-de-girasol-111500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/111500.webp"
         },
         "bonpreu": {
@@ -1096,7 +1096,7 @@
           "ref_price": 1.72,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/aceite-de-girasol-botella/7285179",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/15767.jpg"
         },
         "caprabo": {
@@ -1108,7 +1108,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/322859-p/",
           "image_url": "https://www.capraboacasa.com/images/322859.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/322859.jpg"
         }
       }
@@ -1125,7 +1125,7 @@
           "ref_price": 4.6,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/26496/vinagre-balsamico-modena-hacendado-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/26496.webp"
         },
         "aldi": {
@@ -1136,7 +1136,7 @@
           "ref_price": 4.3,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/vinagre-balsamico-de-modena-136400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/136400.webp"
         },
         "bonpreu": {
@@ -1170,7 +1170,7 @@
           "ref_price": 5.0,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/vinagre-balsamico-de-modena/7050680",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5685.jpg"
         },
         "caprabo": {
@@ -1182,7 +1182,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/26204784-p/",
           "image_url": "https://www.capraboacasa.com/images/26204784.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26204784.jpg"
         }
       }
@@ -1199,7 +1199,7 @@
           "ref_price": 5.0,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/4903/limon-exprimido-hacendado-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4903.webp"
         },
         "aldi": {
@@ -1210,7 +1210,7 @@
           "ref_price": 4.75,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/zumo-de-limon-concentrado-601494603.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601494603.webp"
         },
         "bonpreu": {
@@ -1234,7 +1234,7 @@
           "ref_price": 4.82,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/zumo-de-limon-exprimido/7098718",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6108.jpg"
         },
         "caprabo": {
@@ -1246,7 +1246,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/23627474-p/",
           "image_url": "https://www.capraboacasa.com/images/23627474.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23627474.jpg"
         }
       }
@@ -1263,7 +1263,7 @@
           "ref_price": 0.006,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/49544/servilleta-papel-bosque-verde-1-capa-30-x-30-cm-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/49544.webp"
         },
         "aldi": {
@@ -1274,7 +1274,7 @@
           "ref_price": 0.005,
           "ref_unit": "ud",
           "url": "https://www.aldi.es/producto/servilletas-336300.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/336300.png"
         },
         "bonpreu": {
@@ -1308,7 +1308,7 @@
           "ref_price": 0.006,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/servilleta-1-capa-blanca-30x30-200unidad/7177681",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6802.jpg"
         },
         "caprabo": {
@@ -1320,7 +1320,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/8336265-p/",
           "image_url": "https://www.capraboacasa.com/images/8336265.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/8336265.jpg"
         }
       }
@@ -1337,7 +1337,7 @@
           "ref_price": 3.6,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17927/bebida-kefir-lima-limon-suave-hacendado-0-mg-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17927.webp"
         },
         "aldi": {
@@ -1348,7 +1348,7 @@
           "ref_price": 6.76,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/kefir-de-cabra-natural-882601.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/882601.webp"
         },
         "bonpreu": {
@@ -1382,7 +1382,7 @@
           "ref_price": 4.38,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/kefir-natural-sin-lactosa/7465941",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/44432.jpg"
         },
         "caprabo": {
@@ -1394,7 +1394,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23633118-p/",
           "image_url": "https://www.capraboacasa.com/images/23633118.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23633118.jpg"
         }
       }
@@ -1411,7 +1411,7 @@
           "ref_price": 1.55,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5020/arroz-vaporizado-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5020.webp"
         },
         "aldi": {
@@ -1422,7 +1422,7 @@
           "ref_price": 1.39,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/arroz-vaporizado-246500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/246500.png"
         },
         "bonpreu": {
@@ -1456,7 +1456,7 @@
           "ref_price": 1.55,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/arroz-vaporizado/7022726",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/8731.jpg"
         },
         "caprabo": {
@@ -1468,7 +1468,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/4374153-p/",
           "image_url": "https://www.capraboacasa.com/images/4374153.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/4374153.jpg"
         }
       }
@@ -1485,7 +1485,7 @@
           "ref_price": 2.45,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5124/alubia-blanca-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5124.webp"
         },
         "aldi": null,
@@ -1520,7 +1520,7 @@
           "ref_price": 2.45,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/alubia-blanca-paquete/7316755",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/19630.jpg"
         },
         "caprabo": {
@@ -1532,7 +1532,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25946732-p/",
           "image_url": "https://www.capraboacasa.com/images/25946732.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25946732.jpg"
         }
       }
@@ -1549,7 +1549,7 @@
           "ref_price": 1.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/15660/yogur-liquido-desnatado-pina-coco-hacendado-0-mg-0-sin-azucares-anadidos-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/15660.webp"
         },
         "aldi": {
@@ -1560,7 +1560,7 @@
           "ref_price": 1.29,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/yogur-liquido-de-coco-y-pina-10702.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/10702.webp"
         },
         "bonpreu": {
@@ -1594,7 +1594,7 @@
           "ref_price": 1.33,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/yogur-liquido-con-frutas-del-bosque/7394851",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/29541.jpg"
         },
         "caprabo": {
@@ -1606,7 +1606,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/21812557-p/",
           "image_url": "https://www.capraboacasa.com/images/21812557.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/21812557.jpg"
         }
       }
@@ -1623,7 +1623,7 @@
           "ref_price": 6.25,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17228/mostaza-dijon-hacendado-tarro",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17228.webp"
         },
         "aldi": null,
@@ -1656,7 +1656,7 @@
           "ref_price": 17.16,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/mostaza-dijon-originale-frasco/382226",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4963.jpg"
         },
         "caprabo": {
@@ -1668,7 +1668,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/382226-p/",
           "image_url": "https://www.capraboacasa.com/images/382226.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/382226.jpg"
         }
       }
@@ -1685,7 +1685,7 @@
           "ref_price": 32.66,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34149/jengibre-molido-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34149.webp"
         },
         "aldi": {
@@ -1696,7 +1696,7 @@
           "ref_price": 28.57,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/jengibre-601613200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601613200.webp"
         },
         "bonpreu": {
@@ -1730,7 +1730,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221647-p/",
           "image_url": "https://www.capraboacasa.com/images/27221647.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221647.jpg"
         }
       }
@@ -1747,7 +1747,7 @@
           "ref_price": 19.23,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34177/canela-molida-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34177.webp"
         },
         "aldi": {
@@ -1758,7 +1758,7 @@
           "ref_price": 17.25,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/canela-molida-125700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/125700.webp"
         },
         "bonpreu": {
@@ -1790,7 +1790,7 @@
           "ref_price": 19.8,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/canela-molida/7435845",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35871.jpg"
         },
         "caprabo": {
@@ -1802,7 +1802,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221456-p/",
           "image_url": "https://www.capraboacasa.com/images/27221456.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221456.jpg"
         }
       }
@@ -1819,7 +1819,7 @@
           "ref_price": 8.75,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/50619/queso-brie-marcillat-vaca-plaisir-roy-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/50619.webp"
         },
         "aldi": {
@@ -1830,7 +1830,7 @@
           "ref_price": 8.45,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/queso-brie-740400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/740400.webp"
         },
         "bonpreu": {
@@ -1862,7 +1862,7 @@
           "ref_price": 8.75,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/queso-brie-punta/7197051",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7112.jpg"
         },
         "caprabo": {
@@ -1874,7 +1874,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/6818090-p/",
           "image_url": "https://www.capraboacasa.com/images/6818090.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/6818090.jpg"
         }
       }
@@ -1891,7 +1891,7 @@
           "ref_price": 2.77,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/15599/leche-evaporada-hacendado-pack-3",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/15599.webp"
         },
         "aldi": {
@@ -1902,7 +1902,7 @@
           "ref_price": 2.71,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/leche-evaporada-828100.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/828100.webp"
         },
         "bonpreu": {
@@ -1934,7 +1934,7 @@
           "ref_price": 4.86,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/leche-evaporada-brik/7184497",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6915.jpg"
         },
         "caprabo": {
@@ -1946,7 +1946,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27682723-p/",
           "image_url": "https://www.capraboacasa.com/images/27682723.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27682723.jpg"
         }
       }
@@ -1964,7 +1964,7 @@
           "ref_price": 1.46,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/patata-especial-para-freir-990900.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/990900.png"
         },
         "bonpreu": {
@@ -1996,7 +1996,7 @@
           "ref_price": 1.06,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/patata-todo-uso-culinario/7194165",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10194.jpg"
         },
         "caprabo": {
@@ -2008,7 +2008,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/7114903-p/",
           "image_url": "https://www.capraboacasa.com/images/7114903.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/7114903.jpg"
         }
       }
@@ -2025,7 +2025,7 @@
           "ref_price": 0.059,
           "ref_unit": "lavado",
           "url": "https://tienda.mercadona.es/product/18795/detergente-ropa-jabon-natural-marsella-bosque-verde-liquido-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/18795.webp"
         },
         "aldi": null,
@@ -2058,7 +2058,7 @@
           "ref_price": 0.07,
           "ref_unit": "lavado",
           "url": "https://tienda.consum.es/es/p/detergente-liquido-marsella/7468317",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/45813.jpg"
         },
         "caprabo": {
@@ -2070,7 +2070,7 @@
           "ref_unit": "lavado",
           "url": "https://www.capraboacasa.com/es/productdetail/26886523-p/",
           "image_url": "https://www.capraboacasa.com/images/26886523.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26886523.jpg"
         }
       }
@@ -2087,7 +2087,7 @@
           "ref_price": 11.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/23406/cafe-soluble-cappuccino-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/23406.webp"
         },
         "aldi": {
@@ -2098,7 +2098,7 @@
           "ref_price": 8.6,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/cafe-soluble-cappuccino-con-cacao-411603.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/411603.webp"
         },
         "bonpreu": null,
@@ -2123,7 +2123,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/7124795-p/",
           "image_url": "https://www.capraboacasa.com/images/7124795.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/7124795.jpg"
         }
       }
@@ -2140,7 +2140,7 @@
           "ref_price": 1.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/52096/salchicha-perro-adulto-delikuit-con-pollo-arroz",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/52096.webp"
         },
         "aldi": {
@@ -2151,7 +2151,7 @@
           "ref_price": 2.54,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/salchichas-frankfurt-800800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/800800.webp"
         },
         "bonpreu": {
@@ -2183,7 +2183,7 @@
           "ref_price": 2.73,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/salchichas-frankfurt-sabor-ahumado/7404408",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/30171.jpg"
         },
         "caprabo": {
@@ -2195,7 +2195,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17779620-p/",
           "image_url": "https://www.capraboacasa.com/images/17779620.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17779620.jpg"
         }
       }
@@ -2212,7 +2212,7 @@
           "ref_price": 41.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34122/clavo-grano-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34122.webp"
         },
         "aldi": null,
@@ -2235,7 +2235,7 @@
           "ref_price": 156.1,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/clavos-enteros-tarro/557314",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10591.jpg"
         },
         "bonpreu": null,
@@ -2248,7 +2248,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221654-p/",
           "image_url": "https://www.capraboacasa.com/images/27221654.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221654.jpg"
         }
       }
@@ -2265,7 +2265,7 @@
           "ref_price": 78.95,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/52880/canela-rama-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/52880.webp"
         },
         "aldi": {
@@ -2276,7 +2276,7 @@
           "ref_price": 57.5,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/canela-en-rama-601612800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601612800.webp"
         },
         "dia": {
@@ -2298,7 +2298,7 @@
           "ref_price": 75.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/canela-en-rama/7435852",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/39333.jpg"
         },
         "bonpreu": {
@@ -2320,7 +2320,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221795-p/",
           "image_url": "https://www.capraboacasa.com/images/27221795.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221795.jpg"
         }
       }
@@ -2337,7 +2337,7 @@
           "ref_price": 19.83,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34120/comino-molido-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34120.webp"
         },
         "aldi": {
@@ -2348,7 +2348,7 @@
           "ref_price": 18.89,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/comino-molido-897000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/897000.webp"
         },
         "dia": {
@@ -2370,7 +2370,7 @@
           "ref_price": 20.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/comino-molido/7435857",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35872.jpg"
         },
         "bonpreu": null,
@@ -2383,7 +2383,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221514-p/",
           "image_url": "https://www.capraboacasa.com/images/27221514.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221514.jpg"
         }
       }
@@ -2400,7 +2400,7 @@
           "ref_price": 18.57,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34171/pimienta-negra-molida-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34171.webp"
         },
         "aldi": {
@@ -2411,7 +2411,7 @@
           "ref_price": 15.0,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/pimienta-negra-molida-870700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/870700.webp"
         },
         "dia": {
@@ -2433,7 +2433,7 @@
           "ref_price": 18.46,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pimienta-negra-molida/7435832",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35918.jpg"
         },
         "bonpreu": {
@@ -2455,7 +2455,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221464-p/",
           "image_url": "https://www.capraboacasa.com/images/27221464.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221464.jpg"
         }
       }
@@ -2472,7 +2472,7 @@
           "ref_price": 22.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34183/pimenton-picante-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34183.webp"
         },
         "aldi": {
@@ -2483,7 +2483,7 @@
           "ref_price": 21.4,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/pimenton-picante-601613400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601613400.webp"
         },
         "dia": {
@@ -2505,7 +2505,7 @@
           "ref_price": 22.41,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pimenton-picante/7435860",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/39334.jpg"
         },
         "bonpreu": {
@@ -2527,7 +2527,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27015098-p/",
           "image_url": "https://www.capraboacasa.com/images/27015098.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27015098.jpg"
         }
       }
@@ -2544,7 +2544,7 @@
           "ref_price": 62.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69690/cilantro-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69690.webp"
         },
         "aldi": null,
@@ -2567,7 +2567,7 @@
           "ref_price": 62.5,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/cilantro-bandeja/7004138",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5398.jpg"
         },
         "bonpreu": {
@@ -2589,7 +2589,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/14198048-p/",
           "image_url": "https://www.capraboacasa.com/images/14198048.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/14198048.jpg"
         }
       }
@@ -2606,7 +2606,7 @@
           "ref_price": 40.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5598/oregano-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5598.webp"
         },
         "aldi": {
@@ -2617,7 +2617,7 @@
           "ref_price": 83.33,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/oregano-601811701.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601811701.webp"
         },
         "dia": {
@@ -2639,7 +2639,7 @@
           "ref_price": 41.7,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/oregano/7435865",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35919.jpg"
         },
         "bonpreu": {
@@ -2661,7 +2661,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221423-p/",
           "image_url": "https://www.capraboacasa.com/images/27221423.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221423.jpg"
         }
       }
@@ -2678,7 +2678,7 @@
           "ref_price": 10.87,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/86656/ajo-granulado-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/86656.webp"
         },
         "aldi": {
@@ -2689,7 +2689,7 @@
           "ref_price": 9.86,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/ajo-en-polvo-118800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/118800.webp"
         },
         "dia": {
@@ -2714,7 +2714,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27221415-p/",
           "image_url": "https://www.capraboacasa.com/images/27221415.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27221415.jpg"
         }
       }
@@ -2731,7 +2731,7 @@
           "ref_price": 38.58,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/14981/romero-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14981.webp"
         },
         "aldi": null,
@@ -2754,7 +2754,7 @@
           "ref_price": 38.6,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/romero/7435886",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35874.jpg"
         },
         "bonpreu": {
@@ -2776,7 +2776,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/309104-p/",
           "image_url": "https://www.capraboacasa.com/images/309104.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/309104.jpg"
         }
       }
@@ -2793,7 +2793,7 @@
           "ref_price": 5.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/15436/miel-flores-hacendado-tarro",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/15436.webp"
         },
         "aldi": {
@@ -2804,7 +2804,7 @@
           "ref_price": 4.89,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/miel-de-flores-600985400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/600985400.webp"
         },
         "dia": {
@@ -2826,7 +2826,7 @@
           "ref_price": 9.9,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/miel-mil-flores-cruda-tarro/7433001",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/33522.jpg"
         },
         "bonpreu": {
@@ -2848,7 +2848,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27073980-p/",
           "image_url": "https://www.capraboacasa.com/images/27073980.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27073980.jpg"
         }
       }
@@ -2868,7 +2868,7 @@
           "ref_price": 19.95,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/aceite-de-sesamo-botella/7420610",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/31832.jpg"
         },
         "bonpreu": {
@@ -2890,7 +2890,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/25272618-p/",
           "image_url": "https://www.capraboacasa.com/images/25272618.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25272618.jpg"
         }
       }
@@ -2907,7 +2907,7 @@
           "ref_price": 4.8,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/17360/salsa-soja-hacendado-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17360.webp"
         },
         "aldi": {
@@ -2918,7 +2918,7 @@
           "ref_price": 4.6,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/salsa-de-soja-481500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/481500.webp"
         },
         "dia": {
@@ -2940,7 +2940,7 @@
           "ref_price": 4.8,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/salsa-soja/7468861",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/45744.jpg"
         },
         "bonpreu": {
@@ -2962,7 +2962,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/19511138-p/",
           "image_url": "https://www.capraboacasa.com/images/19511138.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19511138.jpg"
         }
       }
@@ -2979,7 +2979,7 @@
           "ref_price": 7.4,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69297/ajos-morados-malla",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69297.webp"
         },
         "aldi": null,
@@ -3002,7 +3002,7 @@
           "ref_price": 7.4,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/ajos-secos-malla/2600815",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5251.jpg"
         },
         "bonpreu": {
@@ -3024,7 +3024,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/15380470-p/",
           "image_url": "https://www.capraboacasa.com/images/15380470.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15380470.jpg"
         }
       }
@@ -3041,7 +3041,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/6245/spaghetti-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/6245.webp"
         },
         "aldi": {
@@ -3052,7 +3052,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/spaghetti-793700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/793700.webp"
         },
         "dia": {
@@ -3074,7 +3074,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/spaghetti-paquete/7262488",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/8529.jpg"
         },
         "bonpreu": {
@@ -3096,7 +3096,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/70565-p/",
           "image_url": "https://www.capraboacasa.com/images/70565.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/70565.jpg"
         }
       }
@@ -3113,7 +3113,7 @@
           "ref_price": 1.7,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/13577/fideo-cabello-angel-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/13577.webp"
         },
         "aldi": {
@@ -3124,7 +3124,7 @@
           "ref_price": 1.58,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/fideo-mediano-601230300.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601230300.webp"
         },
         "dia": {
@@ -3146,7 +3146,7 @@
           "ref_price": 1.7,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/fideos-cabellin-paquete/7060598",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5752.jpg"
         },
         "bonpreu": {
@@ -3168,7 +3168,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/349167-p/",
           "image_url": "https://www.capraboacasa.com/images/349167.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/349167.jpg"
         }
       }
@@ -3185,7 +3185,7 @@
           "ref_price": 1.62,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/86341/copos-avena-bruggen-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/86341.webp"
         },
         "aldi": {
@@ -3196,7 +3196,7 @@
           "ref_price": 1.46,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/copos-de-avena-integral-273600.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/273600.webp"
         },
         "dia": {
@@ -3218,7 +3218,7 @@
           "ref_price": 1.78,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/copos-de-avena/7427933",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/33872.jpg"
         },
         "bonpreu": {
@@ -3240,7 +3240,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26747618-p/",
           "image_url": "https://www.capraboacasa.com/images/26747618.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26747618.jpg"
         }
       }
@@ -3257,7 +3257,7 @@
           "ref_price": 1.75,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5330.webp"
         },
         "aldi": {
@@ -3268,7 +3268,7 @@
           "ref_price": 1.45,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/lenteja-500200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/500200.webp"
         },
         "dia": {
@@ -3290,7 +3290,7 @@
           "ref_price": 1.65,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/lenteja-parda-roja/7415029",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/31696.jpg"
         },
         "bonpreu": {
@@ -3312,7 +3312,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25948399-p/",
           "image_url": "https://www.capraboacasa.com/images/25948399.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25948399.jpg"
         }
       }
@@ -3329,7 +3329,7 @@
           "ref_price": 0.033,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/11168/infusion-manzanilla-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/11168.webp"
         },
         "aldi": {
@@ -3340,7 +3340,7 @@
           "ref_price": 0.03,
           "ref_unit": "ud",
           "url": "https://www.aldi.es/producto/infusion-manzanilla-420000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/420000.webp"
         },
         "dia": {
@@ -3362,7 +3362,7 @@
           "ref_price": 0.033,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/manzanilla-20-bolsitas/7342389",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25419.jpg"
         },
         "bonpreu": null,
@@ -3375,7 +3375,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/19729466-p/",
           "image_url": "https://www.capraboacasa.com/images/19729466.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19729466.jpg"
         }
       }
@@ -3392,7 +3392,7 @@
           "ref_price": 0.07,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/52607/infusion-manzana-canela-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/52607.webp"
         },
         "aldi": null,
@@ -3408,7 +3408,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/11026531-p/",
           "image_url": "https://www.capraboacasa.com/images/11026531.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/11026531.jpg"
         }
       }
@@ -3425,7 +3425,7 @@
           "ref_price": 0.037,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/60671/infusion-menta-poleo-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/60671.webp"
         },
         "aldi": null,
@@ -3448,7 +3448,7 @@
           "ref_price": 0.037,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/menta-poleo-20-bolsitas/7342392",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25420.jpg"
         },
         "bonpreu": null,
@@ -3461,7 +3461,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/19729490-p/",
           "image_url": "https://www.capraboacasa.com/images/19729490.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19729490.jpg"
         }
       }
@@ -3478,7 +3478,7 @@
           "ref_price": 0.042,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/11431/infusion-tila-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/11431.webp"
         },
         "aldi": null,
@@ -3501,7 +3501,7 @@
           "ref_price": 0.042,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/tila-20-bolsitas/7342413",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25243.jpg"
         },
         "bonpreu": null,
@@ -3514,7 +3514,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/19729474-p/",
           "image_url": "https://www.capraboacasa.com/images/19729474.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19729474.jpg"
         }
       }
@@ -3531,7 +3531,7 @@
           "ref_price": 0.037,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/13651/te-verde-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/13651.webp"
         },
         "aldi": {
@@ -3542,7 +3542,7 @@
           "ref_price": 0.036,
           "ref_unit": "ud",
           "url": "https://www.aldi.es/producto/te-verde-limon-421903.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/421903.webp"
         },
         "dia": {
@@ -3564,7 +3564,7 @@
           "ref_price": 0.037,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/te-verde-20-bolsitas/7342400",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25127.jpg"
         },
         "bonpreu": null,
@@ -3577,7 +3577,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/5954227-p/",
           "image_url": "https://www.capraboacasa.com/images/5954227.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/5954227.jpg"
         }
       }
@@ -3594,7 +3594,7 @@
           "ref_price": 0.057,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/13652/infusion-rooibos-citricos-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/13652.webp"
         },
         "aldi": null,
@@ -3607,7 +3607,7 @@
           "ref_price": 0.057,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/rooibos-frambuesa-20-bolsitas/7438492",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35475.jpg"
         },
         "bonpreu": null,
@@ -3620,7 +3620,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/25951252-p/",
           "image_url": "https://www.capraboacasa.com/images/25951252.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25951252.jpg"
         }
       }
@@ -3637,7 +3637,7 @@
           "ref_price": 0.07,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/8805/infusion-frutos-rojos-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/8805.webp"
         },
         "aldi": null,
@@ -3652,7 +3652,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/26220699-p/",
           "image_url": "https://www.capraboacasa.com/images/26220699.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26220699.jpg"
         }
       }
@@ -3669,7 +3669,7 @@
           "ref_price": 3.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/14347/maiz-palomitas-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14347.webp"
         },
         "aldi": null,
@@ -3692,7 +3692,7 @@
           "ref_price": 3.52,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/maiz-crudo-palomitas-bolsa/7056570",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5725.jpg"
         },
         "bonpreu": {
@@ -3714,7 +3714,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25616483-p/",
           "image_url": "https://www.capraboacasa.com/images/25616483.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25616483.jpg"
         }
       }
@@ -3731,7 +3731,7 @@
           "ref_price": 8.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/24561/semillas-chia-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/24561.webp"
         },
         "aldi": null,
@@ -3754,7 +3754,7 @@
           "ref_price": 11.8,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/semillas-de-chia/7450166",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35667.jpg"
         },
         "bonpreu": null,
@@ -3767,7 +3767,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23157563-p/",
           "image_url": "https://www.capraboacasa.com/images/23157563.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23157563.jpg"
         }
       }
@@ -3784,7 +3784,7 @@
           "ref_price": 10.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34964/semillas-sesamo-tostado-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34964.webp"
         },
         "aldi": null,
@@ -3807,7 +3807,7 @@
           "ref_price": 9.96,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/semillas-de-sesamo-tostado/7452337",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/39675.jpg"
         },
         "bonpreu": {
@@ -3829,7 +3829,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/16074858-p/",
           "image_url": "https://www.capraboacasa.com/images/16074858.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/16074858.jpg"
         }
       }
@@ -3846,7 +3846,7 @@
           "ref_price": 3.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/67609/alubia-roja-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/67609.webp"
         },
         "aldi": null,
@@ -3859,7 +3859,7 @@
           "ref_price": 4.1,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/alubias-rojas-paquete/7412914",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/30970.jpg"
         },
         "bonpreu": null,
@@ -3878,7 +3878,7 @@
           "ref_price": 2.3,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/23453/alubia-pinta-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/23453.webp"
         },
         "aldi": null,
@@ -3901,7 +3901,7 @@
           "ref_price": 2.4,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/alubia-pinta-paquete/7316750",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/19522.jpg"
         },
         "caprabo": {
@@ -3930,7 +3930,7 @@
           "ref_price": 2.45,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/67608/alubia-negra-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/67608.webp"
         },
         "aldi": null,
@@ -3956,7 +3956,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/14708085-p/",
           "image_url": "https://www.capraboacasa.com/images/14708085.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/14708085.jpg"
         }
       }
@@ -3973,7 +3973,7 @@
           "ref_price": 48.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17798/jamon-cebo-iberico-50-raza-iberica-hacienda-iberico-lonchas-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17798.webp"
         },
         "aldi": {
@@ -3984,7 +3984,7 @@
           "ref_price": 52.42,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/jamon-de-cebo-iberico-50percent-ri-601113700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601113700.webp"
         },
         "dia": {
@@ -4006,7 +4006,7 @@
           "ref_price": 54.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/jamon-de-cebo-iberico-50-iberico-24-meses/7486269",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/46902.jpg"
         },
         "bonpreu": {
@@ -4028,7 +4028,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23053408-p/",
           "image_url": "https://www.capraboacasa.com/images/23053408.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23053408.jpg"
         }
       }
@@ -4045,7 +4045,7 @@
           "ref_price": 1.12,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17132/tomate-frito-hacendado-pack-3",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17132.webp"
         },
         "aldi": {
@@ -4056,7 +4056,7 @@
           "ref_price": 1.35,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/tomate-frito-506400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/506400.webp"
         },
         "dia": {
@@ -4078,7 +4078,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/tomate-frito-brik-pack-de-3/7290521",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/15650.jpg"
         },
         "bonpreu": {
@@ -4100,7 +4100,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/12771838-p/",
           "image_url": "https://www.capraboacasa.com/images/12771838.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/12771838.jpg"
         }
       }
@@ -4122,7 +4122,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25589862-p/",
           "image_url": "https://www.capraboacasa.com/images/25589862.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25589862.jpg"
         }
       }
@@ -4139,7 +4139,7 @@
           "ref_price": 2.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69937.webp"
         },
         "aldi": {
@@ -4150,7 +4150,7 @@
           "ref_price": 1.59,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/tomate-pera-989400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/989400.png"
         },
         "dia": {
@@ -4172,7 +4172,7 @@
           "ref_price": 2.49,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/tomate-ensalada/60012",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4703.jpg"
         },
         "bonpreu": null,
@@ -4185,7 +4185,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17506619-p/",
           "image_url": "https://www.capraboacasa.com/images/17506619.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17506619.jpg"
         }
       }
@@ -4202,7 +4202,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69586/zanahorias-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69586.webp"
         },
         "aldi": null,
@@ -4225,7 +4225,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/zanahoria-de-mesa-bolsa/4501508",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5321.jpg"
         },
         "bonpreu": {
@@ -4247,7 +4247,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/4501508-p/",
           "image_url": "https://www.capraboacasa.com/images/4501508.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/4501508.jpg"
         }
       }
@@ -4264,7 +4264,7 @@
           "ref_price": 3.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69670/lechuga-iceberg-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69670.webp"
         },
         "aldi": null,
@@ -4287,7 +4287,7 @@
           "ref_price": 2.57,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/lechuga-iceberg-peso-aproximado-350-gr/71126",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4710.jpg"
         },
         "bonpreu": {
@@ -4311,11 +4311,11 @@
           "product_id": "69338",
           "name": "Calabacín verde",
           "packaging": "Pieza",
-          "price": 0.74,
+          "price": 0.76,
           "ref_price": 1.9,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69338.webp"
         },
         "aldi": null,
@@ -4338,7 +4338,7 @@
           "ref_price": 1.9,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/calabacin-verde/5526694",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5355.jpg"
         },
         "bonpreu": {
@@ -4360,7 +4360,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26794016-p/",
           "image_url": "https://www.capraboacasa.com/images/26794016.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26794016.jpg"
         }
       }
@@ -4377,7 +4377,7 @@
           "ref_price": 5.6,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3321/uva-roja-sin-semillas-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3321.webp"
         },
         "aldi": null,
@@ -4400,7 +4400,7 @@
           "ref_price": 3.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/uva-aledo/7114510",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/14336.jpg"
         },
         "bonpreu": {
@@ -4439,7 +4439,7 @@
           "ref_price": 2.15,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3238/mandarina-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3238.webp"
         },
         "aldi": null,
@@ -4462,7 +4462,7 @@
           "ref_price": 1.95,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/mandarina-malla/7431430",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/33196.jpg"
         },
         "bonpreu": {
@@ -4484,7 +4484,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/6155-p/",
           "image_url": "https://www.capraboacasa.com/images/6155.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/6155.jpg"
         }
       }
@@ -4501,7 +4501,7 @@
           "ref_price": 4.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3897/lima-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3897.webp"
         },
         "aldi": {
@@ -4512,7 +4512,7 @@
           "ref_price": 3.96,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/limas-215200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/215200.png"
         },
         "dia": {
@@ -4534,7 +4534,7 @@
           "ref_price": 6.36,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/lima-bandeja/7177165",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6791.jpg"
         },
         "bonpreu": {
@@ -4556,7 +4556,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/56515-p/",
           "image_url": "https://www.capraboacasa.com/images/56515.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/56515.jpg"
         }
       }
@@ -4573,7 +4573,7 @@
           "ref_price": 2.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/14470/peras-conferencia",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14470.webp"
         },
         "aldi": null,
@@ -4596,7 +4596,7 @@
           "ref_price": 2.35,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pera-conferencia/17210",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4683.jpg"
         },
         "bonpreu": {
@@ -4618,7 +4618,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17533-p/",
           "image_url": "https://www.capraboacasa.com/images/17533.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17533.jpg"
         }
       }
@@ -4635,7 +4635,7 @@
           "ref_price": 1.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/8280/manzanas-rojas-dulces-bolsa",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/8280.webp"
         },
         "aldi": null,
@@ -4658,7 +4658,7 @@
           "ref_price": 1.79,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/manzana-golden-bolsa/7487775",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/47145.jpg"
         },
         "bonpreu": {
@@ -4680,7 +4680,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/24918351-p/",
           "image_url": "https://www.capraboacasa.com/images/24918351.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/24918351.jpg"
         }
       }
@@ -4697,7 +4697,7 @@
           "ref_price": 2.75,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3819.webp"
         },
         "aldi": null,
@@ -4720,7 +4720,7 @@
           "ref_price": 2.75,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/platano-canario-igp/26104",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4687.jpg"
         },
         "bonpreu": {
@@ -4742,7 +4742,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/12069175-p/",
           "image_url": "https://www.capraboacasa.com/images/12069175.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/12069175.jpg"
         }
       }
@@ -4759,7 +4759,7 @@
           "ref_price": 7.9,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3840/guacamole-hacendado-95-aguacate-fresco-tarrina",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3840.webp"
         },
         "aldi": {
@@ -4770,7 +4770,7 @@
           "ref_price": 8.45,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/guacamole-picante-298802.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/298802.webp"
         },
         "dia": {
@@ -4792,7 +4792,7 @@
           "ref_price": 7.9,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/guacamole-tarrina/7357762",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/24230.jpg"
         },
         "bonpreu": {
@@ -4814,7 +4814,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/6686711-p/",
           "image_url": "https://www.capraboacasa.com/images/6686711.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/6686711.jpg"
         }
       }
@@ -4831,7 +4831,7 @@
           "ref_price": 8.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/20722/mantequilla-con-sal-hacendado-pastilla",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/20722.webp"
         },
         "aldi": null,
@@ -4854,7 +4854,7 @@
           "ref_price": 8.2,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/mantequilla-pastilla/7104599",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6163.jpg"
         },
         "bonpreu": {
@@ -4876,7 +4876,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/15636475-p/",
           "image_url": "https://www.capraboacasa.com/images/15636475.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15636475.jpg"
         }
       }
@@ -4894,7 +4894,7 @@
           "ref_price": 4.75,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/zumo-de-lima-concentrado-601494604.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601494604.webp"
         },
         "dia": null,
@@ -4924,7 +4924,7 @@
           "ref_price": 2.4,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/15793/salsa-ligera-hacendado-60-menos-materia-grasa-tarro",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/15793.webp"
         },
         "aldi": null,
@@ -4946,7 +4946,7 @@
           "ref_price": 6.16,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/salsa-ligera-bocabajo/7043214",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/9235.jpg"
         },
         "bonpreu": {
@@ -4970,7 +4970,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/26144147-p/",
           "image_url": "https://www.capraboacasa.com/images/26144147.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26144147.jpg"
         }
       }
@@ -4987,7 +4987,7 @@
           "ref_price": 3.22,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/23410/mostaza-clasica-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/23410.webp"
         },
         "aldi": null,
@@ -5010,7 +5010,7 @@
           "ref_price": 3.3,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/mostaza/7309391",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/18816.jpg"
         },
         "bonpreu": {
@@ -5032,7 +5032,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/24157844-p/",
           "image_url": "https://www.capraboacasa.com/images/24157844.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/24157844.jpg"
         }
       }
@@ -5049,7 +5049,7 @@
           "ref_price": 3.29,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17346/salsa-barbacoa-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17346.webp"
         },
         "aldi": null,
@@ -5072,7 +5072,7 @@
           "ref_price": 3.19,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/salsa-barbacoa/7438518",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/34982.jpg"
         },
         "bonpreu": {
@@ -5094,7 +5094,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25557208-p/",
           "image_url": "https://www.capraboacasa.com/images/25557208.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25557208.jpg"
         }
       }
@@ -5111,7 +5111,7 @@
           "ref_price": 0.89,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/42441/lavavajillas-mano-bosque-verde-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/42441.webp"
         },
         "aldi": {
@@ -5122,7 +5122,7 @@
           "ref_price": 0.76,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/lavavajillas-a-mano-601226000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601226000.webp"
         },
         "dia": {
@@ -5144,7 +5144,7 @@
           "ref_price": 0.88,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/lavavajillas-a-mano-diluido/7407492",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/33328.jpg"
         },
         "bonpreu": null,
@@ -5157,7 +5157,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/26264739-p/",
           "image_url": "https://www.capraboacasa.com/images/26264739.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26264739.jpg"
         }
       }
@@ -5174,7 +5174,7 @@
           "ref_price": 0.057,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/14466/bolsa-basura-envases-bosque-verde-30l-cubo-mediano-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14466.webp"
         },
         "aldi": {
@@ -5185,7 +5185,7 @@
           "ref_price": 0.107,
           "ref_unit": "ud",
           "url": "https://www.aldi.es/producto/bolsa-de-basura-grande-50-l-601731100.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601731100.webp"
         },
         "dia": {
@@ -5207,7 +5207,7 @@
           "ref_price": 0.058,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/bolsas-basura-envases-30-litros/7260131",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/14564.jpg"
         },
         "bonpreu": null,
@@ -5220,7 +5220,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/25325010-p/",
           "image_url": "https://www.capraboacasa.com/images/25325010.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25325010.jpg"
         }
       }
@@ -5254,7 +5254,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/27197656-p/",
           "image_url": "https://www.capraboacasa.com/images/27197656.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27197656.jpg"
         }
       }
@@ -5271,7 +5271,7 @@
           "ref_price": 0.025,
           "ref_unit": "m",
           "url": "https://tienda.mercadona.es/product/60294/film-transparente-bosque-verde-con-sierra-deslizante-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/60294.webp"
         },
         "aldi": null,
@@ -5294,7 +5294,7 @@
           "ref_price": 0.021,
           "ref_unit": "m",
           "url": "https://tienda.consum.es/es/p/film-transparente/7342418",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/23552.jpg"
         },
         "bonpreu": {
@@ -5316,7 +5316,7 @@
           "ref_unit": "m",
           "url": "https://www.capraboacasa.com/es/productdetail/24728230-p/",
           "image_url": "https://www.capraboacasa.com/images/24728230.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/24728230.jpg"
         }
       }
@@ -5333,7 +5333,7 @@
           "ref_price": 0.075,
           "ref_unit": "m",
           "url": "https://tienda.mercadona.es/product/49000/papel-aluminio-bosque-verde-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/49000.webp"
         },
         "aldi": {
@@ -5344,7 +5344,7 @@
           "ref_price": 0.073,
           "ref_unit": "m",
           "url": "https://www.aldi.es/producto/papel-de-aluminio-601307700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601307700.webp"
         },
         "dia": {
@@ -5378,7 +5378,7 @@
           "ref_unit": "m",
           "url": "https://www.capraboacasa.com/es/productdetail/26399204-p/",
           "image_url": "https://www.capraboacasa.com/images/26399204.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26399204.jpg"
         }
       }
@@ -5395,7 +5395,7 @@
           "ref_price": 0.133,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/71044/bayeta-suave-multiusos-bosque-verde-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/71044.webp"
         },
         "aldi": {
@@ -5406,7 +5406,7 @@
           "ref_price": 0.128,
           "ref_unit": "ud",
           "url": "https://www.aldi.es/producto/bayetas-multiusos-601307300.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601307300.webp"
         },
         "dia": {
@@ -5428,7 +5428,7 @@
           "ref_price": 0.14,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/bayeta-multiusos-suave-colores/7202534",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7224.jpg"
         },
         "bonpreu": {
@@ -5450,7 +5450,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/15933492-p/",
           "image_url": "https://www.capraboacasa.com/images/15933492.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15933492.jpg"
         }
       }
@@ -5470,7 +5470,7 @@
           "ref_price": 1.4,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/rollo-bayeta-amarilla-multiusos/7199693",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7169.jpg"
         },
         "bonpreu": null,
@@ -5483,7 +5483,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/26335141-p/",
           "image_url": "https://www.capraboacasa.com/images/26335141.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26335141.jpg"
         }
       }
@@ -5513,7 +5513,7 @@
           "ref_price": 0.547,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/papel-cocina-blanco/7178234",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/6809.jpg"
         },
         "bonpreu": {
@@ -5535,7 +5535,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/14335889-p/",
           "image_url": "https://www.capraboacasa.com/images/14335889.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/14335889.jpg"
         }
       }
@@ -5552,7 +5552,7 @@
           "ref_price": 0.204,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/47835/papel-higienico-doble-hoja-bosque-verde-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/47835.webp"
         },
         "aldi": null,
@@ -5578,7 +5578,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/10512-p/",
           "image_url": "https://www.capraboacasa.com/images/10512.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/10512.jpg"
         }
       }
@@ -5606,7 +5606,7 @@
           "ref_price": 9.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/24040/patatas-fritas-paja-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/24040.webp"
         },
         "aldi": null,
@@ -5630,7 +5630,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/22457345-p/",
           "image_url": "https://www.capraboacasa.com/images/22457345.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/22457345.jpg"
         }
       }
@@ -5658,7 +5658,7 @@
           "ref_price": 3.67,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4717.webp"
         },
         "aldi": {
@@ -5669,7 +5669,7 @@
           "ref_price": 3.66,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-662500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/662500.webp"
         },
         "consum": {
@@ -5680,7 +5680,7 @@
           "ref_price": 3.67,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/aceite-de-oliva-virgen-extra/7281074",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/14480.jpg"
         },
         "bonpreu": {
@@ -5702,7 +5702,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/3854569-p/",
           "image_url": "https://www.capraboacasa.com/images/3854569.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/3854569.jpg"
         }
       }
@@ -5730,7 +5730,7 @@
           "ref_price": 3.25,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/4241/aceite-oliva-04o-hacendado-garrafa",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4241.webp"
         },
         "aldi": {
@@ -5741,7 +5741,7 @@
           "ref_price": 3.49,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/aceite-de-oliva-suave-110500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/110500.png"
         },
         "consum": {
@@ -5752,7 +5752,7 @@
           "ref_price": 3.38,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/aceite-de-oliva-suave/7414808",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/32302.jpg"
         },
         "bonpreu": {
@@ -5774,7 +5774,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/366666-p/",
           "image_url": "https://www.capraboacasa.com/images/366666.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/366666.jpg"
         }
       }
@@ -5802,7 +5802,7 @@
           "ref_price": 21.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34163/curcuma-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34163.webp"
         },
         "aldi": {
@@ -5813,7 +5813,7 @@
           "ref_price": 19.8,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/curcuma-601613100.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601613100.webp"
         },
         "consum": {
@@ -5824,7 +5824,7 @@
           "ref_price": 21.67,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/curcuma/7435910",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/35875.jpg"
         },
         "bonpreu": {
@@ -5846,7 +5846,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/14197248-p/",
           "image_url": "https://www.capraboacasa.com/images/14197248.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/14197248.jpg"
         }
       }
@@ -5874,7 +5874,7 @@
           "ref_price": 1.59,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/83203.1/3-barras-pan",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/83203.webp"
         },
         "aldi": {
@@ -5885,7 +5885,7 @@
           "ref_price": 1.8,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/barra-de-pan-245300.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/245300.webp"
         },
         "consum": {
@@ -5896,7 +5896,7 @@
           "ref_price": 2.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/barra-de-pan-/7370323",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/25963.jpg"
         },
         "bonpreu": {
@@ -5918,7 +5918,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/19603349-p/",
           "image_url": "https://www.capraboacasa.com/images/19603349.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/19603349.jpg"
         }
       }
@@ -5946,7 +5946,7 @@
           "ref_price": 1.4,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/83867/pan-molde-blanco-familiar-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/83867.webp"
         },
         "aldi": {
@@ -5957,7 +5957,7 @@
           "ref_price": 2.07,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/pan-de-molde-12-semillas-y-cereales-230200.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/230200.png"
         },
         "consum": {
@@ -5968,7 +5968,7 @@
           "ref_price": 1.4,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pan-molde-normal/7194884",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7067.jpg"
         },
         "bonpreu": {
@@ -5990,7 +5990,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17946732-p/",
           "image_url": "https://www.capraboacasa.com/images/17946732.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17946732.jpg"
         }
       }
@@ -6018,7 +6018,7 @@
           "ref_price": 15.26,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/18713/calamar-salsa-americana-hacendado-pack-3",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/18713.webp"
         },
         "aldi": null,
@@ -6030,7 +6030,7 @@
           "ref_price": 15.25,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/trozos-de-calamar-en-salsa-americana-pack/7046063",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5639.jpg"
         },
         "bonpreu": {
@@ -6052,7 +6052,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/134023-p/",
           "image_url": "https://www.capraboacasa.com/images/134023.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/134023.jpg"
         }
       }
@@ -6080,7 +6080,7 @@
           "ref_price": 3.08,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/10199/nata-ligera-cocinar-hacendado-pack-3",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/10199.webp"
         },
         "aldi": {
@@ -6091,7 +6091,7 @@
           "ref_price": 2.98,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/nata-para-cocinar-809800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/809800.png"
         },
         "consum": {
@@ -6102,7 +6102,7 @@
           "ref_price": 3.08,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/nata-para-cocinar-minibrik-pack-de-3/7264096",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10260.jpg"
         },
         "bonpreu": {
@@ -6124,7 +6124,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/27368190-p/",
           "image_url": "https://www.capraboacasa.com/images/27368190.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27368190.jpg"
         }
       }
@@ -6152,7 +6152,7 @@
           "ref_price": 5.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/17754/nachos-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/17754.webp"
         },
         "aldi": {
@@ -6163,7 +6163,7 @@
           "ref_price": 5.67,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/nachos-redondos-455800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/455800.webp"
         },
         "consum": {
@@ -6174,7 +6174,7 @@
           "ref_price": 6.0,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/nachos-blancos-bolsa/7391829",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/31241.jpg"
         },
         "bonpreu": null,
@@ -6187,7 +6187,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/24551996-p/",
           "image_url": "https://www.capraboacasa.com/images/24551996.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/24551996.jpg"
         }
       }
@@ -6215,7 +6215,7 @@
           "ref_price": 1.9,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/5202/garbanzo-pedrosillano-hacendado-categoria-extra-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/5202.webp"
         },
         "aldi": {
@@ -6226,7 +6226,7 @@
           "ref_price": 2.09,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/garbanzo-extra-500000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/500000.webp"
         },
         "consum": {
@@ -6237,7 +6237,7 @@
           "ref_price": 2.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/garbanzo-selecto-paquete/7316768",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/19845.jpg"
         },
         "bonpreu": {
@@ -6259,7 +6259,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25946740-p/",
           "image_url": "https://www.capraboacasa.com/images/25946740.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25946740.jpg"
         }
       }
@@ -6287,7 +6287,7 @@
           "ref_price": 1.33,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/22313/yogur-natural-hacendado-pack-6",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/22313.webp"
         },
         "aldi": {
@@ -6298,7 +6298,7 @@
           "ref_price": 1.29,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/yogur-natural-952000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/952000.webp"
         },
         "consum": {
@@ -6309,7 +6309,7 @@
           "ref_price": 1.43,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/yogur-natural-pack-de-12-unidades/7199636",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7163.jpg"
         },
         "bonpreu": {
@@ -6331,7 +6331,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/4810149-p/",
           "image_url": "https://www.capraboacasa.com/images/4810149.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/4810149.jpg"
         }
       }
@@ -6348,7 +6348,7 @@
           "ref_price": 16.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/35884/hamburguesa-lomo-vacuno-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/35884.webp"
         },
         "aldi": null,
@@ -6372,7 +6372,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27008697-p/",
           "image_url": "https://www.capraboacasa.com/images/27008697.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27008697.jpg"
         }
       }
@@ -6391,7 +6391,7 @@
           "ref_price": 11.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/hamburguesa-pollo-y-espinacas/7224421",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7610.jpg"
         },
         "bonpreu": {
@@ -6413,7 +6413,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/22396832-p/",
           "image_url": "https://www.capraboacasa.com/images/22396832.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/22396832.jpg"
         }
       }
@@ -6430,7 +6430,7 @@
           "ref_price": 2.9,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69310.webp"
         },
         "bonpreu": {
@@ -6464,7 +6464,7 @@
           "ref_price": 2.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pimiento-rojo/66290",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4708.jpg"
         },
         "caprabo": {
@@ -6476,7 +6476,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26794008-p/",
           "image_url": "https://www.capraboacasa.com/images/26794008.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26794008.jpg"
         }
       }
@@ -6493,7 +6493,7 @@
           "ref_price": 3.5,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69495/pimientos-tricolor-rojo-amarillo-verde-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69495.webp"
         },
         "bonpreu": {
@@ -6527,7 +6527,7 @@
           "ref_price": 4.7,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pimiento-tricolor/7043370",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/12407.jpg"
         },
         "caprabo": {
@@ -6539,7 +6539,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/13118591-p/",
           "image_url": "https://www.capraboacasa.com/images/13118591.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/13118591.jpg"
         }
       }
@@ -6556,7 +6556,7 @@
           "ref_price": 0.65,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/4940/vinagre-vino-blanco-hacendado-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4940.webp"
         },
         "bonpreu": {
@@ -6579,7 +6579,7 @@
           "ref_price": 0.62,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/vinagre-de-vino-blanco-250000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/250000.webp"
         },
         "dia": {
@@ -6600,7 +6600,7 @@
           "ref_price": 0.65,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/vinagre-de-vino-blanco/7049690",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5676.jpg"
         },
         "caprabo": {
@@ -6612,7 +6612,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/318410-p/",
           "image_url": "https://www.capraboacasa.com/images/318410.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/318410.jpg"
         }
       }
@@ -6629,7 +6629,7 @@
           "ref_price": 4.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/51203/queso-untar-suave-vaca-hacendado-tarrina",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/51203.webp"
         },
         "bonpreu": {
@@ -6652,7 +6652,7 @@
           "ref_price": 4.5,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/queso-cremoso-para-untar-737700.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/737700.webp"
         },
         "dia": {
@@ -6673,7 +6673,7 @@
           "ref_price": 5.12,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/queso-untar-natural-tarrina/7258390",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/9666.jpg"
         },
         "caprabo": {
@@ -6685,7 +6685,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/27617760-p/",
           "image_url": "https://www.capraboacasa.com/images/27617760.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/27617760.jpg"
         }
       }
@@ -6702,7 +6702,7 @@
           "ref_price": 23.75,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69701/perejil-troceado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69701.webp"
         },
         "bonpreu": {
@@ -6736,7 +6736,7 @@
           "ref_price": 7.67,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/perejil-bolsa/7078707",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5919.jpg"
         },
         "caprabo": {
@@ -6748,7 +6748,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25579160-p/",
           "image_url": "https://www.capraboacasa.com/images/25579160.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25579160.jpg"
         }
       }
@@ -6765,7 +6765,7 @@
           "ref_price": 7.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34208/cebolla-frita-crujiente-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34208.webp"
         },
         "bonpreu": {
@@ -6788,7 +6788,7 @@
           "ref_price": 7.27,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/cebolla-frita-601150500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601150500.webp"
         },
         "dia": {
@@ -6809,7 +6809,7 @@
           "ref_price": 15.9,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/cebolla-crujiente-bote/7196520",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7105.jpg"
         },
         "caprabo": {
@@ -6821,7 +6821,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/25980467-p/",
           "image_url": "https://www.capraboacasa.com/images/25980467.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/25980467.jpg"
         }
       }
@@ -6838,7 +6838,7 @@
           "ref_price": 6.67,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/23137/chili-con-carne-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/23137.webp"
         },
         "bonpreu": {
@@ -6863,7 +6863,7 @@
           "ref_price": 11.46,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/chili-con-carne-lata/122903",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10282.jpg"
         },
         "caprabo": {
@@ -6875,7 +6875,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/122903-p/",
           "image_url": "https://www.capraboacasa.com/images/122903.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/122903.jpg"
         }
       }
@@ -6892,7 +6892,7 @@
           "ref_price": 18.42,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/86808/sazonador-pollo-carne-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/86808.webp"
         },
         "bonpreu": null,
@@ -6904,7 +6904,7 @@
           "ref_price": 20.13,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/sazonador-para-pollo-601697101.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601697101.png"
         },
         "dia": {
@@ -6925,7 +6925,7 @@
           "ref_price": 39.87,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/sazonador-pollo-tarro/7199297",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10764.jpg"
         },
         "caprabo": {
@@ -6937,7 +6937,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23541477-p/",
           "image_url": "https://www.capraboacasa.com/images/23541477.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23541477.jpg"
         }
       }
@@ -6954,7 +6954,7 @@
           "ref_price": 0.104,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/40339/11-panecillos",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/40339.webp"
         },
         "bonpreu": null,
@@ -6977,7 +6977,7 @@
           "ref_price": 0.115,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/panecillo-10-unidades/7342780",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/22687.jpg"
         },
         "caprabo": null
@@ -6995,7 +6995,7 @@
           "ref_price": 0.13,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/14321/compresa-con-alas-noche-deliplus-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14321.webp"
         },
         "bonpreu": {
@@ -7029,7 +7029,7 @@
           "ref_price": 0.129,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/compresas-ultra-noche-con-alas/7388036",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/30942.jpg"
         },
         "caprabo": {
@@ -7041,7 +7041,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/688622-p/",
           "image_url": "https://www.capraboacasa.com/images/688622.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/688622.jpg"
         }
       }
@@ -7058,7 +7058,7 @@
           "ref_price": 0.073,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/14316/compresa-con-alas-normal-deliplus-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/14316.webp"
         },
         "bonpreu": {
@@ -7092,7 +7092,7 @@
           "ref_price": 0.081,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/compresa-normal-alas-dry/7388028",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/31068.jpg"
         },
         "caprabo": {
@@ -7104,7 +7104,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/15049745-p/",
           "image_url": "https://www.capraboacasa.com/images/15049745.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15049745.jpg"
         }
       }
@@ -7121,7 +7121,7 @@
           "ref_price": 2.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69275/apio-verde-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69275.webp"
         },
         "bonpreu": null,
@@ -7144,7 +7144,7 @@
           "ref_price": 2.33,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/apio-verde-manojo-peso-aproximado-600-gr/4461810",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5319.jpg"
         },
         "caprabo": {
@@ -7156,7 +7156,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/15712136-p/",
           "image_url": "https://www.capraboacasa.com/images/15712136.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15712136.jpg"
         }
       }
@@ -7173,7 +7173,7 @@
           "ref_price": 3.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/6343/pasta-galets-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/6343.webp"
         },
         "bonpreu": {
@@ -7206,7 +7206,7 @@
           "ref_price": 4.69,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/20919/cacao-soluble-instantaneo-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/20919.webp"
         },
         "bonpreu": {
@@ -7240,7 +7240,7 @@
           "ref_price": 4.69,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/cacao-instantaneo/7252489",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/13564.jpg"
         },
         "caprabo": {
@@ -7252,7 +7252,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/16441818-p/",
           "image_url": "https://www.capraboacasa.com/images/16441818.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/16441818.jpg"
         }
       }
@@ -7269,7 +7269,7 @@
           "ref_price": 1.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/22349/azucar-moreno-cana-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/22349.webp"
         },
         "bonpreu": {
@@ -7303,7 +7303,7 @@
           "ref_price": 1.8,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/azucar-moreno-paquete/7384196",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/27576.jpg"
         },
         "caprabo": null
@@ -7321,7 +7321,7 @@
           "ref_price": 70.84,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/47994/hoja-laurel-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/47994.webp"
         },
         "bonpreu": null,
@@ -7344,7 +7344,7 @@
           "ref_price": 70.8,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/laurel-en-hojas/7435956",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/39335.jpg"
         },
         "caprabo": {
@@ -7356,7 +7356,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/18563437-p/",
           "image_url": "https://www.capraboacasa.com/images/18563437.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/18563437.jpg"
         }
       }
@@ -7373,7 +7373,7 @@
           "ref_price": 3.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/9588/harina-fina-maiz-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/9588.webp"
         },
         "bonpreu": {
@@ -7396,7 +7396,7 @@
           "ref_price": 3.63,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/harina-de-maiz-941800.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/941800.webp"
         },
         "dia": null,
@@ -7408,7 +7408,7 @@
           "ref_price": 7.48,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/harina-de-maiz-caja/7233385",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7759.jpg"
         },
         "caprabo": {
@@ -7420,7 +7420,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17694985-p/",
           "image_url": "https://www.capraboacasa.com/images/17694985.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17694985.jpg"
         }
       }
@@ -7437,7 +7437,7 @@
           "ref_price": 13.46,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/18209/sardinillas-tomate-hacendado-6-12-ud-pack-2",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/18209.webp"
         },
         "bonpreu": {
@@ -7460,7 +7460,7 @@
           "ref_price": 14.11,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/sardinillas-en-tomate-887900.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/887900.webp"
         },
         "dia": {
@@ -7481,7 +7481,7 @@
           "ref_price": 30.48,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/sardinillas-en-tomate/7432631",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/33482.jpg"
         },
         "caprabo": null
@@ -7499,7 +7499,7 @@
           "ref_price": 3.85,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/82933/pan-leche-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/82933.webp"
         },
         "bonpreu": {
@@ -7522,7 +7522,7 @@
           "ref_price": 3.63,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/pan-de-leche-601649400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601649400.webp"
         },
         "dia": {
@@ -7543,7 +7543,7 @@
           "ref_price": 3.91,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pan-de-leche-8-unidades/7075401",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5888.jpg"
         },
         "caprabo": {
@@ -7555,7 +7555,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/15637804-p/",
           "image_url": "https://www.capraboacasa.com/images/15637804.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15637804.jpg"
         }
       }
@@ -7605,7 +7605,7 @@
           "ref_price": 0.95,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/3485/naranjas-malla",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/3485.webp"
         },
         "bonpreu": null,
@@ -7628,7 +7628,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/naranja-malla/7488252",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/47355.jpg"
         },
         "caprabo": {
@@ -7640,7 +7640,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/24554503-p/",
           "image_url": "https://www.capraboacasa.com/images/24554503.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/24554503.jpg"
         }
       }
@@ -7657,7 +7657,7 @@
           "ref_price": 1.85,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/69584/pepino-pieza",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/69584.webp"
         },
         "bonpreu": {
@@ -7691,7 +7691,7 @@
           "ref_price": 1.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pepino/53512",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/4698.jpg"
         },
         "caprabo": {
@@ -7703,7 +7703,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/90514-p/",
           "image_url": "https://www.capraboacasa.com/images/90514.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/90514.jpg"
         }
       }
@@ -7720,7 +7720,7 @@
           "ref_price": 26.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/4919/secreto-cerdo-iberico-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/4919.webp"
         },
         "bonpreu": {
@@ -7745,7 +7745,7 @@
           "ref_price": 18.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/secreto-iberico-papada-origen-espana/7464634",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/44259.jpg"
         },
         "caprabo": null
@@ -7763,7 +7763,7 @@
           "ref_price": 17.7,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/52810/cachopo-vacuno-con-jamon-queso-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/52810.webp"
         },
         "bonpreu": null,
@@ -7794,7 +7794,7 @@
           "ref_price": 8.8,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/6045/longaniza-fresca-estilo-criollo-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/6045.webp"
         },
         "bonpreu": null,
@@ -7808,7 +7808,7 @@
           "ref_price": 8.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/longaniza-criolla/7435162",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/34070.jpg"
         },
         "caprabo": null
@@ -7826,7 +7826,7 @@
           "ref_price": 13.61,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/24181/gamba-pelada-cruda-tamano-mediano-hacendado-ultracongelada-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/24181.webp"
         },
         "bonpreu": {
@@ -7849,7 +7849,7 @@
           "ref_price": 15.97,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/gamba-pelada-600698000.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/600698000.webp"
         },
         "dia": {
@@ -7872,7 +7872,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/17816141-p/",
           "image_url": "https://www.capraboacasa.com/images/17816141.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17816141.jpg"
         }
       }
@@ -7914,7 +7914,7 @@
           "ref_price": 10.95,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/salmon-entero-o-mitades/7209625",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/13469.jpg"
         },
         "caprabo": null
@@ -7953,11 +7953,11 @@
           "product_id": "15522",
           "name": "Boquerón.",
           "packaging": null,
-          "price": 7.95,
-          "ref_price": 7.95,
+          "price": 5.95,
+          "ref_price": 5.95,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/boqueron/225292",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/15522.jpg"
         },
         "caprabo": null
@@ -7975,7 +7975,7 @@
           "ref_price": 6.33,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/61251/ajo-troceado-hacendado-ultracongelado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/61251.webp"
         },
         "bonpreu": null,
@@ -7998,7 +7998,7 @@
           "ref_price": 13.44,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/ajo-picado/7354665",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/24030.jpg"
         },
         "caprabo": {
@@ -8010,7 +8010,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/26160960-p/",
           "image_url": "https://www.capraboacasa.com/images/26160960.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/26160960.jpg"
         }
       }
@@ -8027,7 +8027,7 @@
           "ref_price": 0.9,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/49402/vinagre-limpieza-bosque-verde-concentrado-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/49402.webp"
         },
         "bonpreu": {
@@ -8050,7 +8050,7 @@
           "ref_price": 0.85,
           "ref_unit": "L",
           "url": "https://www.aldi.es/producto/vinagre-de-limpieza-601495400.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/601495400.webp"
         },
         "dia": {
@@ -8071,7 +8071,7 @@
           "ref_price": 0.9,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/limpiador-concentrado-de-vinagre/7192698",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/7021.jpg"
         },
         "caprabo": {
@@ -8083,7 +8083,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/15728470-p/",
           "image_url": "https://www.capraboacasa.com/images/15728470.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/15728470.jpg"
         }
       }
@@ -8100,7 +8100,7 @@
           "ref_price": 0.8,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/13654/esponja-bano-flor-deliplus-exfoliacion-suave-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/13654.webp"
         },
         "bonpreu": {
@@ -8134,7 +8134,7 @@
           "ref_price": 0.8,
           "ref_unit": "ud",
           "url": "https://tienda.consum.es/es/p/esponja-de-bano-flor/7406960",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/31202.jpg"
         },
         "caprabo": {
@@ -8146,7 +8146,7 @@
           "ref_unit": "ud",
           "url": "https://www.capraboacasa.com/es/productdetail/16662835-p/",
           "image_url": "https://www.capraboacasa.com/images/16662835.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/16662835.jpg"
         }
       }
@@ -8163,7 +8163,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/6250/macarron-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/6250.webp"
         },
         "bonpreu": {
@@ -8186,7 +8186,7 @@
           "ref_price": 1.15,
           "ref_unit": "kg",
           "url": "https://www.aldi.es/producto/macarrones-793500.html",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/aldi/793500.webp"
         },
         "dia": {
@@ -8207,7 +8207,7 @@
           "ref_price": 1.2,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/macarrones-paquete/7259104",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/8504.jpg"
         },
         "caprabo": {
@@ -8219,7 +8219,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/349183-p/",
           "image_url": "https://www.capraboacasa.com/images/349183.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/349183.jpg"
         }
       }
@@ -8236,7 +8236,7 @@
           "ref_price": 10.11,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/12888/preparado-polvo-gelatina-fresa-hacendado-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/12888.webp"
         },
         "bonpreu": {
@@ -8270,7 +8270,7 @@
           "ref_price": 9.94,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/gelatina-de-fresa/7235646",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/12120.jpg"
         },
         "caprabo": {
@@ -8282,7 +8282,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23636731-p/",
           "image_url": "https://www.capraboacasa.com/images/23636731.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23636731.jpg"
         }
       }
@@ -8299,7 +8299,7 @@
           "ref_price": 1.7,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/6363/pasta-estrellas-hacendado-sopa-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/6363.webp"
         },
         "bonpreu": {
@@ -8333,7 +8333,7 @@
           "ref_price": 1.7,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pasta-estrellas-paquete/7060577",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5751.jpg"
         },
         "caprabo": {
@@ -8345,7 +8345,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/9519059-p/",
           "image_url": "https://www.capraboacasa.com/images/9519059.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/9519059.jpg"
         }
       }
@@ -8362,7 +8362,7 @@
           "ref_price": 3.07,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/86684/mermelada-melocoton-hacendado-tarro",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/86684.webp"
         },
         "bonpreu": {
@@ -8396,7 +8396,7 @@
           "ref_price": 3.15,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/mermelada-melocoton-frasco/7055267",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5712.jpg"
         },
         "caprabo": {
@@ -8408,7 +8408,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/23415300-p/",
           "image_url": "https://www.capraboacasa.com/images/23415300.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/23415300.jpg"
         }
       }
@@ -8425,7 +8425,7 @@
           "ref_price": 40.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34123/anis-grano-hacendado-bote",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34123.webp"
         },
         "bonpreu": null,
@@ -8441,7 +8441,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/695726-p/",
           "image_url": "https://www.capraboacasa.com/images/695726.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/695726.jpg"
         }
       }
@@ -8458,7 +8458,7 @@
           "ref_price": 70.0,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/34702/sazonador-paella-con-azafran-hacendado-caja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/34702.webp"
         },
         "bonpreu": null,
@@ -8481,7 +8481,7 @@
           "ref_price": 58.3,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/preparado-para-paella-frasco/7251309",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/10959.jpg"
         },
         "caprabo": null
@@ -8499,7 +8499,7 @@
           "ref_price": 0.47,
           "ref_unit": "L",
           "url": "https://tienda.mercadona.es/product/29077/refresco-limon-hacendado-fresh-gas-botella",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/29077.webp"
         },
         "bonpreu": null,
@@ -8522,7 +8522,7 @@
           "ref_price": 0.48,
           "ref_unit": "L",
           "url": "https://tienda.consum.es/es/p/refresco-limon-botella/7315554",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/19926.jpg"
         },
         "caprabo": {
@@ -8534,7 +8534,7 @@
           "ref_unit": "L",
           "url": "https://www.capraboacasa.com/es/productdetail/17771320-p/",
           "image_url": "https://www.capraboacasa.com/images/17771320.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/17771320.jpg"
         }
       }
@@ -8551,7 +8551,7 @@
           "ref_price": 8.75,
           "ref_unit": "kg",
           "url": "https://tienda.mercadona.es/product/2794/filetes-pechuga-pavo-bandeja",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/2794.webp"
         },
         "bonpreu": null,
@@ -8574,7 +8574,7 @@
           "ref_price": 8.99,
           "ref_unit": "kg",
           "url": "https://tienda.consum.es/es/p/pechuga-de-pavo-fileteada/5848916",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/consum/5366.jpg"
         },
         "caprabo": {
@@ -8586,7 +8586,7 @@
           "ref_unit": "kg",
           "url": "https://www.capraboacasa.com/es/productdetail/5848916-p/",
           "image_url": "https://www.capraboacasa.com/images/5848916.jpg",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/caprabo/5848916.jpg"
         }
       }
@@ -8603,7 +8603,7 @@
           "ref_price": 0.026,
           "ref_unit": "ud",
           "url": "https://tienda.mercadona.es/product/43482/toallitas-limpiadoras-banos-bosque-verde-paquete",
-          "fetched": "2026-12-15T16:11:11+01:00",
+          "fetched": "2026-12-16T12:50:36+01:00",
           "image": "img/mercadona/43482.webp"
         },
         "bonpreu": {
@@ -8623,7 +8623,356 @@
         "consum": null,
         "caprabo": null
       }
+    },
+    "cola-zero": {
+      "name": "Refresco de cola zero 2 L",
+      "unit": "L",
+      "stores": {
+        "mercadona": {
+          "product_id": "21727",
+          "name": "Refresco cola Hacendado zero azúcar",
+          "packaging": "Botella",
+          "price": 0.8,
+          "ref_price": 0.4,
+          "ref_unit": "L",
+          "url": "https://tienda.mercadona.es/product/21727/refresco-cola-hacendado-zero-azucar-botella",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/21727.webp"
+        },
+        "aldi": null,
+        "consum": {
+          "product_id": "29287",
+          "name": "Refresco Cola Zero Lima Pet 1,75 L",
+          "packaging": null,
+          "price": 1.5,
+          "ref_price": 0.86,
+          "ref_unit": "L",
+          "url": "https://tienda.consum.es/es/p/refresco-cola-zero-lima-pet/7399798",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/29287.jpg"
+        },
+        "caprabo": null,
+        "bonpreu": {
+          "product_id": "54970",
+          "name": "PEPSI Refresc de cola Zero sense sucre en ampolla",
+          "packaging": null,
+          "price": 1.0,
+          "ref_price": 1.0,
+          "ref_unit": "L",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/54970",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/bb57d890-a8b9-46ff-aa39-1c1ab5583dcb/150x150.webp",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/bonpreu/54970.webp"
+        }
+      }
+    },
+    "refresco-limon-zero-lata": {
+      "name": "Refresco de limón zero (lata)",
+      "unit": "L",
+      "stores": {
+        "mercadona": null,
+        "aldi": null,
+        "consum": {
+          "product_id": "16984",
+          "name": "Refresco Té Limón Cero Lata 0,33 L",
+          "packaging": null,
+          "price": 0.45,
+          "ref_price": 1.36,
+          "ref_unit": "L",
+          "url": "https://tienda.consum.es/es/p/refresco-te-limon-cero-lata/7286953",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/16984.jpg"
+        },
+        "caprabo": {
+          "product_id": "10840528",
+          "name": "Refresco de limón FANTA Zero, lata 33 cl",
+          "packaging": null,
+          "price": 0.73,
+          "ref_price": 2.21,
+          "ref_unit": "L",
+          "url": "https://www.capraboacasa.com/es/productdetail/10840528-p/",
+          "image_url": "https://www.capraboacasa.com/images/10840528.jpg",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/caprabo/10840528.jpg"
+        },
+        "bonpreu": {
+          "product_id": "03341",
+          "name": "SEVEN UP Refresc de llima i llimona zero sucre en llauna",
+          "packaging": null,
+          "price": 0.65,
+          "ref_price": 1.97,
+          "ref_unit": "L",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/03341",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/505711ec-b629-406b-a382-549fecbda3c3/150x150.webp",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/bonpreu/03341.webp"
+        }
+      }
+    },
+    "cerveza": {
+      "name": "Cerveza rubia (la más barata)",
+      "unit": "L",
+      "stores": {
+        "mercadona": {
+          "product_id": "66486",
+          "name": "Cerveza Suave Steinburg",
+          "packaging": "Lata",
+          "price": 0.26,
+          "ref_price": 0.79,
+          "ref_unit": "L",
+          "url": "https://tienda.mercadona.es/product/66486/cerveza-suave-steinburg-lata",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/66486.webp"
+        },
+        "aldi": null,
+        "consum": {
+          "product_id": "32718",
+          "name": "Cerveza Lager Lata 0,33 L",
+          "packaging": null,
+          "price": 0.26,
+          "ref_price": 0.79,
+          "ref_unit": "L",
+          "url": "https://tienda.consum.es/es/p/cerveza-lager-lata/7426906",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/32718.jpg"
+        },
+        "caprabo": null,
+        "bonpreu": {
+          "product_id": "54773",
+          "name": "SKOL Cervesa 12 x 33 cl en llauna",
+          "packaging": null,
+          "price": 4.86,
+          "ref_price": 1.23,
+          "ref_unit": "L",
+          "url": "https://www.compraonline.bonpreuesclat.cat/products/x/54773",
+          "image_url": "https://www.compraonline.bonpreuesclat.cat/images-v3/dcbcfd72-cf23-44a2-8e14-8a38edd645a3/e4affd4b-7e56-4861-a3c6-eb8e5d11e4a7/150x150.webp",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/bonpreu/54773.webp"
+        }
+      }
+    },
+    "desodorante-dove-spray": {
+      "name": "Desodorante spray Dove",
+      "unit": "L",
+      "stores": {
+        "mercadona": null,
+        "aldi": null,
+        "consum": null,
+        "caprabo": null
+      }
+    },
+    "chicles-menta": {
+      "name": "Chicles de menta (bote)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "65067",
+          "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
+          "packaging": "Bote",
+          "price": 1.95,
+          "ref_price": 19.5,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/65067/chicles-menta-fuerte-gragea-hacendado-bote",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/65067.webp"
+        },
+        "aldi": null,
+        "consum": {
+          "product_id": "34412",
+          "name": "Chicles en Grageas Sabor Menta  Bote 64 Gr",
+          "packaging": null,
+          "price": 3.29,
+          "ref_price": 51.41,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/p/chicles-en-grageas-sabor-menta-bote/7440394",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/34412.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "chicles-fresa": {
+      "name": "Chicles de fresa (bote)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "65165",
+          "name": "Chicles gragea fresa sin azúcar Hacendado",
+          "packaging": "Bote",
+          "price": 1.95,
+          "ref_price": 19.5,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/65165/chicles-fresa-gragea-hacendado-bote",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/65165.webp"
+        },
+        "aldi": null,
+        "consum": {
+          "product_id": "34414",
+          "name": "Chicles en Grageas Sabor Fresa Bote 64 Gr",
+          "packaging": null,
+          "price": 3.29,
+          "ref_price": 51.41,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/p/chicles-en-grageas-sabor-fresa-bote/7440402",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/34414.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "quinoa": {
+      "name": "Quinoa",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "9430",
+          "name": "Quinoa Hacendado",
+          "packaging": "Paquete",
+          "price": 2.65,
+          "ref_price": 5.3,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/9430/quinoa-hacendado-paquete",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/9430.webp"
+        },
+        "aldi": {
+          "product_id": "601218700",
+          "name": "Quinoa blanca",
+          "packaging": "400 g unidad",
+          "price": 2.07,
+          "ref_price": 5.18,
+          "ref_unit": "kg",
+          "url": "https://www.aldi.es/producto/quinoa-blanca-601218700.html",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/aldi/601218700.png"
+        },
+        "consum": {
+          "product_id": "10139",
+          "name": "Quinoa Roja y Blanca Vasitos 2 x 125 Gr",
+          "packaging": null,
+          "price": 1.55,
+          "ref_price": 6.2,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/p/quinoa-roja-y-blanca-vasitos/7270044",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/10139.jpg"
+        },
+        "caprabo": {
+          "product_id": "23157589",
+          "name": "Quinoa real EROSKI BIO, bolsa 500 g",
+          "packaging": null,
+          "price": 3.65,
+          "ref_price": 7.3,
+          "ref_unit": "kg",
+          "url": "https://www.capraboacasa.com/es/productdetail/23157589-p/",
+          "image_url": "https://www.capraboacasa.com/images/23157589.jpg",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/caprabo/23157589.jpg"
+        }
+      }
+    },
+    "tortillas-mexicanas": {
+      "name": "Tortillas mexicanas (wraps)",
+      "unit": "kg",
+      "stores": {
+        "mercadona": null,
+        "aldi": null,
+        "consum": {
+          "product_id": "31198",
+          "name": "Tortillas Wrap de Trigo 6 Unidades 360 Gr",
+          "packaging": null,
+          "price": 1.5,
+          "ref_price": 4.17,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/p/tortillas-wrap-de-trigo-6-unidades/7392264",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/31198.jpg"
+        },
+        "caprabo": null
+      }
+    },
+    "papel-higienico-humedo": {
+      "name": "Papel higiénico húmedo",
+      "unit": "ud",
+      "stores": {
+        "mercadona": {
+          "product_id": "47291",
+          "name": "Papel higiénico húmedo WC Bosque Verde",
+          "packaging": "Paquete",
+          "price": 1.55,
+          "ref_price": 0.016,
+          "ref_unit": "ud",
+          "url": "https://tienda.mercadona.es/product/47291/papel-higienico-humedo-wc-bosque-verde-con-aloe-vera-camomila-paquete",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/47291.webp"
+        },
+        "aldi": {
+          "product_id": "601299702",
+          "name": "Papel higiénico húmedo sensitive",
+          "packaging": "pack de 80 unidades",
+          "price": 1.19,
+          "ref_price": 0.015,
+          "ref_unit": "ud",
+          "url": "https://www.aldi.es/producto/papel-higienico-humedo-sensitive-601299702.html",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/aldi/601299702.png"
+        },
+        "consum": {
+          "product_id": "20794",
+          "name": "Papel Higiénico Húmedo 120 U",
+          "packaging": null,
+          "price": 2.19,
+          "ref_price": 0.018,
+          "ref_unit": "ud",
+          "url": "https://tienda.consum.es/es/p/papel-higienico-humedo/7315997",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/20794.jpg"
+        },
+        "caprabo": {
+          "product_id": "27098300",
+          "name": "Papel higiénico húmedo junior bio EROSKI, paquete 100 uds",
+          "packaging": null,
+          "price": 1.55,
+          "ref_price": 0.015,
+          "ref_unit": "ud",
+          "url": "https://www.capraboacasa.com/es/productdetail/27098300-p/",
+          "image_url": "https://www.capraboacasa.com/images/27098300.jpg",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/caprabo/27098300.jpg"
+        }
+      }
+    },
+    "trenza-nueces": {
+      "name": "Trenza de nueces",
+      "unit": "kg",
+      "stores": {
+        "mercadona": {
+          "product_id": "84458",
+          "name": "Trenza con nueces pecán",
+          "packaging": "Pieza",
+          "price": 1.0,
+          "ref_price": 12.5,
+          "ref_unit": "kg",
+          "url": "https://tienda.mercadona.es/product/84458/trenza-con-nueces-4-pieza",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/mercadona/84458.webp"
+        },
+        "aldi": null,
+        "consum": {
+          "product_id": "34138",
+          "name": "Trenza Hojaldrada de Nueces 3,7% 1 U 120 Gr",
+          "packaging": null,
+          "price": 1.19,
+          "ref_price": 9.92,
+          "ref_unit": "kg",
+          "url": "https://tienda.consum.es/es/p/trenza-hojaldrada-de-nueces-37-1-u/7436504",
+          "fetched": "2026-12-16T12:50:36+01:00",
+          "image": "img/consum/34138.jpg"
+        },
+        "caprabo": null
+      }
     }
   },
-  "updated": "2026-12-15T16:11:11+01:00"
+  "updated": "2026-12-16T12:50:36+01:00"
 }

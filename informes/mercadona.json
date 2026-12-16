@@ -396,6 +396,15 @@
     "query": "patatas malla -rojas -freir",
     "candidatos": [
       {
+        "product_id": "18906",
+        "name": "Patatas fritas onduladas sabor setas y trufa Hacendado",
+        "packaging": "Paquete",
+        "price": 1.25,
+        "ref_price": 8.33,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/18906/patatas-fritas-onduladas-sabor-setas-trufa-hacendado-paquete"
+      },
+      {
         "product_id": "86146",
         "name": "Patatas fritas extra crujientes Hacendado",
         "packaging": "Paquete",
@@ -430,15 +439,6 @@
         "ref_price": 7.67,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/15589/patatas-fritas-corte-ondulado-hacendado-paquete"
-      },
-      {
-        "product_id": "15810",
-        "name": "Patatas light Hacendado",
-        "packaging": "Paquete",
-        "price": 1.35,
-        "ref_price": 9.0,
-        "ref_unit": "kg",
-        "url": "https://tienda.mercadona.es/product/15810/patatas-light-hacendado-paquete"
       }
     ],
     "elegido": null,
@@ -1075,7 +1075,7 @@
         "product_id": "69338",
         "name": "Calabacín verde",
         "packaging": "Pieza",
-        "price": 0.74,
+        "price": 0.76,
         "ref_price": 1.9,
         "ref_unit": "kg",
         "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -2482,5 +2482,391 @@
         "url": "https://tienda.mercadona.es/product/43482/toallitas-limpiadoras-banos-bosque-verde-paquete"
       }
     ]
+  },
+  "cola-zero": {
+    "modo": "busqueda",
+    "query": "refresco cola zero -lata -cafeina",
+    "candidatos": [
+      {
+        "product_id": "21727",
+        "name": "Refresco cola Hacendado zero azúcar",
+        "packaging": "Botella",
+        "price": 0.8,
+        "ref_price": 0.4,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/21727/refresco-cola-hacendado-zero-azucar-botella"
+      },
+      {
+        "product_id": "27449",
+        "name": "Refresco Coca-Cola zero azúcar",
+        "packaging": null,
+        "price": 3.98,
+        "ref_price": 0.99,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/27449/refresco-coca-cola-zero-azucar-pack-2"
+      },
+      {
+        "product_id": "21715",
+        "name": "Refresco cola Hacendado zero azúcar",
+        "packaging": "Lata",
+        "price": 0.35,
+        "ref_price": 1.06,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/21715/refresco-cola-hacendado-zero-azucar-lata"
+      },
+      {
+        "product_id": "21714",
+        "name": "Refresco cola Hacendado zero azúcar",
+        "packaging": null,
+        "price": 2.1,
+        "ref_price": 1.06,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/21714/refresco-cola-hacendado-zero-azucar"
+      },
+      {
+        "product_id": "27445",
+        "name": "Refresco Coca-Cola zero azúcar",
+        "packaging": "Botella",
+        "price": 2.19,
+        "ref_price": 1.09,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/27445/refresco-coca-cola-zero-azucar-botella"
+      }
+    ],
+    "elegido": "21727",
+    "nuevo_pin": "21727"
+  },
+  "refresco-limon-zero-lata": {
+    "modo": "busqueda",
+    "query": "refresco limon zero lata",
+    "candidatos": [
+      {
+        "product_id": "8779",
+        "name": "Refresco Fanta limón zero azúcares añadidos",
+        "packaging": null,
+        "price": 6.56,
+        "ref_price": 2.48,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/8779/refresco-fanta-limon-zero-azucares-anadidos-pack-8"
+      },
+      {
+        "product_id": "27608",
+        "name": "Refresco Fanta limón zero azúcares añadidos",
+        "packaging": "Lata",
+        "price": 0.85,
+        "ref_price": 2.58,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/27608/refresco-fanta-limon-zero-azucares-anadidos-lata"
+      },
+      {
+        "product_id": "29078",
+        "name": "Refresco de limón Hacendado zero azúcar fresh gas",
+        "packaging": "Botella",
+        "price": 0.95,
+        "ref_price": 0.47,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/29078/refresco-limon-hacendado-zero-azucar-fresh-gas-botella"
+      },
+      {
+        "product_id": "29045",
+        "name": "Refresco de limón Hacendado zero azúcar fresh gas",
+        "packaging": "Pack-6",
+        "price": 2.22,
+        "ref_price": 1.12,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/29045/refresco-limon-hacendado-zero-azucar-fresh-gas-pack-6"
+      },
+      {
+        "product_id": "29046",
+        "name": "Refresco de limón Hacendado zero azúcar fresh gas",
+        "packaging": "Lata",
+        "price": 0.37,
+        "ref_price": 1.12,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/29046/refresco-limon-hacendado-zero-azucar-fresh-gas-lata"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "cerveza": {
+    "modo": "busqueda",
+    "query": "cerveza -sin -radler -limon -shandy -negra -tostada -alcohol",
+    "candidatos": [
+      {
+        "product_id": "66486",
+        "name": "Cerveza Suave Steinburg",
+        "packaging": "Lata",
+        "price": 0.26,
+        "ref_price": 0.79,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/66486/cerveza-suave-steinburg-lata"
+      },
+      {
+        "product_id": "66485",
+        "name": "Cerveza Suave Steinburg",
+        "packaging": "Pack-12",
+        "price": 3.12,
+        "ref_price": 0.79,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/66485/cerveza-suave-steinburg-pack-12"
+      },
+      {
+        "product_id": "66463",
+        "name": "Cerveza Clásica Steinburg",
+        "packaging": "Lata",
+        "price": 0.31,
+        "ref_price": 0.94,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/66463/cerveza-clasica-steinburg-lata"
+      },
+      {
+        "product_id": "66462",
+        "name": "Cerveza Clásica Steinburg",
+        "packaging": "Pack-12",
+        "price": 3.72,
+        "ref_price": 0.94,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/66462/cerveza-clasica-steinburg-pack-12"
+      },
+      {
+        "product_id": "66466",
+        "name": "Cerveza Clásica Steinburg",
+        "packaging": "Botella",
+        "price": 0.95,
+        "ref_price": 0.95,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/66466/cerveza-clasica-steinburg-botella"
+      }
+    ],
+    "elegido": "66486",
+    "nuevo_pin": "66486"
+  },
+  "desodorante-dove-spray": {
+    "modo": "busqueda",
+    "query": "desodorante spray dove -roll -stick -crema -men",
+    "candidatos": [
+      {
+        "product_id": "35964",
+        "name": "Desodorante original Dove antitranspirante",
+        "packaging": "Spray",
+        "price": 3.4,
+        "ref_price": 17.0,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/35964/desodorante-original-dove-antitranspirante-0-alcohol-spray"
+      },
+      {
+        "product_id": "46897",
+        "name": "Spray cabello Ondas Surfing Deliplus",
+        "packaging": "Spray",
+        "price": 2.5,
+        "ref_price": 12.5,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/46897/spray-cabello-ondas-surfing-deliplus-fijacion-2-profix-spray"
+      },
+      {
+        "product_id": "35129",
+        "name": "Lote corporal mujer Dove",
+        "packaging": null,
+        "price": 10.95,
+        "ref_price": null,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/35129/lote-corporal-mujer-dove-contiene-gel-ducha-250-ml-locion-corporal-250-ml-crema-manos-75-ml-antitranspirante-roll-on-50-ml-pastilla-limpiadora-90-gr-neceser"
+      },
+      {
+        "product_id": "46989",
+        "name": "Desodorante piedra de alumbre mineral Deonat",
+        "packaging": null,
+        "price": 2.2,
+        "ref_price": null,
+        "ref_unit": "100 g",
+        "url": "https://tienda.mercadona.es/product/46989/desodorante-piedra-alumbre-mineral-deonat-tipo-piel"
+      },
+      {
+        "product_id": "35362",
+        "name": "Desodorante aloe Deliplus antitranspirante",
+        "packaging": "Spray",
+        "price": 1.65,
+        "ref_price": 8.25,
+        "ref_unit": "L",
+        "url": "https://tienda.mercadona.es/product/35362/desodorante-aloe-deliplus-antitranspirante-0-alcohol-spray"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "chicles-menta": {
+    "modo": "busqueda",
+    "query": "chicles menta",
+    "candidatos": [
+      {
+        "product_id": "65067",
+        "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
+        "packaging": "Bote",
+        "price": 1.95,
+        "ref_price": 19.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/65067/chicles-menta-fuerte-gragea-hacendado-bote"
+      },
+      {
+        "product_id": "65235",
+        "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
+        "packaging": "Paquete",
+        "price": 1.0,
+        "ref_price": 22.23,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/65235/chicles-menta-fuerte-gragea-hacendado-paquete"
+      },
+      {
+        "product_id": "65147",
+        "name": "Chicles gragea menta suave sin azúcar Hacendado",
+        "packaging": "Paquete",
+        "price": 1.0,
+        "ref_price": 22.23,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/65147/chicles-menta-suave-gragea-hacendado-paquete"
+      }
+    ],
+    "elegido": "65067",
+    "nuevo_pin": "65067"
+  },
+  "chicles-fresa": {
+    "modo": "busqueda",
+    "query": "chicles fresa",
+    "candidatos": [
+      {
+        "product_id": "65165",
+        "name": "Chicles gragea fresa sin azúcar Hacendado",
+        "packaging": "Bote",
+        "price": 1.95,
+        "ref_price": 19.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/65165/chicles-fresa-gragea-hacendado-bote"
+      },
+      {
+        "product_id": "65164",
+        "name": "Chicles gragea fresa sin azúcar Hacendado",
+        "packaging": "Paquete",
+        "price": 1.0,
+        "ref_price": 22.23,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/65164/chicles-fresa-gragea-hacendado-paquete"
+      }
+    ],
+    "elegido": "65165",
+    "nuevo_pin": "65165"
+  },
+  "quinoa": {
+    "modo": "busqueda",
+    "query": "quinoa -ensalada -cocida -microondas",
+    "candidatos": [
+      {
+        "product_id": "9430",
+        "name": "Quinoa Hacendado",
+        "packaging": "Paquete",
+        "price": 2.65,
+        "ref_price": 5.3,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/9430/quinoa-hacendado-paquete"
+      }
+    ],
+    "elegido": "9430",
+    "nuevo_pin": "9430"
+  },
+  "tortillas-mexicanas": {
+    "modo": "busqueda",
+    "query": "tortillas mexicanas",
+    "candidatos": [
+      {
+        "product_id": "16827",
+        "name": "Salsa Mexicana Hacendado",
+        "packaging": "Tarro",
+        "price": 1.25,
+        "ref_price": 4.17,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/16827/salsa-mexicana-hacendado-tarro"
+      },
+      {
+        "product_id": "80859",
+        "name": "Tortillas de trigo Hacendado",
+        "packaging": "Paquete",
+        "price": 1.15,
+        "ref_price": 3.19,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/80859/tortillas-trigo-hacendado-paquete"
+      },
+      {
+        "product_id": "80942",
+        "name": "Tortillas de trigo integrales Hacendado",
+        "packaging": "Paquete",
+        "price": 1.55,
+        "ref_price": 4.31,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/80942/tortillas-trigo-integrales-hacendado-paquete"
+      },
+      {
+        "product_id": "80870",
+        "name": "Maxi tortillas de trigo Hacendado",
+        "packaging": "Paquete",
+        "price": 1.5,
+        "ref_price": 4.17,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/80870/maxi-tortillas-trigo-hacendado-paquete"
+      },
+      {
+        "product_id": "80939",
+        "name": "Mini tortillas de trigo Hacendado",
+        "packaging": "Paquete",
+        "price": 1.65,
+        "ref_price": 5.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/80939/mini-tortillas-trigo-hacendado-paquete"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "papel-higienico-humedo": {
+    "modo": "busqueda",
+    "query": "papel higienico humedo",
+    "candidatos": [
+      {
+        "product_id": "47291",
+        "name": "Papel higiénico húmedo WC Bosque Verde",
+        "packaging": "Paquete",
+        "price": 1.55,
+        "ref_price": 0.016,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/47291/papel-higienico-humedo-wc-bosque-verde-con-aloe-vera-camomila-paquete"
+      },
+      {
+        "product_id": "47293",
+        "name": "Papel higiénico húmedo WC Bosque Verde",
+        "packaging": "Paquete",
+        "price": 0.8,
+        "ref_price": 0.053,
+        "ref_unit": "ud",
+        "url": "https://tienda.mercadona.es/product/47293/papel-higienico-humedo-wc-bosque-verde-con-aloe-vera-camomila-paquete"
+      }
+    ],
+    "elegido": "47291",
+    "nuevo_pin": "47291"
+  },
+  "trenza-nueces": {
+    "modo": "busqueda",
+    "query": "trenza nueces",
+    "candidatos": [
+      {
+        "product_id": "84458",
+        "name": "Trenza con nueces pecán",
+        "packaging": "Pieza",
+        "price": 1.0,
+        "ref_price": 12.5,
+        "ref_unit": "kg",
+        "url": "https://tienda.mercadona.es/product/84458/trenza-con-nueces-4-pieza"
+      }
+    ],
+    "elegido": "84458",
+    "nuevo_pin": "84458"
   }
 }

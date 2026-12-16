@@ -2791,6 +2791,164 @@
         "mercadona": "43482",
         "bonpreu": "97654"
       }
+    },
+    {
+      "id": "cola-zero",
+      "name": "Refresco de cola zero 2 L",
+      "unit": "L",
+      "queries": {
+        "mercadona": "refresco cola zero -lata -cafeina",
+        "bonpreu": "refresc cola zero -llauna",
+        "dia": "refresco cola zero -lata -pack -cafeina",
+        "consum": "refresco cola zero -lata -pack -cafeina"
+      },
+      "pinned": {
+        "mercadona": "21727",
+        "consum": "29287",
+        "bonpreu": "54970"
+      }
+    },
+    {
+      "id": "refresco-limon-zero-lata",
+      "name": "Refresco de limón zero (lata)",
+      "unit": "L",
+      "queries": {
+        "mercadona": "refresco limon zero lata",
+        "bonpreu": "refresc llimona zero llauna",
+        "dia": "refresco limon zero lata",
+        "consum": "refresco limon cero lata",
+        "caprabo": "2060211-bebidas/2060219-refrescos/2060223-limon-con-gas: refresco limon zero lata"
+      },
+      "pinned": {
+        "consum": "16984",
+        "caprabo": "10840528",
+        "bonpreu": "03341"
+      }
+    },
+    {
+      "id": "cerveza",
+      "name": "Cerveza rubia (la más barata)",
+      "unit": "L",
+      "queries": {
+        "mercadona": "cerveza -sin -radler -limon -shandy -negra -tostada -alcohol",
+        "bonpreu": "cervesa -sense -radler -llimona -negra",
+        "dia": "cerveza -sin -radler -limon -shandy -negra -tostada -alcohol",
+        "consum": "cerveza -sin -radler -limon -shandy -negra -tostada -alcohol"
+      },
+      "pinned": {
+        "mercadona": "66486",
+        "consum": "32718",
+        "bonpreu": "54773"
+      }
+    },
+    {
+      "id": "desodorante-dove-spray",
+      "name": "Desodorante spray Dove",
+      "unit": "L",
+      "queries": {
+        "mercadona": "desodorante spray dove -roll -stick -crema -men",
+        "bonpreu": "desodorant dove spray",
+        "dia": "desodorante spray dove -roll -stick -crema -men",
+        "consum": "desodorante spray dove -roll -stick -crema -men"
+      },
+      "pinned": {}
+    },
+    {
+      "id": "chicles-menta",
+      "name": "Chicles de menta (bote)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "chicles menta",
+        "bonpreu": "xiclets menta",
+        "dia": "chicles menta",
+        "consum": "chicles menta"
+      },
+      "pinned": {
+        "mercadona": "65067",
+        "consum": "34412"
+      }
+    },
+    {
+      "id": "chicles-fresa",
+      "name": "Chicles de fresa (bote)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "chicles fresa",
+        "bonpreu": "xiclets maduixa",
+        "dia": "chicles fresa",
+        "consum": "chicles fresa"
+      },
+      "pinned": {
+        "mercadona": "65165",
+        "consum": "34414"
+      }
+    },
+    {
+      "id": "quinoa",
+      "name": "Quinoa",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "quinoa -ensalada -cocida -microondas",
+        "bonpreu": "quinoa -cuita",
+        "aldi": "despensa/legumbres-y-cereales: quinoa -cocida",
+        "dia": "quinoa -ensalada -cocida -microondas",
+        "consum": "quinoa -ensalada -cocida -microondas",
+        "caprabo": "2059806-alimentacion/5000365-productos-de-dietetica/5000387-superalimentos | 2059806-alimentacion/5000364-productos-ecologicos/5000370-arroces-semillas-y-legumbres-eco: quinoa -cocida"
+      },
+      "pinned": {
+        "mercadona": "9430",
+        "aldi": "despensa/legumbres-y-cereales/601218700",
+        "consum": "10139",
+        "caprabo": "23157589"
+      }
+    },
+    {
+      "id": "tortillas-mexicanas",
+      "name": "Tortillas mexicanas (wraps)",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "tortillas mexicanas",
+        "dia": "tortillas trigo -maiz -nachos -patata",
+        "consum": "tortillas trigo -maiz -nachos -patata"
+      },
+      "pinned": {
+        "consum": "31198"
+      }
+    },
+    {
+      "id": "papel-higienico-humedo",
+      "name": "Papel higiénico húmedo",
+      "unit": "ud",
+      "queries": {
+        "mercadona": "papel higienico humedo",
+        "bonpreu": "paper higienic humit",
+        "aldi": "limpieza-y-hogar/papel-higienico-y-celulosa: papel higienico humedo",
+        "dia": "papel higienico humedo",
+        "consum": "papel higienico humedo",
+        "caprabo": "2060538-limpieza/2060592-papel-higienico-y-panuelos/2060593-papel-higienico: papel higienico humedo"
+      },
+      "pinned": {
+        "mercadona": "47291",
+        "aldi": "limpieza-y-hogar/papel-higienico-y-celulosa/601299702",
+        "consum": "20794",
+        "caprabo": "27098300"
+      }
+    },
+    {
+      "id": "trenza-nueces",
+      "name": "Trenza de nueces",
+      "unit": "kg",
+      "queries": {
+        "mercadona": "trenza nueces",
+        "bonpreu": "trena nous",
+        "aldi": "panaderia-y-bolleria/bolleria-envasada: trenza nueces",
+        "dia": "trenza nueces",
+        "consum": "trenza nueces"
+      },
+      "pinned": {
+        "mercadona": "84458",
+        "consum": "34138"
+      }
     }
   ]
 }

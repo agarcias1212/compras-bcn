@@ -1915,8 +1915,8 @@
         "product_id": "15522",
         "name": "Boquerón.",
         "packaging": null,
-        "price": 7.95,
-        "ref_price": 7.95,
+        "price": 5.95,
+        "ref_price": 5.95,
         "ref_unit": "kg",
         "url": "https://tienda.consum.es/es/p/boqueron/225292"
       }
@@ -2069,5 +2069,364 @@
   "toallitas-bano": {
     "modo": "sin_consulta",
     "candidatos": []
+  },
+  "cola-zero": {
+    "modo": "busqueda",
+    "query": "refresco cola zero -lata -pack -cafeina",
+    "candidatos": [
+      {
+        "product_id": "29287",
+        "name": "Refresco Cola Zero Lima Pet 1,75 L",
+        "packaging": null,
+        "price": 1.5,
+        "ref_price": 0.86,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-cola-zero-lima-pet/7399798"
+      },
+      {
+        "product_id": "27354",
+        "name": "Refresco Cola Zero Botella 1 L",
+        "packaging": null,
+        "price": 1.0,
+        "ref_price": 1.0,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-cola-zero-botella/7382328"
+      },
+      {
+        "product_id": "27220",
+        "name": "Refresco Cola Zero Bipack Indivisible 2 x 1,75 L",
+        "packaging": null,
+        "price": 3.6,
+        "ref_price": 1.03,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-cola-zero-bipack-indivisible/7378367"
+      },
+      {
+        "product_id": "6175",
+        "name": "Refresco Cola Zero Bipack Indivisible 2 x 2 L",
+        "packaging": null,
+        "price": 4.18,
+        "ref_price": 1.05,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-cola-zero-bipack-indivisible/7106339"
+      },
+      {
+        "product_id": "18360",
+        "name": "Refresco Cola Zero Zero Bipack Indivisible 2 x 2 L",
+        "packaging": null,
+        "price": 4.18,
+        "ref_price": 1.05,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-cola-zero-zero-bipack-indivisible/7248750"
+      }
+    ],
+    "elegido": "29287",
+    "nuevo_pin": "29287"
+  },
+  "refresco-limon-zero-lata": {
+    "modo": "busqueda",
+    "query": "refresco limon cero lata",
+    "candidatos": [
+      {
+        "product_id": "16984",
+        "name": "Refresco Té Limón Cero Lata 0,33 L",
+        "packaging": null,
+        "price": 0.45,
+        "ref_price": 1.36,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/refresco-te-limon-cero-lata/7286953"
+      }
+    ],
+    "elegido": "16984",
+    "nuevo_pin": "16984"
+  },
+  "cerveza": {
+    "modo": "busqueda",
+    "query": "cerveza -sin -radler -limon -shandy -negra -tostada -alcohol",
+    "candidatos": [
+      {
+        "product_id": "32718",
+        "name": "Cerveza Lager Lata 0,33 L",
+        "packaging": null,
+        "price": 0.26,
+        "ref_price": 0.79,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/cerveza-lager-lata/7426906"
+      },
+      {
+        "product_id": "5976",
+        "name": "Cerveza Lata 0,33 L",
+        "packaging": null,
+        "price": 0.31,
+        "ref_price": 0.94,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/cerveza-lata/7083608"
+      },
+      {
+        "product_id": "5973",
+        "name": "Cerveza Botella Cristal 1 L",
+        "packaging": null,
+        "price": 0.95,
+        "ref_price": 0.95,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/cerveza-botella-cristal/7083579"
+      },
+      {
+        "product_id": "6013",
+        "name": "Cerveza Especial Lata 0,33 L",
+        "packaging": null,
+        "price": 0.36,
+        "ref_price": 1.09,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/cerveza-especial-lata/7089600"
+      },
+      {
+        "product_id": "5977",
+        "name": "Cerveza Lata 0,5 L",
+        "packaging": null,
+        "price": 0.55,
+        "ref_price": 1.1,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/cerveza-lata/7083624"
+      }
+    ],
+    "elegido": "32718",
+    "nuevo_pin": "32718"
+  },
+  "desodorante-dove-spray": {
+    "modo": "busqueda",
+    "query": "desodorante spray dove -roll -stick -crema -men",
+    "candidatos": [
+      {
+        "product_id": "31963",
+        "name": "Desodorante Spray Go Fresh 200 ml",
+        "packaging": null,
+        "price": 3.75,
+        "ref_price": 18.8,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/desodorante-spray-go-fresh/7419393"
+      },
+      {
+        "product_id": "31867",
+        "name": "Desodorante Spray Invisible 200 ml",
+        "packaging": null,
+        "price": 3.75,
+        "ref_price": 18.8,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/desodorante-spray-invisible/7419406"
+      },
+      {
+        "product_id": "44083",
+        "name": "Desodorante Spray Dragon Fruit 200 ml",
+        "packaging": null,
+        "price": 3.75,
+        "ref_price": 18.8,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/desodorante-spray-dragon-fruit/7462695"
+      },
+      {
+        "product_id": "44757",
+        "name": "Desodorante Spray Whole Over Body 150 ml",
+        "packaging": null,
+        "price": 5.59,
+        "ref_price": 37.3,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/desodorante-spray-whole-over-body/7464980"
+      },
+      {
+        "product_id": "31810",
+        "name": "Desodorante Spray Original 200 ml",
+        "packaging": null,
+        "price": 3.75,
+        "ref_price": 18.8,
+        "ref_unit": "L",
+        "url": "https://tienda.consum.es/es/p/desodorante-spray-original/7419422"
+      }
+    ],
+    "elegido": null,
+    "nuevo_pin": null
+  },
+  "chicles-menta": {
+    "modo": "busqueda",
+    "query": "chicles menta",
+    "candidatos": [
+      {
+        "product_id": "34412",
+        "name": "Chicles en Grageas Sabor Menta  Bote 64 Gr",
+        "packaging": null,
+        "price": 3.29,
+        "ref_price": 51.41,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/chicles-en-grageas-sabor-menta-bote/7440394"
+      }
+    ],
+    "elegido": "34412",
+    "nuevo_pin": "34412"
+  },
+  "chicles-fresa": {
+    "modo": "busqueda",
+    "query": "chicles fresa",
+    "candidatos": [
+      {
+        "product_id": "34414",
+        "name": "Chicles en Grageas Sabor Fresa Bote 64 Gr",
+        "packaging": null,
+        "price": 3.29,
+        "ref_price": 51.41,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/chicles-en-grageas-sabor-fresa-bote/7440402"
+      }
+    ],
+    "elegido": "34414",
+    "nuevo_pin": "34414"
+  },
+  "quinoa": {
+    "modo": "busqueda",
+    "query": "quinoa -ensalada -cocida -microondas",
+    "candidatos": [
+      {
+        "product_id": "10139",
+        "name": "Quinoa Roja y Blanca Vasitos 2 x 125 Gr",
+        "packaging": null,
+        "price": 1.55,
+        "ref_price": 6.2,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/quinoa-roja-y-blanca-vasitos/7270044"
+      },
+      {
+        "product_id": "29249",
+        "name": "Quinoa y Lentejas 350 Gr",
+        "packaging": null,
+        "price": 2.39,
+        "ref_price": 6.83,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/quinoa-y-lentejas/7387392"
+      },
+      {
+        "product_id": "8110",
+        "name": "Quinoa 100% Vidasania 250 Gr",
+        "packaging": null,
+        "price": 1.95,
+        "ref_price": 7.8,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/quinoa-100-vidasania/7250918"
+      },
+      {
+        "product_id": "19312",
+        "name": "Crackers Quinoa y Chía Bote 250 Gr",
+        "packaging": null,
+        "price": 2.15,
+        "ref_price": 8.6,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/crackers-quinoa-y-chia-bote/7320054"
+      }
+    ],
+    "elegido": "10139",
+    "nuevo_pin": "10139"
+  },
+  "tortillas-mexicanas": {
+    "modo": "busqueda",
+    "query": "tortillas trigo -maiz -nachos -patata",
+    "candidatos": [
+      {
+        "product_id": "31198",
+        "name": "Tortillas Wrap de Trigo 6 Unidades 360 Gr",
+        "packaging": null,
+        "price": 1.5,
+        "ref_price": 4.17,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/tortillas-wrap-de-trigo-6-unidades/7392264"
+      },
+      {
+        "product_id": "4699",
+        "name": "Tortillas de Trigo Paquete 8 Unidades 326 Gr",
+        "packaging": null,
+        "price": 1.99,
+        "ref_price": 6.1,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/tortillas-de-trigo-paquete-8-unidades/53553"
+      },
+      {
+        "product_id": "10133",
+        "name": "Tortillas Wraps de Trigo Paquete 6 Unidades 350 Gr",
+        "packaging": null,
+        "price": 2.55,
+        "ref_price": 7.28,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/tortillas-wraps-de-trigo-paquete-6-unidades/7264901"
+      },
+      {
+        "product_id": "9940",
+        "name": "Tortillas de Trigo Integrales 6 Unidades 350 Gr",
+        "packaging": null,
+        "price": 2.99,
+        "ref_price": 8.54,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/tortillas-de-trigo-integrales-6-unidades/7226496"
+      },
+      {
+        "product_id": "24037",
+        "name": "Mini Tortilla Trigo Paquete 8 Unidades 220 Gr",
+        "packaging": null,
+        "price": 1.99,
+        "ref_price": 9.05,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/mini-tortilla-trigo-paquete-8-unidades/7354889"
+      }
+    ],
+    "elegido": "31198",
+    "nuevo_pin": "31198"
+  },
+  "papel-higienico-humedo": {
+    "modo": "busqueda",
+    "query": "papel higienico humedo",
+    "candidatos": [
+      {
+        "product_id": "20794",
+        "name": "Papel Higiénico Húmedo 120 U",
+        "packaging": null,
+        "price": 2.19,
+        "ref_price": 0.018,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/papel-higienico-humedo/7315997"
+      },
+      {
+        "product_id": "25403",
+        "name": "Papel Higiénico Húmedo Fresh Sensation 12 U",
+        "packaging": null,
+        "price": 1.9,
+        "ref_price": 0.158,
+        "ref_unit": "ud",
+        "url": "https://tienda.consum.es/es/p/papel-higienico-humedo-fresh-sensation/7366453"
+      }
+    ],
+    "elegido": "20794",
+    "nuevo_pin": "20794"
+  },
+  "trenza-nueces": {
+    "modo": "busqueda",
+    "query": "trenza nueces",
+    "candidatos": [
+      {
+        "product_id": "34138",
+        "name": "Trenza Hojaldrada de Nueces 3,7% 1 U 120 Gr",
+        "packaging": null,
+        "price": 1.19,
+        "ref_price": 9.92,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/trenza-hojaldrada-de-nueces-37-1-u/7436504"
+      },
+      {
+        "product_id": "47519",
+        "name": "Trenza de Mantequilla con Nueces y Pasas 450 Gr",
+        "packaging": null,
+        "price": 6.89,
+        "ref_price": 15.31,
+        "ref_unit": "kg",
+        "url": "https://tienda.consum.es/es/p/trenza-de-mantequilla-con-nueces-y-pasas/7489250"
+      }
+    ],
+    "elegido": "34138",
+    "nuevo_pin": "34138"
   }
 }
